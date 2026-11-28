@@ -1,0 +1,957 @@
+{
+ "model": "glm-5.3-flash",
+ "batches": 30,
+ "failed_batches": 0,
+ "flags": [
+  {
+   "id": "fr.aimer.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "aimer starts with the open-mid vowel /ɛ/, not /e/",
+     "fix": "ɛme"
+    }
+   ]
+  },
+  {
+   "id": "fr.peu.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "peu is an adverb, not a noun; wrong part of speech",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.pourquoi.conj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "pourquoi is an adverb, not a conjunction",
+     "fix": "why"
+    }
+   ]
+  },
+  {
+   "id": "fr.personne.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'person' is the noun sense; as a pronoun it only means nobody",
+     "fix": "nobody, no one"
+    }
+   ]
+  },
+  {
+   "id": "fr.comment.conj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "comment is an adverb, not a conjunction",
+     "fix": "how"
+    }
+   ]
+  },
+  {
+   "id": "fr.travailler.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'to study' is misleading for learners at this level",
+     "fix": "to work"
+    }
+   ]
+  },
+  {
+   "id": "fr.mal.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "duplicate sense 'badly' listed twice",
+     "fix": "badly, poorly"
+    }
+   ]
+  },
+  {
+   "id": "fr.personne.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'nobody' is the pronoun sense, not the noun",
+     "fix": "person"
+    }
+   ]
+  },
+  {
+   "id": "fr.coucher.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss mentions the reflexive form 'se coucher' instead of giving a meaning",
+     "fix": "to put to bed; to go to bed"
+    }
+   ]
+  },
+  {
+   "id": "fr.hopital.noun",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "IPA field contains an English spelling, not a phonetic transcription",
+     "fix": "ɔpital"
+    }
+   ]
+  },
+  {
+   "id": "fr.hotel.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss contains a context phrase (hôtel de ville)",
+     "fix": "hotel"
+    }
+   ]
+  },
+  {
+   "id": "fr.cheveu.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "parenthetical wording; cheveu means one hair, not hair in general",
+     "fix": "a single hair"
+    }
+   ]
+  },
+  {
+   "id": "fr.bon.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "voucher/coupon sense is not beginner vocabulary",
+     "fix": "a2"
+    }
+   ]
+  },
+  {
+   "id": "fr.etre.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'creature' is wrong (that is créature); être as noun means a being",
+     "fix": "a being"
+    }
+   ]
+  },
+  {
+   "id": "fr.bon.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "wrong part of speech: bon is an adjective, not an adverb",
+     "fix": "good (adjective)"
+    }
+   ]
+  },
+  {
+   "id": "fr.neuf.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "too narrow: basic meaning 'new' is missing",
+     "fix": "new; brand new"
+    }
+   ]
+  },
+  {
+   "id": "fr.blanc.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "wrong part of speech: blanc with feminine 'blanche' is the adjective, not a noun",
+     "fix": "white (adjective)"
+    }
+   ]
+  },
+  {
+   "id": "fr.bien.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "bien is an adverb, not an adjective; gloss reflects wrong part of speech",
+     "fix": "well"
+    }
+   ]
+  },
+  {
+   "id": "fr.gris.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'tipsy' is an advanced, irrelevant sense for A1",
+     "fix": "grey"
+    }
+   ]
+  },
+  {
+   "id": "fr.aller.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'going' is misleading; noun means one-way ticket/journey",
+     "fix": "one-way ticket; outward journey"
+    }
+   ]
+  },
+  {
+   "id": "fr.cafe.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "café is a noun; 'coffee-coloured' adjective sense is rare and not A1",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.mal.adj",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "'mala' is not a French word; mal has no feminine form",
+     "fix": null
+    },
+    {
+     "field": "gloss",
+     "why": "'evil' is a misleading translation for learners",
+     "fix": "unwell; bad (set phrases)"
+    }
+   ]
+  },
+  {
+   "id": "fr.deuxieme.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'second' reads as the adjective; as a noun entry it should be the pronoun-like sense",
+     "fix": "the second one"
+    }
+   ]
+  },
+  {
+   "id": "fr.petit.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'a little' is wrong (that is 'un peu'); adverb means in a small way",
+     "fix": "in a small way"
+    }
+   ]
+  },
+  {
+   "id": "fr.fraise.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'drill bit' is a technical sense out of place at A1",
+     "fix": "strawberry"
+    }
+   ]
+  },
+  {
+   "id": "fr.parler.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "noun 'way of speaking' is rare/advanced; the verb entry covers learner needs",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.vert.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "colour noun 'le vert' has no feminine form; 'verte' belongs to the adjective",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.pharmacie.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'medicine cabinet' is a confusing secondary sense for a beginner",
+     "fix": "pharmacy; drugstore"
+    }
+   ]
+  },
+  {
+   "id": "fr.derriere.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "noun sense (bottom/rear) is informal and not A1; preposition belongs elsewhere",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.grand.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'greatly, much' is wrong; adverb means in a big way (voir grand)",
+     "fix": "in a big way"
+    }
+   ]
+  },
+  {
+   "id": "fr.sappeler.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "reflexive 's' is pronounced; missing /s/",
+     "fix": "saple"
+    }
+   ]
+  },
+  {
+   "id": "fr.sortir.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "verb form listed as noun; the noun is 'sortie' (f), not 'sortir'",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.lever.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'lever' is not an English gloss (circular/foreign word)",
+     "fix": "getting up; sunrise"
+    }
+   ]
+  },
+  {
+   "id": "fr.infirmier.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "wrong part of speech: infirmier is a noun (nurse), not an adjective",
+     "fix": "nurse"
+    }
+   ]
+  },
+  {
+   "id": "fr.chocolat.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "noun sense 'chocolate (noun)' does not belong under an adjective entry",
+     "fix": "chocolate-coloured"
+    }
+   ]
+  },
+  {
+   "id": "fr.pourquoi.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "noun use of 'pourquoi' is rare/literary, not A1 vocabulary",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.vouloir.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "noun 'le vouloir' is abstract/literary, far above A1",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.beurre.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "'beurre' is a noun; not a standard adjective",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.comment.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "noun use of 'comment' is rare and stylistic, not A1",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.il.det",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "'il' is a subject pronoun meaning 'he/it', not an article",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.sur.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "'sur' is a preposition; the 'sour' sense is an dated adjective, not a noun",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.donner.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected verb form as noun; the card-game noun is 'donne' (f)",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.tu.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "meta-linguistic noun use of 'tu', not beginner vocabulary",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.les.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "final -s is pronounced; /le/ is the singular 'le'",
+     "fix": "lɛ"
+    }
+   ]
+  },
+  {
+   "id": "fr.des.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "final -s is pronounced; /de/ is the singular 'de'",
+     "fix": "dɛ"
+    },
+    {
+     "field": "gloss",
+     "why": "'the (plural indefinite)' is misleading; des is not 'the'",
+     "fix": "some, any (plural)"
+    }
+   ]
+  },
+  {
+   "id": "fr.avoir.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "accounting jargon, not A1 vocabulary",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.meme.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'same' is the adjective sense, not the adverb",
+     "fix": "even"
+    }
+   ]
+  },
+  {
+   "id": "fr.entendre.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'to intend' is a wrong translation (that is avoir l'intention de)",
+     "fix": "to hear; to mean"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.est-ce",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'is it' alone is misleading; the parenthetical is a context note",
+     "fix": "question marker"
+    }
+   ]
+  },
+  {
+   "id": "fr.ok.intj",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "Final vowel should be open ɛ, not close e",
+     "fix": "ɔkɛ"
+    }
+   ]
+  },
+  {
+   "id": "fr.leur.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss includes determiner sense 'their', wrong for a pronoun entry",
+     "fix": "to them"
+    }
+   ]
+  },
+  {
+   "id": "fr.leur.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss includes pronoun sense 'to them', wrong for a determiner entry",
+     "fix": "their"
+    }
+   ]
+  },
+  {
+   "id": "fr.parent.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss mentions the inflected plural form",
+     "fix": "relative; parent"
+    }
+   ]
+  },
+  {
+   "id": "fr.toilette.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss is cut off and includes a context phrase in parentheses",
+     "fix": "washing; toilets"
+    }
+   ]
+  },
+  {
+   "id": "fr.plat.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'flat' is an adjective sense, not the noun",
+     "fix": "dish; plate (of food)"
+    }
+   ]
+  },
+  {
+   "id": "fr.se-regarder.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "gloss is cut off mid-word",
+     "fix": "to look at oneself/each other"
+    }
+   ]
+  },
+  {
+   "id": "fr.bete.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "mentions adjective sense inside a noun entry",
+     "fix": "animal; beast"
+    }
+   ]
+  },
+  {
+   "id": "fr.anniversaire.adj",
+   "problems": [
+    {
+     "field": "pos",
+     "why": "anniversaire is a noun, not an adjective",
+     "fix": "noun"
+    },
+    {
+     "field": "gender",
+     "why": "missing gender for a noun entry",
+     "fix": "m"
+    },
+    {
+     "field": "gloss",
+     "why": "vague; the basic senses are missing",
+     "fix": "birthday; anniversary"
+    }
+   ]
+  },
+  {
+   "id": "fr.voisin.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'neighbour' is the noun sense, not the adjective",
+     "fix": "neighbouring; next-door"
+    }
+   ]
+  },
+  {
+   "id": "fr.bienvenu.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "the everyday noun meaning 'welcome' is la bienvenue (f); bienvenu as a noun is rare",
+     "fix": "f"
+    }
+   ]
+  },
+  {
+   "id": "fr.hamburger.noun",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "vowel in second syllable wrong; not 'bu' in France pronunciation",
+     "fix": "ɑ̃bœʁɡœʁ"
+    }
+   ]
+  },
+  {
+   "id": "fr.dix-sept.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "doubled consonant symbol incorrect; single /s/",
+     "fix": "disɛt"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.sont-elles",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected verb form with agreement, not a set phrase; should not be its own record",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.autre.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "same form serves both genders (un/une autre); should not be marked m only",
+     "fix": "mf"
+    }
+   ]
+  },
+  {
+   "id": "fr.quatre-vingt-dix.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "number tagged as noun; wrong part of speech",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.autre.adv",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "autre is not an adverb; the gloss also cites a phrase (autre chose) rather than the word itself",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.gens.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "gens is grammatically masculine, not common of both genders",
+     "fix": "m"
+    }
+   ]
+  },
+  {
+   "id": "fr.raison.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'to be right' is a verb phrase (avoir raison), not a sense of the noun",
+     "fix": "reason"
+    }
+   ]
+  },
+  {
+   "id": "fr.affaires.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected plural form duplicating fr.affaire.noun; the 'business/belongings' sense belongs on the singular entry",
+     "fix": null
+    },
+    {
+     "field": "plural",
+     "why": "regular plural 'affaires' incorrectly listed as irregular",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.amuser.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "trailing 'e' is not pronounced; final schwa must not appear in France pronunciation",
+     "fix": "amyze"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.laissez-moi",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected imperative form with clitic pronoun, not a lemma; also gloss includes a context phrase",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.terrible.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'terrific' is misleading without a register note; the positive sense is informal slang",
+     "fix": "terrible, awful; fam. great"
+    }
+   ]
+  },
+  {
+   "id": "fr.vacance.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "singular 'vacance' means vacancy; 'holidays' is the plural 'les vacances'",
+     "fix": "vacancy"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.dites-moi",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected imperative verb form with clitic, not a lexical entry",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.supporter.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'to support' is a false friend; supporter means to bear/stand, not to support",
+     "fix": "to bear, to stand"
+    }
+   ]
+  },
+  {
+   "id": "fr.personnel.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'staff' is the separate noun personnel; wrong sense for the adjective entry",
+     "fix": "personal"
+    }
+   ]
+  },
+  {
+   "id": "fr.etranger.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'abroad' is à l'étranger, a different usage; entry is the noun 'foreigner'",
+     "fix": "foreigner"
+    }
+   ]
+  },
+  {
+   "id": "fr.charmant.adj",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "ʁ appears where the r of 'char-' should be; r missing",
+     "fix": "ʃaʁˈmɑ̃"
+    }
+   ]
+  },
+  {
+   "id": "fr.enorme.adj",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "ʁ appears where the r of '-norm-' should be; r missing",
+     "fix": "enɔʁˈm"
+    }
+   ]
+  },
+  {
+   "id": "fr.portable.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'mobile phone' is the noun 'un portable', not the adjective",
+     "fix": "portable, carryable"
+    }
+   ]
+  },
+  {
+   "id": "fr.marie.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "lemma 'marié' is the masculine form; marked f",
+     "fix": "m"
+    },
+    {
+     "field": "gloss",
+     "why": "'bride' is the feminine mariée; misleading for this form",
+     "fix": "married man; groom"
+    }
+   ]
+  },
+  {
+   "id": "fr.policier.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "contains context label '(film)'",
+     "fix": "police officer; crime (adj)"
+    }
+   ]
+  },
+  {
+   "id": "fr.stop.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Quebec says 'faire du pouce' for hitchhiking, not 'stop'",
+     "fix": "Quebec: faire du pouce"
+    }
+   ]
+  },
+  {
+   "id": "fr.objet.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "'subject' is a misleading translation of objet",
+     "fix": "object, item; purpose"
+    }
+   ]
+  },
+  {
+   "id": "fr.meme.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "même is an adjective/adverb, not a pronoun; gloss reflects wrong part of speech",
+     "fix": "same; even"
+    }
+   ]
+  },
+  {
+   "id": "fr.rigoler.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "rigoler means to joke/fool around, not 'to laugh' (rire)",
+     "fix": "to joke around, mess about"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.sont-ils",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected verb form (être + pronoun), not a lexical entry",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.fais-le",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected imperative form with clitic pronoun, not a lexical entry",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.a-t-elle",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "inflected verb form (avoir + pronoun inversion), not a lexical entry",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.idiote.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "feminine form listed as lemma; the base adjective is 'idiot' (fem 'idiote')",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.mode.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "stray '(m)' marker in gloss; mode is feminine and the tag misleads",
+     "fix": "fashion; method, mode"
+    }
+   ]
+  },
+  {
+   "id": "fr.vider.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "transcription 'vide' is the adjective/noun, missing final consonant of the infinitive",
+     "fix": "vide"
+    }
+   ]
+  }
+ ]
+}

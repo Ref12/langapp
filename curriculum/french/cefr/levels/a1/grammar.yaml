@@ -1,0 +1,206 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+# Ids are fr.a1.<slug>; verbs.yaml taught_after names the slug.
+- id: fr.a1.sounds-spelling
+  name: Sounds and spelling
+  explain: French spelling is not phonetic, but it is regular once you know the patterns; the reading aid (IPA) shows how each word really sounds.
+  forms: ['ou', 'oi', 'eau', 'ch', 'gn', 'an/en', 'on', 'un/in']
+- id: fr.a1.accents-cedilla
+  name: Accents and the cedilla
+  explain: Accents mark the vowel sound (é, è, ê), not stress; ç is a soft c before a, o, u.
+  forms: ['é', 'è', 'ê', 'à', 'ç', 'ï']
+- id: fr.a1.silent-letters
+  name: Silent final letters
+  explain: Most final consonants are silent, except often c, r, f and l (think "careful").
+  forms: ['petit', 'grand', 'parler', 'chef']
+- id: fr.a1.liaison-elision
+  name: Liaison and elision
+  explain: Before a vowel or silent h, short words drop their vowel (le + ami = l'ami) and a silent final consonant can link to the next word (les amis).
+  forms: ['l''ami', 'j''habite', 'les amis', 'vous avez']
+  concept: true
+  concept_reason: These sound and spelling changes touch almost every sentence and are invisible in the base forms learners memorise.
+- id: fr.a1.punctuation-spacing
+  name: Punctuation and capitals
+  explain: 'A space comes before ? ! : and ;, French uses « » for quotes, and days, months and nationality adjectives are not capitalised.'
+  forms: ['Ça va ?', 'lundi', 'français']
+- id: fr.a1.greetings-farewells
+  name: Greetings and goodbyes
+  explain: Bonjour works all day until evening; salut is for friends; au revoir and à bientôt close a conversation.
+  forms: ['bonjour', 'bonsoir', 'salut', 'au revoir', 'à demain']
+- id: fr.a1.subject-pronouns
+  name: Subject pronouns
+  explain: 'Each verb needs its subject: je, tu, il, elle, on, nous, vous, ils, elles; je shortens to j'' before a vowel.'
+  forms: ['je', 'tu', 'il/elle/on', 'nous', 'vous', 'ils/elles']
+- id: fr.a1.tu-vous
+  name: Tu or vous
+  explain: Use tu with friends, family, children and peers; use vous with one person you do not know well, and always for more than one person.
+  forms: ['tu es', 'vous êtes', 'tu t''appelles', 'vous vous appelez']
+  concept: true
+  concept_reason: Choosing the right form of address depends on relationship and setting, and it changes the verb ending and the pronouns in every sentence.
+- id: fr.a1.on-we
+  name: On for "we"
+  explain: In everyday French on is the usual way to say "we", and it takes the same verb form as il.
+  forms: ['on y va', 'on mange', 'on est']
+- id: fr.a1.etre-present
+  name: Être (to be)
+  explain: Être is irregular and is used for identity, nationality, jobs and states.
+  forms: ['je suis', 'tu es', 'il est', 'nous sommes', 'vous êtes', 'ils sont']
+- id: fr.a1.noun-gender
+  name: Gender of nouns
+  explain: Every noun is masculine or feminine; learn each noun with its article (un livre, une table), because the ending only helps sometimes.
+  forms: ['un livre', 'une table', 'un homme', 'une femme']
+  concept: true
+  concept_reason: Gender has no logic from meaning for English speakers, and articles, adjectives and pronouns all must agree with it.
+- id: fr.a1.noun-plural
+  name: Plural of nouns
+  explain: Add -s (usually silent); nouns in -s, -x, -z do not change, and -eau, -al, -ail nouns have their own plurals.
+  forms: ['des livres', 'un bras / des bras', 'un gâteau / des gâteaux', 'un cheval / des chevaux']
+- id: fr.a1.definite-articles
+  name: Definite articles
+  explain: Le, la, l' and les mean "the" and also introduce general things (J'aime le café).
+  forms: ['le garçon', 'la fille', 'l''école', 'les enfants']
+- id: fr.a1.indefinite-articles
+  name: Indefinite articles
+  explain: Un, une and des mean "a", "an" or "some"; des is the plural of both.
+  forms: ['un ami', 'une amie', 'des amis']
+- id: fr.a1.avoir-present
+  name: Avoir (to have)
+  explain: Avoir is irregular; it says what you have and also age and some feelings.
+  forms: ['j''ai', 'tu as', 'il a', 'nous avons', 'vous avez', 'ils ont']
+- id: fr.a1.age-avoir
+  name: Age and feelings with avoir
+  explain: French says "have" for age and for hungry, thirsty, hot, cold, afraid, right and sleepy.
+  forms: ['j''ai vingt ans', 'il a faim', 'elle a froid', 'tu as raison']
+- id: fr.a1.negation
+  name: Negation with ne ... pas
+  explain: Put ne (n' before a vowel) before the verb and pas after it; in speech ne is often dropped.
+  forms: ['je ne parle pas', 'il n''est pas ici', 'je n''ai pas de frère']
+- id: fr.a1.adjective-agreement
+  name: Adjective agreement
+  explain: 'An adjective agrees with its noun in gender and number: add -e for feminine and -s for plural, with some regular changes and irregular pairs.'
+  forms: ['petit / petite', 'grand / grands', 'heureux / heureuse', 'beau / belle']
+  concept: true
+  concept_reason: Agreement changes both spelling and sound in many adjectives, and the learner must apply it on every noun phrase.
+- id: fr.a1.adjective-position
+  name: Where adjectives go
+  explain: Most adjectives follow the noun, but a few short common ones (petit, grand, bon, beau, jeune, vieux, nouveau) come before it.
+  forms: ['une voiture rouge', 'un petit chat', 'une bonne idée']
+- id: fr.a1.nationalities-jobs
+  name: Nationalities and jobs
+  explain: Nationalities and jobs follow être without an article and are lowercase; many have a feminine form.
+  forms: ['Je suis français', 'Elle est médecin', 'Il est étudiant']
+- id: fr.a1.questions-intonation
+  name: Yes/no questions
+  explain: Raise your voice at the end, or put est-ce que in front of the statement; both are everyday French.
+  forms: ['Tu parles français ?', 'Est-ce que tu habites ici ?']
+- id: fr.a1.question-words
+  name: Question words
+  explain: Qui, que, où, quand, comment, combien and pourquoi open questions; with est-ce que they keep the normal word order.
+  forms: ['Où habites-tu ?', 'Comment vous appelez-vous ?', 'Combien ça coûte ?', 'Pourquoi pas ?']
+- id: fr.a1.c-est-il-est
+  name: C'est and il est
+  explain: Use c'est for identifying (c'est un livre, c'est Marie) and il/elle est with an adjective or job; ce sont names several things.
+  forms: ['c''est un livre', 'c''est moi', 'il est grand', 'ce sont mes amis']
+- id: fr.a1.il-y-a
+  name: Il y a
+  explain: Il y a means "there is" and "there are", and it does not change for the plural.
+  forms: ['il y a un café', 'il y a deux chats', 'il n''y a pas de lait']
+- id: fr.a1.present-er
+  name: Present of -er verbs
+  explain: Drop -er and add -e, -es, -e, -ons, -ez, -ent; the singular and ils forms sound the same.
+  forms: ['je parle', 'tu parles', 'il parle', 'nous parlons', 'vous parlez', 'ils parlent']
+- id: fr.a1.present-ir
+  name: Present of -ir verbs
+  explain: Verbs like finir add -is, -is, -it, -issons, -issez, -issent to the stem.
+  forms: ['je finis', 'nous finissons', 'ils finissent']
+- id: fr.a1.present-re
+  name: Present of -re verbs
+  explain: Drop -re and add -s, -s, nothing, -ons, -ez, -ent.
+  forms: ['je vends', 'il vend', 'nous vendons', 'ils vendent']
+- id: fr.a1.spell-change-present
+  name: Spelling-change -er verbs
+  explain: 'Some -er verbs change a letter to keep the sound: manger keeps e (nous mangeons), commencer takes ç, acheter takes è, appeler doubles l, payer can change y to i.'
+  forms: ['nous mangeons', 'nous commençons', 'j''achète', 'j''appelle', 'je paie']
+- id: fr.a1.aller-present
+  name: Aller (to go)
+  explain: Aller is irregular; it also lets you ask how someone is.
+  forms: ['je vais', 'tu vas', 'il va', 'nous allons', 'vous allez', 'ils vont']
+- id: fr.a1.faire-present
+  name: Faire (to do, to make)
+  explain: Faire is irregular and appears in many everyday expressions about weather, sport and chores.
+  forms: ['je fais', 'tu fais', 'il fait', 'nous faisons', 'vous faites', 'ils font']
+- id: fr.a1.irregular-present
+  name: Other common irregular verbs
+  explain: A few very frequent verbs have their own present forms and are learned one by one.
+  forms: ['je prends', 'je viens', 'je vois', 'je dis', 'je sais', 'je mets']
+- id: fr.a1.modal-verbs
+  name: Pouvoir, vouloir, devoir
+  explain: These three verbs are followed by an infinitive to say can, want and must; je voudrais is the polite way to ask for something.
+  forms: ['je peux', 'je veux', 'je dois', 'je voudrais manger']
+- id: fr.a1.pronominal-present
+  name: Pronominal verbs
+  explain: Verbs like se lever use a pronoun that matches the subject (me, te, se, nous, vous, se), especially for the daily routine.
+  forms: ['je me lève', 'tu t''appelles', 'nous nous couchons']
+  concept: true
+  concept_reason: The reflexive pronoun is an extra word that agrees with the subject and moves around in questions and negatives, which English has no equivalent for.
+- id: fr.a1.contractions
+  name: À and de with the article
+  explain: À + le = au, à + les = aux, de + le = du, de + les = des; with la and l' nothing changes.
+  forms: ['au café', 'aux États-Unis', 'du pain', 'à la maison']
+- id: fr.a1.partitive-articles
+  name: Partitive articles
+  explain: Du, de la, de l' say "some" of something you cannot count; after a negative or a quantity they become de.
+  forms: ['du pain', 'de la salade', 'de l''eau', 'je ne bois pas de café']
+  concept: true
+  concept_reason: English leaves this article out, so learners drop it, and its change to de after negatives and quantities confuses.
+- id: fr.a1.quantity
+  name: Quantities with de
+  explain: Beaucoup, un peu, assez and trop take de, with no article after it; so do bottles, kilos and other measures.
+  forms: ['beaucoup de gens', 'un peu de sel', 'une bouteille d''eau']
+- id: fr.a1.possessives
+  name: Possessive adjectives
+  explain: Mon, ma, mes, ton, ta, tes, son, sa, ses, notre, votre, leur agree with the thing owned, not the owner; mon is used before a vowel even for feminine nouns.
+  forms: ['mon père', 'ma mère', 'mes amis', 'mon amie', 'notre maison']
+- id: fr.a1.demonstratives
+  name: Demonstratives
+  explain: Ce, cet, cette and ces mean "this" or "that"; add -ci or -là to tell them apart.
+  forms: ['ce livre', 'cet homme', 'cette table', 'ces gens']
+- id: fr.a1.stressed-pronouns
+  name: Stressed pronouns
+  explain: Moi, toi, lui, elle, nous, vous, eux, elles are used alone, after prepositions and for emphasis.
+  forms: ['moi aussi', 'avec toi', 'chez lui', 'et vous ?']
+- id: fr.a1.numbers-0-20
+  name: Numbers 0 to 20
+  explain: The numbers from zéro to vingt are learned as a group, with some silent final letters and liaison.
+  forms: ['un', 'deux', 'trois', 'dix', 'quinze', 'vingt']
+- id: fr.a1.numbers-21-100
+  name: Numbers 21 to 100
+  explain: Tens are built regularly up to soixante, then 70 is soixante-dix and 80 is quatre-vingts; et is used for 21, 31, 41, 51, 61.
+  forms: ['vingt et un', 'trente-deux', 'soixante-dix', 'quatre-vingts', 'quatre-vingt-dix']
+- id: fr.a1.prepositions-place
+  name: Prepositions of place
+  explain: Dans, sur, sous, devant, derrière, à côté de and chez say where something is.
+  forms: ['dans la chambre', 'sur la table', 'chez moi', 'à côté du parc']
+- id: fr.a1.cities-countries
+  name: To, in and from places
+  explain: Use à for cities, en for feminine countries, au for masculine ones and aux for plural ones; from is de, d' or du.
+  forms: ['à Paris', 'en France', 'au Canada', 'aux États-Unis', 'de Lyon']
+- id: fr.a1.time-and-dates
+  name: Time, days and dates
+  explain: Say il est trois heures et demie, use le with a day for a habit (le lundi) and no article for a single day.
+  forms: ['il est huit heures', 'à midi', 'lundi', 'le trois mai']
+- id: fr.a1.weather-impersonal
+  name: Weather and il faut
+  explain: Weather uses il fait and il y a, and il faut means "it is necessary".
+  forms: ['il fait froid', 'il pleut', 'il y a du soleil', 'il faut manger']
+- id: fr.a1.futur-proche
+  name: Near future with aller
+  explain: Aller in the present plus an infinitive says what you are going to do.
+  forms: ['je vais manger', 'on va partir', 'nous allons voir']
+- id: fr.a1.aimer-likes
+  name: Likes and dislikes
+  explain: Aimer, adorer, détester and préférer take an article before a noun and an infinitive for actions.
+  forms: ['j''aime le thé', 'j''adore danser', 'je préfère le vélo']
+- id: fr.a1.conjunctions
+  name: Joining ideas
+  explain: Et, mais, ou, parce que, donc and alors join ideas; parce que shortens to parce qu' before a vowel.
+  forms: ['et', 'mais', 'ou', 'parce que', 'alors']

@@ -1,0 +1,1810 @@
+{
+ "model": "claude-sonnet-5.5",
+ "groups": 147,
+ "decisions": {
+  "il y a": {
+   "records": [
+    {
+     "id": "fr.phrase.il-y-a",
+     "action": "fix",
+     "set": {
+      "ipa": "ilja"
+     }
+    }
+   ]
+  },
+  "tout de suite": {
+   "records": [
+    {
+     "id": "fr.phrase.tout-de-suite",
+     "action": "keep"
+    }
+   ]
+  },
+  "être": {
+   "records": [
+    {
+     "id": "fr.etre.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.etre.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "being (living thing)",
+      "level": "a2"
+     }
+    }
+   ]
+  },
+  "de": {
+   "records": [
+    {
+     "id": "fr.de.prep",
+     "action": "keep"
+    },
+    {
+     "id": "fr.de.det",
+     "action": "fix",
+     "set": {
+      "gloss": "some, any (after negation/quantity)"
+     }
+    }
+   ]
+  },
+  "avoir": {
+   "records": [
+    {
+     "id": "fr.avoir.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.avoir.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "tu": {
+   "records": [
+    {
+     "id": "fr.tu.pron",
+     "action": "keep"
+    },
+    {
+     "id": "fr.tu.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "il": {
+   "records": [
+    {
+     "id": "fr.il.pron",
+     "action": "keep"
+    },
+    {
+     "id": "fr.il.det",
+     "action": "drop"
+    }
+   ]
+  },
+  "un": {
+   "records": [
+    {
+     "id": "fr.un.det",
+     "action": "keep"
+    },
+    {
+     "id": "fr.un.pron",
+     "action": "fix",
+     "set": {
+      "gloss": "one (of several)"
+     }
+    }
+   ]
+  },
+  "aller": {
+   "records": [
+    {
+     "id": "fr.aller.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to go; to feel (health)"
+     }
+    },
+    {
+     "id": "fr.aller.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "one-way ticket; outward trip",
+      "level": "a2"
+     }
+    }
+   ]
+  },
+  "en": {
+   "records": [
+    {
+     "id": "fr.en.prep",
+     "action": "fix",
+     "set": {
+      "gloss": "in; to (a place)"
+     }
+    },
+    {
+     "id": "fr.en.pron",
+     "action": "keep"
+    }
+   ]
+  },
+  "vouloir": {
+   "records": [
+    {
+     "id": "fr.vouloir.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.vouloir.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "bien": {
+   "records": [
+    {
+     "id": "fr.bien.adv",
+     "action": "keep"
+    },
+    {
+     "id": "fr.bien.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.bien.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "good, fine, nice (invariable)"
+     }
+    }
+   ]
+  },
+  "devoir": {
+   "records": [
+    {
+     "id": "fr.devoir.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.devoir.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "duty; homework"
+     }
+    }
+   ]
+  },
+  "sur": {
+   "records": [
+    {
+     "id": "fr.sur.prep",
+     "action": "keep"
+    },
+    {
+     "id": "fr.sur.adj",
+     "action": "drop"
+    },
+    {
+     "id": "fr.sur.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "parler": {
+   "records": [
+    {
+     "id": "fr.parler.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.parler.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "aimer": {
+   "records": [
+    {
+     "id": "fr.aimer.verb",
+     "action": "fix",
+     "set": {
+      "ipa": "ɛme"
+     }
+    }
+   ]
+  },
+  "bon": {
+   "records": [
+    {
+     "id": "fr.bon.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.bon.intj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.bon.noun",
+     "action": "fix",
+     "set": {
+      "level": "a2"
+     }
+    },
+    {
+     "id": "fr.bon.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "nice, pleasant (il fait bon)"
+     }
+    }
+   ]
+  },
+  "donner": {
+   "records": [
+    {
+     "id": "fr.donner.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.donner.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "pourquoi": {
+   "records": [
+    {
+     "id": "fr.pourquoi.adv",
+     "action": "keep"
+    },
+    {
+     "id": "fr.pourquoi.conj",
+     "action": "drop"
+    },
+    {
+     "id": "fr.pourquoi.noun",
+     "action": "fix",
+     "set": {
+      "level": "a2",
+      "plural": "pourquoi",
+      "gloss": "the reason behind something"
+     }
+    }
+   ]
+  },
+  "petit": null,
+  "comment": {
+   "records": [
+    {
+     "id": "fr.comment.adv",
+     "action": "keep"
+    },
+    {
+     "id": "fr.comment.conj",
+     "action": "drop"
+    },
+    {
+     "id": "fr.comment.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "peu": {
+   "records": [
+    {
+     "id": "fr.peu.noun",
+     "action": "drop"
+    },
+    {
+     "id": "fr.peu.adv",
+     "action": "keep"
+    }
+   ]
+  },
+  "sortir": {
+   "records": [
+    {
+     "id": "fr.sortir.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.sortir.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "grand": {
+   "records": [
+    {
+     "id": "fr.grand.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.grand.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.grand.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "in a big way; wide (open)",
+      "level": "a2"
+     }
+    }
+   ]
+  },
+  "beaucoup": {
+   "records": [
+    {
+     "id": "fr.beaucoup.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "a lot; much"
+     }
+    }
+   ]
+  },
+  "personne": {
+   "records": [
+    {
+     "id": "fr.personne.pron",
+     "action": "fix",
+     "set": {
+      "gloss": "nobody, no one"
+     }
+    },
+    {
+     "id": "fr.personne.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "person"
+     }
+    }
+   ]
+  },
+  "travailler": {
+   "records": [
+    {
+     "id": "fr.travailler.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to work"
+     }
+    }
+   ]
+  },
+  "mal": {
+   "records": [
+    {
+     "id": "fr.mal.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "badly; poorly"
+     }
+    },
+    {
+     "id": "fr.mal.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.mal.adj",
+     "action": "fix",
+     "set": {
+      "fem": "",
+      "gloss": "bad (set phrases); unwell"
+     }
+    }
+   ]
+  },
+  "eau": {
+   "records": [
+    {
+     "id": "fr.eau.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "coucher": {
+   "records": [
+    {
+     "id": "fr.coucher.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to put to bed; to lay down"
+     }
+    },
+    {
+     "id": "fr.coucher.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "lever": {
+   "records": [
+    {
+     "id": "fr.lever.verb",
+     "action": "keep"
+    },
+    {
+     "id": "fr.lever.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "getting up; sunrise",
+      "level": "a2"
+     }
+    }
+   ]
+  },
+  "café": {
+   "records": [
+    {
+     "id": "fr.cafe.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.cafe.adj",
+     "action": "drop"
+    }
+   ]
+  },
+  "bras": {
+   "records": [
+    {
+     "id": "fr.bras.noun",
+     "action": "fix",
+     "set": {
+      "ipa": "bʁa"
+     }
+    }
+   ]
+  },
+  "hôpital": {
+   "records": [
+    {
+     "id": "fr.hopital.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "hôtel": {
+   "records": [
+    {
+     "id": "fr.hotel.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "hotel"
+     }
+    }
+   ]
+  },
+  "cheveu": {
+   "records": [
+    {
+     "id": "fr.cheveu.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "a single hair (on the head)"
+     }
+    }
+   ]
+  },
+  "blanc": {
+   "records": [
+    {
+     "id": "fr.blanc.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.blanc.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "white (color); white wine",
+      "fem": ""
+     }
+    }
+   ]
+  },
+  "table": {
+   "records": [
+    {
+     "id": "fr.table.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "table (furniture)"
+     }
+    }
+   ]
+  },
+  "derrière": {
+   "records": [
+    {
+     "id": "fr.derriere.prep",
+     "action": "keep"
+    },
+    {
+     "id": "fr.derriere.adv",
+     "action": "keep",
+     "set": {
+      "gloss": "behind; at the back"
+     }
+    },
+    {
+     "id": "fr.derriere.noun",
+     "action": "fix",
+     "set": {
+      "level": "a2",
+      "gloss": "back part; rear; bottom"
+     }
+    }
+   ]
+  },
+  "après-midi": {
+   "records": [
+    {
+     "id": "fr.apres-midi.noun",
+     "action": "fix",
+     "set": {
+      "plural": "après-midi"
+     }
+    }
+   ]
+  },
+  "professeur": {
+   "records": [
+    {
+     "id": "fr.professeur.noun",
+     "action": "fix",
+     "set": {
+      "gender": "mf",
+      "fem": "professeure"
+     }
+    }
+   ]
+  },
+  "glace": {
+   "records": [
+    {
+     "id": "fr.glace.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "ice; ice cream"
+     }
+    }
+   ]
+  },
+  "neuf": {
+   "records": [
+    {
+     "id": "fr.neuf.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "new; brand new"
+     }
+    },
+    {
+     "id": "fr.neuf.det",
+     "action": "keep"
+    }
+   ]
+  },
+  "vert": {
+   "records": [
+    {
+     "id": "fr.vert.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.vert.noun",
+     "action": "fix",
+     "set": {
+      "fem": ""
+     }
+    }
+   ]
+  },
+  "déjeuner": {
+   "records": [
+    {
+     "id": "fr.dejeuner.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: dîner (lunch)"
+     }
+    },
+    {
+     "id": "fr.dejeuner.verb",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: dîner"
+     }
+    }
+   ]
+  },
+  "pomme de terre": {
+   "records": [
+    {
+     "id": "fr.pomme-de-terre.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: patate",
+      "plural": "pommes de terre"
+     }
+    }
+   ]
+  },
+  "deuxième": {
+   "records": [
+    {
+     "id": "fr.deuxieme.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.deuxieme.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "second one; second floor"
+     }
+    }
+   ]
+  },
+  "infirmier": {
+   "records": [
+    {
+     "id": "fr.infirmier.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.infirmier.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "nursing; of nurses",
+      "level": "a2"
+     }
+    }
+   ]
+  },
+  "étudiant": {
+   "records": [
+    {
+     "id": "fr.etudiant.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.etudiant.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "student (attributive); of students"
+     }
+    }
+   ]
+  },
+  "chocolat": {
+   "records": [
+    {
+     "id": "fr.chocolat.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.chocolat.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "chocolate-coloured"
+     }
+    }
+   ]
+  },
+  "petit-déjeuner": {
+   "records": [
+    {
+     "id": "fr.petit-dejeuner.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: déjeuner",
+      "plural": "petits-déjeuners"
+     }
+    }
+   ]
+  },
+  "gris": {
+   "records": [
+    {
+     "id": "fr.gris.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "grey"
+     }
+    },
+    {
+     "id": "fr.gris.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "beurre": {
+   "records": [
+    {
+     "id": "fr.beurre.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.beurre.adj",
+     "action": "drop"
+    }
+   ]
+  },
+  "mairie": {
+   "records": [
+    {
+     "id": "fr.mairie.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "pull": {
+   "records": [
+    {
+     "id": "fr.pull.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: chandail",
+      "plural": "pulls"
+     }
+    }
+   ]
+  },
+  "fraise": {
+   "records": [
+    {
+     "id": "fr.fraise.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "strawberry"
+     }
+    }
+   ]
+  },
+  "pharmacie": {
+   "records": [
+    {
+     "id": "fr.pharmacie.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "pharmacy; chemist's shop"
+     }
+    }
+   ]
+  },
+  "s'appeler": {
+   "records": [
+    {
+     "id": "fr.sappeler.verb",
+     "action": "fix",
+     "set": {
+      "ipa": "saple"
+     }
+    }
+   ]
+  },
+  "marron": {
+   "records": [
+    {
+     "id": "fr.marron.adj",
+     "action": "fix",
+     "set": {
+      "fem": "marron",
+      "plural": "marron"
+     }
+    },
+    {
+     "id": "fr.marron.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "chestnut (the nut)",
+      "plural": "marrons"
+     }
+    }
+   ]
+  },
+  "violet": {
+   "records": [
+    {
+     "id": "fr.violet.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.violet.noun",
+     "action": "fix",
+     "set": {
+      "fem": "",
+      "gloss": "the colour purple"
+     }
+    }
+   ]
+  },
+  "les": {
+   "records": [
+    {
+     "id": "fr.les.det",
+     "action": "keep"
+    }
+   ]
+  },
+  "des": {
+   "records": [
+    {
+     "id": "fr.des.det",
+     "action": "fix",
+     "set": {
+      "gloss": "some; plural of un/une"
+     }
+    }
+   ]
+  },
+  "rien": {
+   "records": [
+    {
+     "id": "fr.rien.pron",
+     "action": "keep"
+    },
+    {
+     "id": "fr.rien.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "trifle; mere nothing"
+     }
+    }
+   ]
+  },
+  "est-ce": {
+   "records": [
+    {
+     "id": "fr.phrase.est-ce",
+     "action": "drop"
+    }
+   ]
+  },
+  "falloir": {
+   "records": [
+    {
+     "id": "fr.falloir.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to be necessary; must (il faut)"
+     }
+    }
+   ]
+  },
+  "quelque": {
+   "records": [
+    {
+     "id": "fr.quelque.det",
+     "action": "fix",
+     "set": {
+      "gloss": "some; a few (quelques)"
+     }
+    }
+   ]
+  },
+  "même": {
+   "records": [
+    {
+     "id": "fr.meme.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "even"
+     }
+    },
+    {
+     "id": "fr.meme.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "same; very (emphasis)"
+     }
+    },
+    {
+     "id": "fr.meme.pron",
+     "action": "fix",
+     "set": {
+      "gloss": "the same one"
+     }
+    }
+   ]
+  },
+  "autre": {
+   "records": [
+    {
+     "id": "fr.autre.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.autre.pron",
+     "action": "keep"
+    },
+    {
+     "id": "fr.autre.noun",
+     "action": "fix",
+     "set": {
+      "gender": "mf"
+     }
+    },
+    {
+     "id": "fr.autre.adv",
+     "action": "drop"
+    }
+   ]
+  },
+  "entendre": {
+   "records": [
+    {
+     "id": "fr.entendre.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to hear; to understand"
+     }
+    }
+   ]
+  },
+  "ok": {
+   "records": [
+    {
+     "id": "fr.ok.intj",
+     "action": "keep"
+    }
+   ]
+  },
+  "après": {
+   "records": [
+    {
+     "id": "fr.apres.prep",
+     "action": "fix",
+     "set": {
+      "gloss": "after"
+     }
+    },
+    {
+     "id": "fr.apres.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "afterwards; then"
+     }
+    }
+   ]
+  },
+  "leur": {
+   "records": [
+    {
+     "id": "fr.leur.pron",
+     "action": "fix",
+     "set": {
+      "gloss": "to them"
+     }
+    },
+    {
+     "id": "fr.leur.det",
+     "action": "fix",
+     "set": {
+      "gloss": "their"
+     }
+    }
+   ]
+  },
+  "parent": {
+   "records": [
+    {
+     "id": "fr.parent.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "parent; relative"
+     }
+    }
+   ]
+  },
+  "docteur": {
+   "records": [
+    {
+     "id": "fr.docteur.noun",
+     "action": "fix",
+     "set": {
+      "fem": "docteure",
+      "plural": "docteurs"
+     }
+    }
+   ]
+  },
+  "roi": {
+   "records": [
+    {
+     "id": "fr.roi.noun",
+     "action": "fix",
+     "set": {
+      "fem": "reine"
+     }
+    }
+   ]
+  },
+  "fête": {
+   "records": [
+    {
+     "id": "fr.fete.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "party; festival"
+     }
+    }
+   ]
+  },
+  "anniversaire": {
+   "records": [
+    {
+     "id": "fr.anniversaire.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.anniversaire.adj",
+     "action": "drop"
+    }
+   ]
+  },
+  "droit": {
+   "records": [
+    {
+     "id": "fr.droit.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "straight; right (not left)"
+     }
+    },
+    {
+     "id": "fr.droit.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.droit.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "straight; directly"
+     }
+    }
+   ]
+  },
+  "bain": {
+   "records": [
+    {
+     "id": "fr.bain.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "bath; bathing"
+     }
+    }
+   ]
+  },
+  "asseyez-vous": {
+   "records": [
+    {
+     "id": "fr.phrase.asseyez-vous",
+     "action": "keep"
+    }
+   ]
+  },
+  "toilette": {
+   "records": [
+    {
+     "id": "fr.toilette.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "washing, grooming; toilets"
+     }
+    }
+   ]
+  },
+  "week-end": {
+   "records": [
+    {
+     "id": "fr.week-end.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: fin de semaine"
+     }
+    }
+   ]
+  },
+  "voisin": {
+   "records": [
+    {
+     "id": "fr.voisin.noun",
+     "action": "keep"
+    },
+    {
+     "id": "fr.voisin.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "neighbouring; nearby"
+     }
+    }
+   ]
+  },
+  "boule": {
+   "records": [
+    {
+     "id": "fr.boule.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "ball; sphere"
+     }
+    }
+   ]
+  },
+  "se réveiller": {
+   "records": [
+    {
+     "id": "fr.se-reveiller.verb",
+     "action": "fix",
+     "set": {
+      "ipa": "sə ʁeveje"
+     }
+    }
+   ]
+  },
+  "plat": {
+   "records": [
+    {
+     "id": "fr.plat.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "dish; course"
+     }
+    },
+    {
+     "id": "fr.plat.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "se regarder": {
+   "records": [
+    {
+     "id": "fr.se-regarder.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to look at oneself; each other"
+     }
+    }
+   ]
+  },
+  "bête": {
+   "records": [
+    {
+     "id": "fr.bete.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "animal; beast"
+     }
+    },
+    {
+     "id": "fr.bete.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "bienvenu": {
+   "records": [
+    {
+     "id": "fr.bienvenu.noun",
+     "action": "drop"
+    },
+    {
+     "id": "fr.bienvenu.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "hamburger": {
+   "records": [
+    {
+     "id": "fr.hamburger.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "sont-elles": {
+   "records": [
+    {
+     "id": "fr.phrase.sont-elles",
+     "action": "drop"
+    }
+   ]
+  },
+  "petit ami": {
+   "records": [
+    {
+     "id": "fr.petit-ami.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: chum"
+     }
+    }
+   ]
+  },
+  "grands-parents": {
+   "records": [
+    {
+     "id": "fr.grands-parents.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "dix-huit": {
+   "records": [
+    {
+     "id": "fr.dix-huit.det",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "petite amie": {
+   "records": [
+    {
+     "id": "fr.petite-amie.noun",
+     "action": "fix",
+     "set": {
+      "region_note": "Quebec: blonde",
+      "plural": "petites amies"
+     }
+    }
+   ]
+  },
+  "dix-sept": {
+   "records": [
+    {
+     "id": "fr.dix-sept.det",
+     "action": "fix",
+     "set": {
+      "ipa": "disɛt",
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "vingt-cinq": null,
+  "dix-neuf": {
+   "records": [
+    {
+     "id": "fr.dix-neuf.det",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "soixante-dix": {
+   "records": [
+    {
+     "id": "fr.soixante-dix.det",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    },
+    {
+     "id": "fr.soixante-dix.noun",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "quatre-vingts": {
+   "records": [
+    {
+     "id": "fr.quatre-vingts.det",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "quatre-vingt-dix": {
+   "records": [
+    {
+     "id": "fr.quatre-vingt-dix.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "the number ninety",
+      "level": "a1"
+     }
+    },
+    {
+     "id": "fr.quatre-vingt-dix.det",
+     "action": "fix",
+     "set": {
+      "level": "a1"
+     }
+    }
+   ]
+  },
+  "juste": {
+   "records": [
+    {
+     "id": "fr.juste.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.juste.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "just, exactly"
+     }
+    }
+   ]
+  },
+  "gens": {
+   "records": [
+    {
+     "id": "fr.gens.noun",
+     "action": "fix",
+     "set": {
+      "gender": "m"
+     }
+    }
+   ]
+  },
+  "raison": {
+   "records": [
+    {
+     "id": "fr.raison.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "reason; being right"
+     }
+    }
+   ]
+  },
+  "quelques": {
+   "records": [
+    {
+     "id": "fr.quelques.det",
+     "action": "fix",
+     "set": {
+      "ipa": "kɛlk"
+     }
+    }
+   ]
+  },
+  "super": {
+   "records": [
+    {
+     "id": "fr.super.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "plutôt": {
+   "records": [
+    {
+     "id": "fr.plutot.adv",
+     "action": "fix",
+     "set": {
+      "gloss": "rather; instead"
+     }
+    }
+   ]
+  },
+  "affaires": {
+   "records": [
+    {
+     "id": "fr.affaires.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "amuser": {
+   "records": [
+    {
+     "id": "fr.amuser.verb",
+     "action": "keep"
+    }
+   ]
+  },
+  "allons-y": {
+   "records": [
+    {
+     "id": "fr.phrase.allons-y",
+     "action": "keep"
+    }
+   ]
+  },
+  "prévenir": {
+   "records": [
+    {
+     "id": "fr.prevenir.verb",
+     "action": "keep"
+    }
+   ]
+  },
+  "passé": {
+   "records": [
+    {
+     "id": "fr.passe.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "past, bygone; last (of a time period)"
+     }
+    }
+   ]
+  },
+  "laissez-moi": {
+   "records": [
+    {
+     "id": "fr.phrase.laissez-moi",
+     "action": "fix",
+     "set": {
+      "gloss": "let me (do something)"
+     }
+    }
+   ]
+  },
+  "secret": {
+   "records": [
+    {
+     "id": "fr.secret.noun",
+     "action": "fix",
+     "set": {
+      "fem": "",
+      "gloss": "secret (something kept hidden)"
+     }
+    },
+    {
+     "id": "fr.secret.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "secret; hidden"
+     }
+    }
+   ]
+  },
+  "marié": {
+   "records": [
+    {
+     "id": "fr.marie.adj",
+     "action": "keep"
+    },
+    {
+     "id": "fr.marie.noun",
+     "action": "fix",
+     "set": {
+      "gender": "m",
+      "gloss": "groom; newlywed man"
+     }
+    }
+   ]
+  },
+  "terrible": {
+   "records": [
+    {
+     "id": "fr.terrible.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "terrible; fam. great, terrific"
+     }
+    }
+   ]
+  },
+  "peau": {
+   "records": [
+    {
+     "id": "fr.peau.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "vacance": {
+   "records": [
+    {
+     "id": "fr.vacance.noun",
+     "action": "drop"
+    }
+   ]
+  },
+  "dites-moi": null,
+  "dommage": {
+   "records": [
+    {
+     "id": "fr.dommage.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "damage; a pity"
+     }
+    }
+   ]
+  },
+  "baisser": {
+   "records": [
+    {
+     "id": "fr.baisser.verb",
+     "action": "fix",
+     "set": {
+      "ipa": "bɛse"
+     }
+    }
+   ]
+  },
+  "note": {
+   "records": [
+    {
+     "id": "fr.note.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "school grade; written note"
+     }
+    }
+   ]
+  },
+  "supporter": {
+   "records": [
+    {
+     "id": "fr.supporter.verb",
+     "action": "fix",
+     "set": {
+      "gloss": "to bear, to put up with"
+     }
+    }
+   ]
+  },
+  "nettoyer": {
+   "records": [
+    {
+     "id": "fr.nettoyer.verb",
+     "action": "fix",
+     "set": {
+      "ipa": "nɛtwaje"
+     }
+    }
+   ]
+  },
+  "personnel": {
+   "records": [
+    {
+     "id": "fr.personnel.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "personal"
+     }
+    }
+   ]
+  },
+  "étranger": {
+   "records": [
+    {
+     "id": "fr.etranger.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "foreigner"
+     }
+    },
+    {
+     "id": "fr.etranger.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "foreign"
+     }
+    }
+   ]
+  },
+  "policier": {
+   "records": [
+    {
+     "id": "fr.policier.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "police officer",
+      "plural": "policiers"
+     }
+    }
+   ]
+  },
+  "portable": {
+   "records": [
+    {
+     "id": "fr.portable.adj",
+     "action": "fix",
+     "set": {
+      "gloss": "portable; easy to carry"
+     }
+    }
+   ]
+  },
+  "charmant": {
+   "records": [
+    {
+     "id": "fr.charmant.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "stop": {
+   "records": [
+    {
+     "id": "fr.stop.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "stop sign; hitchhiking",
+      "region_note": "Quebec: pouce"
+     }
+    }
+   ]
+  },
+  "énorme": {
+   "records": [
+    {
+     "id": "fr.enorme.adj",
+     "action": "keep"
+    }
+   ]
+  },
+  "objet": {
+   "records": [
+    {
+     "id": "fr.objet.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "object, item; purpose",
+      "plural": "objets"
+     }
+    }
+   ]
+  },
+  "énergie": {
+   "records": [
+    {
+     "id": "fr.energie.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "rigoler": {
+   "records": [
+    {
+     "id": "fr.rigoler.verb",
+     "action": "keep"
+    }
+   ]
+  },
+  "invité": {
+   "records": [
+    {
+     "id": "fr.invite.noun",
+     "action": "keep"
+    }
+   ]
+  },
+  "chauffeur": {
+   "records": [
+    {
+     "id": "fr.chauffeur.noun",
+     "action": "fix",
+     "set": {
+      "fem": "chauffeuse"
+     }
+    }
+   ]
+  },
+  "sont-ils": {
+   "records": [
+    {
+     "id": "fr.phrase.sont-ils",
+     "action": "drop"
+    }
+   ]
+  },
+  "pilote": {
+   "records": [
+    {
+     "id": "fr.pilote.noun",
+     "action": "fix",
+     "set": {
+      "gender": "mf"
+     }
+    }
+   ]
+  },
+  "fais-le": {
+   "records": [
+    {
+     "id": "fr.phrase.fais-le",
+     "action": "drop"
+    }
+   ]
+  },
+  "a-t-elle": {
+   "records": [
+    {
+     "id": "fr.phrase.a-t-elle",
+     "action": "drop"
+    }
+   ]
+  },
+  "idiote": {
+   "records": [
+    {
+     "id": "fr.idiote.adj",
+     "action": "drop"
+    }
+   ]
+  },
+  "mode": {
+   "records": [
+    {
+     "id": "fr.mode.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "fashion; trend"
+     }
+    }
+   ]
+  },
+  "sommeil": {
+   "records": [
+    {
+     "id": "fr.sommeil.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "sleep"
+     }
+    }
+   ]
+  },
+  "tâche": {
+   "records": [
+    {
+     "id": "fr.tache.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "task; chore"
+     }
+    }
+   ]
+  },
+  "vider": {
+   "records": [
+    {
+     "id": "fr.vider.verb",
+     "action": "keep"
+    }
+   ]
+  },
+  "augmenter": {
+   "records": [
+    {
+     "id": "fr.augmenter.verb",
+     "action": "keep"
+    }
+   ]
+  },
+  "secrétaire": {
+   "records": [
+    {
+     "id": "fr.secretaire.noun",
+     "action": "fix",
+     "set": {
+      "gloss": "secretary"
+     }
+    }
+   ]
+  }
+ }
+}

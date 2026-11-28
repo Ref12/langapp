@@ -1,0 +1,1272 @@
+{
+ "model": "gpt-6-luna",
+ "batches": 30,
+ "failed_batches": 0,
+ "flags": [
+  {
+   "id": "fr.phrase.il-y-a",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The sequence is pronounced with a glide, not three separate vowels.",
+     "fix": "ilja"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.tout-de-suite",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The pronunciation omits de.",
+     "fix": "tu də sɥit"
+    }
+   ]
+  },
+  {
+   "id": "fr.aller.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To be (health)” describes a phrase, not the verb’s general meaning.",
+     "fix": "to go; to fare"
+    }
+   ]
+  },
+  {
+   "id": "fr.en.prep",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Of it” is a pronoun meaning, not a preposition meaning.",
+     "fix": "in; to (a place)"
+    }
+   ]
+  },
+  {
+   "id": "fr.beaucoup.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Many” usually translates beaucoup de, not beaucoup alone.",
+     "fix": "a lot; much"
+    }
+   ]
+  },
+  {
+   "id": "fr.personne.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Person” is the noun sense, not the pronoun.",
+     "fix": "nobody"
+    }
+   ]
+  },
+  {
+   "id": "fr.un.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Someone” is not a usual equivalent of un alone.",
+     "fix": "one"
+    }
+   ]
+  },
+  {
+   "id": "fr.travailler.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To study” is misleading as a direct beginner equivalent.",
+     "fix": "to work"
+    }
+   ]
+  },
+  {
+   "id": "fr.mal.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss repeats “badly” and “wrong” is not the right form.",
+     "fix": "badly; wrongly"
+    }
+   ]
+  },
+  {
+   "id": "fr.personne.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Nobody” is the pronoun sense, not the noun.",
+     "fix": "person"
+    }
+   ]
+  },
+  {
+   "id": "fr.coucher.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss confuses coucher with the reflexive se coucher.",
+     "fix": "to put to bed; to lay down"
+    }
+   ]
+  },
+  {
+   "id": "fr.bras.noun",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The France pronunciation has /a/, not /ɑ/.",
+     "fix": "bʁa"
+    }
+   ]
+  },
+  {
+   "id": "fr.hotel.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Town hall” applies to the phrase hôtel de ville, not hôtel alone.",
+     "fix": "hotel"
+    }
+   ]
+  },
+  {
+   "id": "fr.table.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Desk” is misleading for table on its own.",
+     "fix": "table"
+    }
+   ]
+  },
+  {
+   "id": "fr.apres-midi.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "Après-midi can be masculine or feminine with the same form.",
+     "fix": "mf"
+    }
+   ]
+  },
+  {
+   "id": "fr.professeur.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "The feminine form professeure is used in France.",
+     "fix": "professeure"
+    }
+   ]
+  },
+  {
+   "id": "fr.bon.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss does not clearly convey this adverbial use.",
+     "fix": "well (of smell or taste)"
+    }
+   ]
+  },
+  {
+   "id": "fr.sur.adj",
+   "problems": [
+    {
+     "field": "level",
+     "why": "“Sour” is a rare, non-beginner meaning of sur.",
+     "fix": "c1"
+    }
+   ]
+  },
+  {
+   "id": "fr.devoir.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss includes a parenthetical French form.",
+     "fix": "duty; homework"
+    }
+   ]
+  },
+  {
+   "id": "fr.glace.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Quebec commonly uses a different term for ice cream.",
+     "fix": "Quebec: crème glacée (ice cream)"
+    }
+   ]
+  },
+  {
+   "id": "fr.dejeuner.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "In Quebec, déjeuner usually means breakfast; lunch is dîner.",
+     "fix": "Quebec: dîner (lunch)"
+    }
+   ]
+  },
+  {
+   "id": "fr.blanc.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "Blanche is the feminine form of the adjective, not this noun.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.pomme-de-terre.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Patate is commonly used for potato in Quebec.",
+     "fix": "Quebec: patate"
+    }
+   ]
+  },
+  {
+   "id": "fr.dejeuner.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The vowel in déjeuner is /œ/, not /ø/.",
+     "fix": "deʒœne"
+    },
+    {
+     "field": "region_note",
+     "why": "In Quebec, dîner means “to have lunch.”",
+     "fix": "Quebec: dîner"
+    }
+   ]
+  },
+  {
+   "id": "fr.petit-dejeuner.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "In Quebec, déjeuner is the usual word for breakfast.",
+     "fix": "Quebec: déjeuner"
+    }
+   ]
+  },
+  {
+   "id": "fr.mairie.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Hôtel de ville is the usual Quebec term for town hall.",
+     "fix": "Quebec: hôtel de ville"
+    }
+   ]
+  },
+  {
+   "id": "fr.pull.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Chandail is the usual Quebec word for a sweater.",
+     "fix": "Quebec: chandail"
+    }
+   ]
+  },
+  {
+   "id": "fr.mal.adj",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "Mala is not a French feminine form; mal is invariable.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.pet it.adv",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Adverbial petit is uncommon and mainly appears in set uses.",
+     "fix": "b2"
+    }
+   ]
+  },
+  {
+   "id": "fr.vert.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "As a noun for the colour, vert has no feminine form.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.parler.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "The noun meaning a way of speaking is not beginner vocabulary.",
+     "fix": "b2"
+    }
+   ]
+  },
+  {
+   "id": "fr.etudiant.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "As an adjective, étudiant means student-related, not studying.",
+     "fix": "student; for students"
+    }
+   ]
+  },
+  {
+   "id": "fr.grand.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Grand as an adverb means on a large scale, not greatly or much.",
+     "fix": "on a large scale"
+    },
+    {
+     "field": "level",
+     "why": "This adverbial use is uncommon and mostly appears in set phrases.",
+     "fix": "b2"
+    }
+   ]
+  },
+  {
+   "id": "fr.sappeler.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The reflexive pronoun is pronounced.",
+     "fix": "saple"
+    }
+   ]
+  },
+  {
+   "id": "fr.sortir.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "The noun for an outing is sortie, not sortir.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.lever.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Lever means a tool in English, not in French.",
+     "fix": "getting up; rising"
+    }
+   ]
+  },
+  {
+   "id": "fr.marron.adj",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Brun is the usual Quebec word for this colour.",
+     "fix": "Quebec: brun"
+    }
+   ]
+  },
+  {
+   "id": "fr.avoir.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "This accounting sense is specialist vocabulary.",
+     "fix": "c1"
+    }
+   ]
+  },
+  {
+   "id": "fr.tu.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Tu is a pronoun, not a noun.",
+     "fix": "familiar singular you"
+    }
+   ]
+  },
+  {
+   "id": "fr.infirmier.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss includes a noun sense.",
+     "fix": "nursing; of a nurse"
+    }
+   ]
+  },
+  {
+   "id": "fr.chocolat.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss includes a noun sense.",
+     "fix": "chocolate-coloured"
+    }
+   ]
+  },
+  {
+   "id": "fr.violet.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "Violette is a separate noun, not this noun's feminine form.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.comment.noun",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Using comment as a noun is uncommon and abstract.",
+     "fix": "b2"
+    }
+   ]
+  },
+  {
+   "id": "fr.beurre.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "Beurre is not a standard standalone adjective with these senses.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.il.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Il is a pronoun, not the masculine article.",
+     "fix": "he; it"
+    }
+   ]
+  },
+  {
+   "id": "fr.sur.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "Sur is not a noun meaning sour taste.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.de.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "De does not mean “indefinite article” by itself.",
+     "fix": "of; from"
+    }
+   ]
+  },
+  {
+   "id": "fr.donner.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "The card-game noun is donne, not donner.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.des.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“The (plural indefinite)” mixes two article meanings.",
+     "fix": "some; plural indefinite article"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.est-ce",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is an incomplete question construction, not a standalone phrase.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.falloir.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To need” suggests a direct verb equivalent; falloir is impersonal.",
+     "fix": "to be necessary"
+    }
+   ]
+  },
+  {
+   "id": "fr.meme.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Same” is not an adverb meaning of même.",
+     "fix": "even"
+    }
+   ]
+  },
+  {
+   "id": "fr.quelque.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“A few” corresponds to the plural quelques.",
+     "fix": "some"
+    }
+   ]
+  },
+  {
+   "id": "fr.entendre.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To intend” is not a usual beginner meaning of entendre.",
+     "fix": "to hear; to understand"
+    }
+   ]
+  },
+  {
+   "id": "fr.apres.prep",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Afterwards” is an adverb, but this entry is marked as a preposition.",
+     "fix": "after"
+    }
+   ]
+  },
+  {
+   "id": "fr.leur.pron",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Their” is the possessive meaning, not this pronoun.",
+     "fix": "to them"
+    }
+   ]
+  },
+  {
+   "id": "fr.parent.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "The feminine noun form is missing.",
+     "fix": "parente"
+    },
+    {
+     "field": "gloss",
+     "why": "The gloss includes a plural inflection.",
+     "fix": "parent; relative"
+    }
+   ]
+  },
+  {
+   "id": "fr.docteur.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "A feminine noun form is missing.",
+     "fix": "docteure"
+    }
+   ]
+  },
+  {
+   "id": "fr.fete.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Holiday” can mislead learners; fête means a celebration.",
+     "fix": "party; celebration; festival"
+    }
+   ]
+  },
+  {
+   "id": "fr.roi.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "The feminine noun form is missing.",
+     "fix": "reine"
+    }
+   ]
+  },
+  {
+   "id": "fr.leur.det",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To them” is the pronoun meaning, not the possessive determiner.",
+     "fix": "their"
+    }
+   ]
+  },
+  {
+   "id": "fr.bain.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Bathe” is a verb, not a noun meaning.",
+     "fix": "bath; bathing"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.asseyez-vous",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "“Asseyez-vous” is an inflected imperative form.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.toilette.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss is malformed and incomplete.",
+     "fix": "toilet; grooming; toilet facilities"
+    }
+   ]
+  },
+  {
+   "id": "fr.week-end.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Quebec commonly uses “fin de semaine” for this meaning.",
+     "fix": "Quebec: fin de semaine"
+    }
+   ]
+  },
+  {
+   "id": "fr.boule.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Bowl” means “bol,” not “boule.”",
+     "fix": "ball; sphere"
+    }
+   ]
+  },
+  {
+   "id": "fr.se-reveiller.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The pronunciation omits the reflexive pronoun.",
+     "fix": "sə ʁeveje"
+    }
+   ]
+  },
+  {
+   "id": "fr.plat.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Flat” is an adjective, not a noun gloss here.",
+     "fix": "dish; course"
+    }
+   ]
+  },
+  {
+   "id": "fr.se-regarder.verb",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The gloss is cut off.",
+     "fix": "to look at oneself/each other"
+    }
+   ]
+  },
+  {
+   "id": "fr.bete.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The parenthetical meaning is adjectival, not nominal.",
+     "fix": "beast; animal"
+    }
+   ]
+  },
+  {
+   "id": "fr.anniversaire.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "Anniversaire is a noun, not a beginner-level adjective.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.voisin.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Neighbour” is a noun, not an adjective gloss.",
+     "fix": "neighbouring; nearby"
+    }
+   ]
+  },
+  {
+   "id": "fr.bienvenu.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "Bienvenu is primarily an adjective; the noun use is rare.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.autre.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "Autre has the same form in masculine and feminine noun use.",
+     "fix": "mf"
+    }
+   ]
+  },
+  {
+   "id": "fr.rien.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Nothing” is primarily the pronoun use; the noun means nothingness or a trifle.",
+     "fix": "nothingness; a trifle"
+    }
+   ]
+  },
+  {
+   "id": "fr.petit-ami.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Quebec commonly uses the informal word chum for a boyfriend.",
+     "fix": "Quebec: chum (informal)"
+    }
+   ]
+  },
+  {
+   "id": "fr.est-ce-que",
+   "problems": [
+    {
+     "field": "level",
+     "why": "This basic question marker is typically learned at A1.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.grands-parents.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is an inflected plural; the dictionary form is grand-parent.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.dix-huit.det",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Numbers in this range are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.petite-amie.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "Quebec commonly uses the informal word blonde for a girlfriend.",
+     "fix": "Quebec: blonde (informal)"
+    }
+   ]
+  },
+  {
+   "id": "fr.dix-sept.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The adjacent s sounds are not pronounced as a double s.",
+     "fix": "disɛt"
+    },
+    {
+     "field": "level",
+     "why": "Numbers in this range are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.dix-neuf.det",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Numbers in this range are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.vingt-cinq.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The final t of vingt is not pronounced before cinq.",
+     "fix": "vɛ̃sɛ̃k"
+    },
+    {
+     "field": "level",
+     "why": "Numbers in this range are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.est-ce-que",
+   "problems": [
+    {
+     "field": "level",
+     "why": "This basic question marker is typically learned at A1.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.soixante-dix.det",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Numbers to 100 are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.quatre-vingts.det",
+   "problems": [
+    {
+     "field": "level",
+     "why": "Numbers to 100 are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.quatre-vingt-dix.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "This is a numeral, not a noun.",
+     "fix": null
+    },
+    {
+     "field": "level",
+     "why": "Numbers to 100 are core A1 vocabulary.",
+     "fix": "a1"
+    }
+   ]
+  },
+  {
+   "id": "fr.gens.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "Usually masculine; agreement varies in some constructions, not a shared-form noun.",
+     "fix": "m"
+    }
+   ]
+  },
+  {
+   "id": "fr.raison.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“To be right” translates the phrase avoir raison, not the noun alone.",
+     "fix": "reason; correctness"
+    }
+   ]
+  },
+  {
+   "id": "fr.quelques.det",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The final schwa is not pronounced.",
+     "fix": "kɛlk"
+    }
+   ]
+  },
+  {
+   "id": "fr.juste.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Fair” is an adjective, not a meaning of juste as an adverb.",
+     "fix": "just, exactly"
+    }
+   ]
+  },
+  {
+   "id": "fr.plutot.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Sooner” suggests plus tôt, a different expression.",
+     "fix": "rather, instead"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.allons-y",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The transcription includes liaison, which the inventory excludes.",
+     "fix": "alɔ̃ i"
+    }
+   ]
+  },
+  {
+   "id": "fr.prevenir.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The pronunciation is missing a vowel in prévenir.",
+     "fix": "pʁevəniʁ"
+    }
+   ]
+  },
+  {
+   "id": "fr.passe.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Last (week)” is a contextual example, not a standalone sense.",
+     "fix": "past; bygone"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.laissez-moi",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Leave me alone” normally needs tranquille in French.",
+     "fix": "let me (do something)"
+    }
+   ]
+  },
+  {
+   "id": "fr.secret.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "Secrète is the feminine form of the adjective, not the noun.",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "id": "fr.vacance.noun",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "The holiday meaning is normally plural: vacances.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.dites-moi",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is a conjugated imperative, not a lemma.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.dommage.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Includes a context phrase.",
+     "fix": "damage; a pity"
+    }
+   ]
+  },
+  {
+   "id": "fr.baisser.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The first vowel is open ɛ.",
+     "fix": "bɛse"
+    }
+   ]
+  },
+  {
+   "id": "fr.nettoyer.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The first vowel is open ɛ.",
+     "fix": "nɛtwaje"
+    }
+   ]
+  },
+  {
+   "id": "fr.note.noun",
+   "problems": [
+    {
+     "field": "region_note",
+     "why": "For a restaurant bill, Quebec uses a different word.",
+     "fix": "Quebec: addition"
+    }
+   ]
+  },
+  {
+   "id": "fr.personnel.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Staff” is a noun, not an adjective.",
+     "fix": "personal"
+    }
+   ]
+  },
+  {
+   "id": "fr.etranger.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Abroad” is expressed by a phrase, not this noun.",
+     "fix": "foreigner"
+    }
+   ]
+  },
+  {
+   "id": "fr.policier.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The parenthetical gives an adjective sense in a noun entry.",
+     "fix": "police officer"
+    }
+   ]
+  },
+  {
+   "id": "fr.portable.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Mobile phone” is a noun sense, not an adjective sense.",
+     "fix": "portable, easy to carry"
+    }
+   ]
+  },
+  {
+   "id": "fr.stop.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Lift” is misleading here; stop can refer to hitchhiking.",
+     "fix": "stop sign; hitchhiking"
+    }
+   ]
+  },
+  {
+   "id": "fr.marie.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "As a noun, marié is masculine; mariée is feminine.",
+     "fix": "m"
+    },
+    {
+     "field": "gloss",
+     "why": "“Bride” refers to the feminine form mariée.",
+     "fix": "groom; newlywed man"
+    }
+   ]
+  },
+  {
+   "id": "fr.energie.noun",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The first syllable has /e/, not /ɛ/.",
+     "fix": "eneʁʒi"
+    }
+   ]
+  },
+  {
+   "id": "fr.chauffeur.noun",
+   "problems": [
+    {
+     "field": "fem",
+     "why": "The feminine noun form is missing.",
+     "fix": "chauffeuse"
+    }
+   ]
+  },
+  {
+   "id": "fr.pilote.noun",
+   "problems": [
+    {
+     "field": "gender",
+     "why": "Pilote has the same form for both genders.",
+     "fix": "mf"
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.sont-ils",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is an inflected inversion phrase, not a lemma.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.fais-le",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is an inflected imperative phrase, not a lemma.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.phrase.a-t-elle",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "This is an inflected inversion phrase, not a lemma.",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.idiote.adj",
+   "problems": [
+    {
+     "field": "drop",
+     "why": "Feminine inflected form; the adjective lemma is « idiot ».",
+     "fix": null
+    }
+   ]
+  },
+  {
+   "id": "fr.mode.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The method sense is masculine, unlike this feminine entry.",
+     "fix": "fashion"
+    }
+   ]
+  },
+  {
+   "id": "fr.droit.adv",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Upright” is an adjective sense, not an adverb sense.",
+     "fix": "straight; directly"
+    }
+   ]
+  },
+  {
+   "id": "fr.etranger.adj",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Foreigner” is a noun, not an adjective.",
+     "fix": "foreign"
+    }
+   ]
+  },
+  {
+   "id": "fr.sommeil.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "“Sleepiness” is not a suitable gloss for sommeil here.",
+     "fix": "sleep"
+    }
+   ]
+  },
+  {
+   "id": "fr.tache.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "Tâche means a task; “stain” is tache without the circumflex.",
+     "fix": "task"
+    }
+   ]
+  },
+  {
+   "id": "fr.augmenter.verb",
+   "problems": [
+    {
+     "field": "ipa",
+     "why": "The first vowel is open in France French.",
+     "fix": "ɔɡmɑ̃te"
+    }
+   ]
+  },
+  {
+   "id": "fr.secretaire.noun",
+   "problems": [
+    {
+     "field": "gloss",
+     "why": "The writing-desk sense is masculine, unlike the secretary sense.",
+     "fix": "secretary"
+    }
+   ]
+  }
+ ]
+}

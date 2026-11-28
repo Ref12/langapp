@@ -1,0 +1,41 @@
+# Sources of the CEFR French inventory (curriculum/french/cefr). Licences are only recorded here;
+# licensing is decided later in one separate pass.
+inventory: french-cefr
+variety: metropolitan (France) French, voice fr-FR; Quebec differences are recorded as region_note on the France word
+reading_aid: IPA (France), written by a model and checked by script, not copied from a dictionary
+sources:
+  - id: lexique-via-practical-french
+    name: Lexique lemma frequencies (films subtitles), as projected in curriculum/french/source-data/selected-records.json ("Practical French", 2026-09-15)
+    path: curriculum/french/source-data/selected-records.json
+    sha256_of_source: 637ba37a767a66679c48371d673ece50cbf541b49a4e40e598963d4f3fbce52b
+    licence: "Lexique: CC BY-SA 4.0 (as recorded by curriculum/french/sources.yaml and licenses/); to be confirmed in the licensing pass"
+    taken: "Headword list (lemma, part-of-speech group) and the lemma frequency column freqlemfilms2 for 7,193 lemma/pos pairs. No glosses, definitions or examples."
+  - id: practical-french-headwords
+    name: Practical French (curriculum/french/reference), the existing headword list
+    licence: "Wiktionary/Lexique derived, CC BY-SA 4.0 (see curriculum/french/licenses)"
+    taken: "Nothing beyond the Lexique headword and frequency data above; no glosses, no examples, no IPA. The folder was not modified."
+  - id: frequencywords-fr-2018
+    name: FrequencyWords French 50k list (OpenSubtitles 2018), hermitdave
+    url: https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/fr/fr_50k.txt
+    retrieved: 2026-11-27
+    sha256: f81f7c570b6433764da99aa30f4dfb08d81c5926301377b709af23a13b1f9596
+    bytes: 653452
+    licence: "CC BY-SA 4.0 (repository licence, derived from OpenSubtitles); to be confirmed in the licensing pass"
+    taken: "Word counts, used for the frequency order inside a level and to find extra candidates (9,000 forms not covered by the Lexique list); a model folded forms onto lemmas and dropped names and noise."
+  - id: cefr-reference
+    name: CEFR level descriptors and Reference Level Descriptions for French (Beacco et al., Referentiels A1-B2), France Education international course progressions
+    status: not obtained
+    licence: "Copyright of the publishers; reference only, never copied"
+    taken: "Nothing. No page was retrieved in this session, so no placement has basis reference. Level placement is the drafting model's judgement of where a standard A1-C2 French course teaches an item, bounded by the frequency cut-offs below."
+  - id: author
+    name: Author judgement (written in this session by models through the hexad gateway)
+    licence: original text for this project
+    taken: "All glosses, IPA, grammar texts, functions, the A1 plan and sequence, phrase lists and core word sets. Models: DeepSeek-V4.1-Flash (drafts), gpt-6-luna and glm-5.3-flash (reviewers), claude-sonnet-5.5 (judge, A1 sequence). The author's own list of A1 course vocabulary sets is review/2026-11-27-a1-a2/core_a1.txt."
+placement:
+  method: >-
+    Every record carries the drafting model's CEFR level. Records are ordered by (claimed level, hand-written A1 phrases and core sets first,
+    descending frequency) and cut at the cumulative targets A1 700, A2 1,500, B1 2,800, B2 4,600, C1 7,000, C2 10,000.
+  basis_values:
+    judgement: "the item stays at the level the model claimed, or is a hand-written A1 phrase or core-set word"
+    frequency: "the level was set by the frequency cut-off: the claimed level was full and the item rolled down"
+    reference: "unused (no reference publication retrieved)"

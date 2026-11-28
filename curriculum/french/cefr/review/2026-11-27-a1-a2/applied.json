@@ -1,0 +1,828 @@
+{
+ "stats": {
+  "changed_ipa": 9,
+  "changed_gloss": 82,
+  "changed_plural": 11,
+  "judge_failed_group": 3,
+  "removed_fem": 5,
+  "changed_gender": 5,
+  "changed_fem": 4,
+  "changed_region_note": 9,
+  "rejected_fem_equals_lemma": 1,
+  "dropped": 25,
+  "moved_a1_to_a2": 8
+ },
+ "dropped": [
+  "fr.avoir.noun",
+  "fr.tu.noun",
+  "fr.il.det",
+  "fr.vouloir.noun",
+  "fr.sur.adj",
+  "fr.sur.noun",
+  "fr.parler.noun",
+  "fr.donner.noun",
+  "fr.pourquoi.conj",
+  "fr.comment.conj",
+  "fr.comment.noun",
+  "fr.peu.noun",
+  "fr.sortir.noun",
+  "fr.cafe.adj",
+  "fr.beurre.adj",
+  "fr.phrase.est-ce",
+  "fr.autre.adv",
+  "fr.anniversaire.adj",
+  "fr.bienvenu.noun",
+  "fr.phrase.sont-elles",
+  "fr.vacance.noun",
+  "fr.phrase.sont-ils",
+  "fr.phrase.fais-le",
+  "fr.phrase.a-t-elle",
+  "fr.idiote.adj"
+ ],
+ "moved": [
+  [
+   "fr.etre.noun",
+   "a2"
+  ],
+  [
+   "fr.aller.noun",
+   "a2"
+  ],
+  [
+   "fr.bon.noun",
+   "a2"
+  ],
+  [
+   "fr.pourquoi.noun",
+   "a2"
+  ],
+  [
+   "fr.grand.adv",
+   "a2"
+  ],
+  [
+   "fr.lever.noun",
+   "a2"
+  ],
+  [
+   "fr.derriere.noun",
+   "a2"
+  ],
+  [
+   "fr.infirmier.adj",
+   "a2"
+  ]
+ ],
+ "changes": [
+  [
+   "fr.phrase.il-y-a",
+   "ipa",
+   "il i a",
+   "ilja"
+  ],
+  [
+   "fr.etre.noun",
+   "gloss",
+   "being, creature",
+   "being (living thing)"
+  ],
+  [
+   "fr.de.det",
+   "gloss",
+   "indefinite article; some, any",
+   "some, any (after negation/quantity)"
+  ],
+  [
+   "fr.un.pron",
+   "gloss",
+   "one; someone",
+   "one (of several)"
+  ],
+  [
+   "fr.aller.verb",
+   "gloss",
+   "to go; to be (health)",
+   "to go; to feel (health)"
+  ],
+  [
+   "fr.aller.noun",
+   "gloss",
+   "outward journey; going",
+   "one-way ticket; outward trip"
+  ],
+  [
+   "fr.en.prep",
+   "gloss",
+   "in; to (a place); of it",
+   "in; to (a place)"
+  ],
+  [
+   "fr.bien.adj",
+   "gloss",
+   "good, fine (invariable)",
+   "good, fine, nice (invariable)"
+  ],
+  [
+   "fr.devoir.noun",
+   "gloss",
+   "duty; homework (les devoirs)",
+   "duty; homework"
+  ],
+  [
+   "fr.aimer.verb",
+   "ipa",
+   "eme",
+   "ɛme"
+  ],
+  [
+   "fr.bon.adv",
+   "gloss",
+   "good; well (as in feeling)",
+   "nice, pleasant (il fait bon)"
+  ],
+  [
+   "fr.pourquoi.noun",
+   "plural",
+   null,
+   "pourquoi"
+  ],
+  [
+   "fr.pourquoi.noun",
+   "gloss",
+   "the reason why",
+   "the reason behind something"
+  ],
+  [
+   "fr.grand.adv",
+   "gloss",
+   "greatly, much",
+   "in a big way; wide (open)"
+  ],
+  [
+   "fr.beaucoup.adv",
+   "gloss",
+   "a lot, much, many",
+   "a lot; much"
+  ],
+  [
+   "fr.personne.pron",
+   "gloss",
+   "nobody; person",
+   "nobody, no one"
+  ],
+  [
+   "fr.personne.noun",
+   "gloss",
+   "person; nobody",
+   "person"
+  ],
+  [
+   "fr.travailler.verb",
+   "gloss",
+   "to work; to study",
+   "to work"
+  ],
+  [
+   "fr.mal.adv",
+   "gloss",
+   "badly; badly, wrong",
+   "badly; poorly"
+  ],
+  [
+   "fr.mal.adj",
+   "fem",
+   "mala",
+   null
+  ],
+  [
+   "fr.mal.adj",
+   "gloss",
+   "bad (in fixed phrases); evil",
+   "bad (set phrases); unwell"
+  ],
+  [
+   "fr.coucher.verb",
+   "gloss",
+   "to put to bed; to sleep (se coucher)",
+   "to put to bed; to lay down"
+  ],
+  [
+   "fr.lever.noun",
+   "gloss",
+   "the act of getting up; lever",
+   "getting up; sunrise"
+  ],
+  [
+   "fr.bras.noun",
+   "ipa",
+   "bʁɑ",
+   "bʁa"
+  ],
+  [
+   "fr.hotel.noun",
+   "gloss",
+   "hotel; town hall (hôtel de ville)",
+   "hotel"
+  ],
+  [
+   "fr.cheveu.noun",
+   "gloss",
+   "hair (a single strand)",
+   "a single hair (on the head)"
+  ],
+  [
+   "fr.blanc.noun",
+   "gloss",
+   "white; blank",
+   "white (color); white wine"
+  ],
+  [
+   "fr.blanc.noun",
+   "fem",
+   "blanche",
+   null
+  ],
+  [
+   "fr.table.noun",
+   "gloss",
+   "table; desk",
+   "table (furniture)"
+  ],
+  [
+   "fr.derriere.noun",
+   "gloss",
+   "back; rear; buttocks",
+   "back part; rear; bottom"
+  ],
+  [
+   "fr.apres-midi.noun",
+   "plural",
+   null,
+   "après-midi"
+  ],
+  [
+   "fr.professeur.noun",
+   "gender",
+   "m",
+   "mf"
+  ],
+  [
+   "fr.professeur.noun",
+   "fem",
+   null,
+   "professeure"
+  ],
+  [
+   "fr.glace.noun",
+   "gloss",
+   "ice; ice cream; mirror",
+   "ice; ice cream"
+  ],
+  [
+   "fr.neuf.adj",
+   "gloss",
+   "brand new",
+   "new; brand new"
+  ],
+  [
+   "fr.vert.noun",
+   "fem",
+   "verte",
+   null
+  ],
+  [
+   "fr.dejeuner.noun",
+   "region_note",
+   null,
+   "Quebec: dîner (lunch)"
+  ],
+  [
+   "fr.dejeuner.verb",
+   "region_note",
+   null,
+   "Quebec: dîner"
+  ],
+  [
+   "fr.pomme-de-terre.noun",
+   "region_note",
+   null,
+   "Quebec: patate"
+  ],
+  [
+   "fr.pomme-de-terre.noun",
+   "plural",
+   null,
+   "pommes de terre"
+  ],
+  [
+   "fr.deuxieme.noun",
+   "gloss",
+   "second; second one",
+   "second one; second floor"
+  ],
+  [
+   "fr.infirmier.adj",
+   "gloss",
+   "nursing; nurse (noun)",
+   "nursing; of nurses"
+  ],
+  [
+   "fr.etudiant.adj",
+   "gloss",
+   "studying, student (attributive)",
+   "student (attributive); of students"
+  ],
+  [
+   "fr.chocolat.adj",
+   "gloss",
+   "chocolate (colour); chocolate (noun)",
+   "chocolate-coloured"
+  ],
+  [
+   "fr.petit-dejeuner.noun",
+   "region_note",
+   null,
+   "Quebec: déjeuner"
+  ],
+  [
+   "fr.petit-dejeuner.noun",
+   "plural",
+   null,
+   "petits-déjeuners"
+  ],
+  [
+   "fr.gris.adj",
+   "gloss",
+   "grey; tipsy",
+   "grey"
+  ],
+  [
+   "fr.pull.noun",
+   "region_note",
+   null,
+   "Quebec: chandail"
+  ],
+  [
+   "fr.pull.noun",
+   "plural",
+   null,
+   "pulls"
+  ],
+  [
+   "fr.fraise.noun",
+   "gloss",
+   "strawberry; drill bit",
+   "strawberry"
+  ],
+  [
+   "fr.pharmacie.noun",
+   "gloss",
+   "pharmacy; medicine cabinet",
+   "pharmacy; chemist's shop"
+  ],
+  [
+   "fr.sappeler.verb",
+   "ipa",
+   "aple",
+   "saple"
+  ],
+  [
+   "fr.marron.adj",
+   "plural",
+   null,
+   "marron"
+  ],
+  [
+   "fr.marron.noun",
+   "gloss",
+   "chestnut; brown",
+   "chestnut (the nut)"
+  ],
+  [
+   "fr.marron.noun",
+   "plural",
+   null,
+   "marrons"
+  ],
+  [
+   "fr.violet.noun",
+   "fem",
+   "violette",
+   null
+  ],
+  [
+   "fr.violet.noun",
+   "gloss",
+   "purple, violet (colour)",
+   "the colour purple"
+  ],
+  [
+   "fr.des.det",
+   "gloss",
+   "some; the (plural indefinite)",
+   "some; plural of un/une"
+  ],
+  [
+   "fr.rien.noun",
+   "gloss",
+   "nothing; a trifle",
+   "trifle; mere nothing"
+  ],
+  [
+   "fr.falloir.verb",
+   "gloss",
+   "to be necessary, to need",
+   "to be necessary; must (il faut)"
+  ],
+  [
+   "fr.quelque.det",
+   "gloss",
+   "some, a few",
+   "some; a few (quelques)"
+  ],
+  [
+   "fr.meme.adv",
+   "gloss",
+   "even; same",
+   "even"
+  ],
+  [
+   "fr.meme.adj",
+   "gloss",
+   "same; even",
+   "same; very (emphasis)"
+  ],
+  [
+   "fr.meme.pron",
+   "gloss",
+   "the same one; even",
+   "the same one"
+  ],
+  [
+   "fr.autre.noun",
+   "gender",
+   "m",
+   "mf"
+  ],
+  [
+   "fr.entendre.verb",
+   "gloss",
+   "to hear; to intend",
+   "to hear; to understand"
+  ],
+  [
+   "fr.apres.prep",
+   "gloss",
+   "after; afterwards",
+   "after"
+  ],
+  [
+   "fr.apres.adv",
+   "gloss",
+   "after; afterwards",
+   "afterwards; then"
+  ],
+  [
+   "fr.leur.pron",
+   "gloss",
+   "to them; their",
+   "to them"
+  ],
+  [
+   "fr.leur.det",
+   "gloss",
+   "their; to them",
+   "their"
+  ],
+  [
+   "fr.parent.noun",
+   "gloss",
+   "relative; parent (plural: parents)",
+   "parent; relative"
+  ],
+  [
+   "fr.docteur.noun",
+   "fem",
+   null,
+   "docteure"
+  ],
+  [
+   "fr.docteur.noun",
+   "plural",
+   null,
+   "docteurs"
+  ],
+  [
+   "fr.roi.noun",
+   "fem",
+   null,
+   "reine"
+  ],
+  [
+   "fr.fete.noun",
+   "gloss",
+   "party; holiday",
+   "party; festival"
+  ],
+  [
+   "fr.droit.adj",
+   "gloss",
+   "straight; upright; right",
+   "straight; right (not left)"
+  ],
+  [
+   "fr.droit.adv",
+   "gloss",
+   "straight; upright",
+   "straight; directly"
+  ],
+  [
+   "fr.bain.noun",
+   "gloss",
+   "bath; bathe",
+   "bath; bathing"
+  ],
+  [
+   "fr.toilette.noun",
+   "gloss",
+   "washing, grooming; toilets (les toilette",
+   "washing, grooming; toilets"
+  ],
+  [
+   "fr.week-end.noun",
+   "region_note",
+   null,
+   "Quebec: fin de semaine"
+  ],
+  [
+   "fr.voisin.adj",
+   "gloss",
+   "neighbouring; neighbour",
+   "neighbouring; nearby"
+  ],
+  [
+   "fr.boule.noun",
+   "gloss",
+   "ball; bowl",
+   "ball; sphere"
+  ],
+  [
+   "fr.se-reveiller.verb",
+   "ipa",
+   "ʁeveje",
+   "sə ʁeveje"
+  ],
+  [
+   "fr.plat.noun",
+   "gloss",
+   "dish; flat",
+   "dish; course"
+  ],
+  [
+   "fr.se-regarder.verb",
+   "gloss",
+   "to look at oneself; to look at each othe",
+   "to look at oneself; each other"
+  ],
+  [
+   "fr.bete.noun",
+   "gloss",
+   "animal; (adj) silly",
+   "animal; beast"
+  ],
+  [
+   "fr.petit-ami.noun",
+   "region_note",
+   null,
+   "Quebec: chum"
+  ],
+  [
+   "fr.petite-amie.noun",
+   "region_note",
+   null,
+   "Quebec: blonde"
+  ],
+  [
+   "fr.petite-amie.noun",
+   "plural",
+   null,
+   "petites amies"
+  ],
+  [
+   "fr.dix-sept.det",
+   "ipa",
+   "dissɛt",
+   "disɛt"
+  ],
+  [
+   "fr.quatre-vingt-dix.noun",
+   "gloss",
+   "ninety",
+   "the number ninety"
+  ],
+  [
+   "fr.juste.adv",
+   "gloss",
+   "just, exactly; fair",
+   "just, exactly"
+  ],
+  [
+   "fr.gens.noun",
+   "gender",
+   "mf",
+   "m"
+  ],
+  [
+   "fr.raison.noun",
+   "gloss",
+   "reason; to be right",
+   "reason; being right"
+  ],
+  [
+   "fr.quelques.det",
+   "ipa",
+   "kɛlkə",
+   "kɛlk"
+  ],
+  [
+   "fr.plutot.adv",
+   "gloss",
+   "rather, sooner",
+   "rather; instead"
+  ],
+  [
+   "fr.passe.adj",
+   "gloss",
+   "past, bygone; last (week)",
+   "past, bygone; last (of a time period)"
+  ],
+  [
+   "fr.phrase.laissez-moi",
+   "gloss",
+   "let me; leave me alone",
+   "let me (do something)"
+  ],
+  [
+   "fr.secret.noun",
+   "fem",
+   "secrète",
+   null
+  ],
+  [
+   "fr.secret.noun",
+   "gloss",
+   "secret",
+   "secret (something kept hidden)"
+  ],
+  [
+   "fr.secret.adj",
+   "gloss",
+   "secret",
+   "secret; hidden"
+  ],
+  [
+   "fr.marie.noun",
+   "gender",
+   "f",
+   "m"
+  ],
+  [
+   "fr.marie.noun",
+   "gloss",
+   "bride; newlywed",
+   "groom; newlywed man"
+  ],
+  [
+   "fr.terrible.adj",
+   "gloss",
+   "terrible; terrific",
+   "terrible; fam. great, terrific"
+  ],
+  [
+   "fr.dommage.noun",
+   "gloss",
+   "damage; a pity (c'est dommage)",
+   "damage; a pity"
+  ],
+  [
+   "fr.baisser.verb",
+   "ipa",
+   "bese",
+   "bɛse"
+  ],
+  [
+   "fr.note.noun",
+   "gloss",
+   "mark, grade; note, bill",
+   "school grade; written note"
+  ],
+  [
+   "fr.supporter.verb",
+   "gloss",
+   "to bear, to stand; to support",
+   "to bear, to put up with"
+  ],
+  [
+   "fr.nettoyer.verb",
+   "ipa",
+   "netwaje",
+   "nɛtwaje"
+  ],
+  [
+   "fr.personnel.adj",
+   "gloss",
+   "personal; staff",
+   "personal"
+  ],
+  [
+   "fr.etranger.noun",
+   "gloss",
+   "foreigner; abroad",
+   "foreigner"
+  ],
+  [
+   "fr.etranger.adj",
+   "gloss",
+   "foreign; (n) foreigner",
+   "foreign"
+  ],
+  [
+   "fr.policier.noun",
+   "gloss",
+   "police officer; (adj) crime (film)",
+   "police officer"
+  ],
+  [
+   "fr.policier.noun",
+   "plural",
+   null,
+   "policiers"
+  ],
+  [
+   "fr.portable.adj",
+   "gloss",
+   "portable; mobile phone",
+   "portable; easy to carry"
+  ],
+  [
+   "fr.stop.noun",
+   "gloss",
+   "stop sign; lift",
+   "stop sign; hitchhiking"
+  ],
+  [
+   "fr.stop.noun",
+   "region_note",
+   null,
+   "Quebec: pouce"
+  ],
+  [
+   "fr.objet.noun",
+   "gloss",
+   "object, item; subject",
+   "object, item; purpose"
+  ],
+  [
+   "fr.objet.noun",
+   "plural",
+   null,
+   "objets"
+  ],
+  [
+   "fr.chauffeur.noun",
+   "fem",
+   null,
+   "chauffeuse"
+  ],
+  [
+   "fr.pilote.noun",
+   "gender",
+   "m",
+   "mf"
+  ],
+  [
+   "fr.mode.noun",
+   "gloss",
+   "fashion; (m) method, mode",
+   "fashion; trend"
+  ],
+  [
+   "fr.sommeil.noun",
+   "gloss",
+   "sleep; sleepiness",
+   "sleep"
+  ],
+  [
+   "fr.tache.noun",
+   "gloss",
+   "task; stain",
+   "task; chore"
+  ],
+  [
+   "fr.secretaire.noun",
+   "gloss",
+   "secretary; writing desk",
+   "secretary"
+  ]
+ ]
+}

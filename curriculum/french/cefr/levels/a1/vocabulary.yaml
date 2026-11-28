@@ -1,0 +1,678 @@
+# One record per teaching sense, cumulative levels: an item appears once, at its first level.
+# basis: reference = standard course progression consulted (unused: none retrieved), frequency = open frequency rank decided the level, judgement = author placement.
+- {id: fr.phrase.bonjour, lemma: bonjour, pos: phrase, gloss: hello; good day, ipa: bɔ̃ʒuʁ, basis: judgement}
+- {id: fr.phrase.bonsoir, lemma: bonsoir, pos: phrase, gloss: good evening, ipa: bɔ̃swaʁ, basis: judgement}
+- {id: fr.phrase.salut, lemma: salut, pos: phrase, gloss: hi; bye (informal), ipa: saly, basis: judgement}
+- {id: fr.phrase.au-revoir, lemma: au revoir, pos: phrase, gloss: goodbye, ipa: oʁvwaʁ, basis: judgement}
+- {id: fr.phrase.a-bientot, lemma: à bientôt, pos: phrase, gloss: see you soon, ipa: a bjɛ̃to, basis: judgement}
+- {id: fr.phrase.a-demain, lemma: à demain, pos: phrase, gloss: see you tomorrow, ipa: a dəmɛ̃, basis: judgement}
+- {id: fr.phrase.a-tout-a-lheure, lemma: à tout à l'heure, pos: phrase, gloss: see you later, ipa: a tutalœʁ, basis: judgement}
+- {id: fr.phrase.bonne-nuit, lemma: bonne nuit, pos: phrase, gloss: good night, ipa: bɔn nɥi, basis: judgement}
+- {id: fr.phrase.bonne-journee, lemma: bonne journée, pos: phrase, gloss: have a good day, ipa: bɔn ʒuʁne, basis: judgement}
+- {id: fr.phrase.bonne-soiree, lemma: bonne soirée, pos: phrase, gloss: have a good evening, ipa: bɔn swaʁe, basis: judgement}
+- {id: fr.phrase.bonne-chance, lemma: bonne chance, pos: phrase, gloss: good luck, ipa: bɔn ʃɑ̃s, basis: judgement}
+- {id: fr.phrase.bon-appetit, lemma: bon appétit, pos: phrase, gloss: enjoy your meal, ipa: bɔn apeti, basis: judgement}
+- {id: fr.phrase.bienvenue, lemma: bienvenue, pos: phrase, gloss: welcome, ipa: bjɛ̃vny, basis: judgement}
+- {id: fr.phrase.merci, lemma: merci, pos: phrase, gloss: thank you, ipa: mɛʁsi, basis: judgement}
+- {id: fr.phrase.merci-beaucoup, lemma: merci beaucoup, pos: phrase, gloss: thank you very much, ipa: mɛʁsi boku, basis: judgement}
+- {id: fr.phrase.de-rien, lemma: de rien, pos: phrase, gloss: you're welcome, ipa: də ʁjɛ̃, basis: judgement}
+- {id: fr.phrase.sil-vous-plait, lemma: s'il vous plaît, pos: phrase, gloss: please (formal), ipa: sil vu plɛ, basis: judgement}
+- {id: fr.phrase.sil-te-plait, lemma: s'il te plaît, pos: phrase, gloss: please (informal), ipa: sil tə plɛ, basis: judgement}
+- {id: fr.phrase.pardon, lemma: pardon, pos: phrase, gloss: sorry; excuse me, ipa: paʁdɔ̃, basis: judgement}
+- {id: fr.phrase.excusez-moi, lemma: excusez-moi, pos: phrase, gloss: excuse me (formal), ipa: ɛkskyze mwa, basis: judgement}
+- {id: fr.phrase.je-mappelle, lemma: je m'appelle, pos: phrase, gloss: my name is, ipa: ʒə mapɛl, basis: judgement}
+- {id: fr.phrase.comment-vous-appelez-vous, lemma: 'comment vous appelez-vous ?', pos: phrase, gloss: 'what is your name? (formal)', ipa: kɔmɑ̃ vuzaple vu, basis: judgement}
+- {id: fr.phrase.comment-tu-tappelles, lemma: 'comment tu t''appelles ?', pos: phrase, gloss: 'what is your name? (informal)', ipa: kɔmɑ̃ ty tapɛl, basis: judgement}
+- {id: fr.phrase.enchante, lemma: enchanté, pos: phrase, gloss: nice to meet you, ipa: ɑ̃ʃɑ̃te, basis: judgement}
+- {id: fr.phrase.ca-va, lemma: 'ça va ?', pos: phrase, gloss: 'how are you?', ipa: sa va, basis: judgement}
+- {id: fr.phrase.ca-va-bien, lemma: ça va bien, pos: phrase, gloss: I am fine, ipa: sa va bjɛ̃, basis: judgement}
+- {id: fr.phrase.comment-allez-vous, lemma: 'comment allez-vous ?', pos: phrase, gloss: 'how are you? (formal)', ipa: kɔmɑ̃ talevu, basis: judgement}
+- {id: fr.phrase.et-vous, lemma: 'et vous ?', pos: phrase, gloss: 'and you? (formal)', ipa: e vu, basis: judgement}
+- {id: fr.phrase.et-toi, lemma: 'et toi ?', pos: phrase, gloss: 'and you? (informal)', ipa: e twa, basis: judgement}
+- {id: fr.phrase.pas-mal, lemma: pas mal, pos: phrase, gloss: not bad, ipa: pa mal, basis: judgement}
+- {id: fr.phrase.je-ne-sais-pas, lemma: je ne sais pas, pos: phrase, gloss: I do not know, ipa: ʒə nə sɛ pa, basis: judgement}
+- {id: fr.phrase.je-ne-comprends-pas, lemma: je ne comprends pas, pos: phrase, gloss: I do not understand, ipa: ʒə nə kɔ̃pʁɑ̃ pa, basis: judgement}
+- {id: fr.phrase.je-comprends, lemma: je comprends, pos: phrase, gloss: I understand, ipa: ʒə kɔ̃pʁɑ̃, basis: judgement}
+- {id: fr.phrase.pouvez-vous-repeter, lemma: 'pouvez-vous répéter ?', pos: phrase, gloss: 'can you repeat?', ipa: puvevu ʁepete, basis: judgement}
+- {id: fr.phrase.parlez-plus-lentement, lemma: parlez plus lentement, pos: phrase, gloss: speak more slowly, ipa: paʁle ply lɑ̃tmɑ̃, basis: judgement}
+- {id: fr.phrase.comment-dit-on, lemma: 'comment dit-on... ?', pos: phrase, gloss: 'how do you say...?', ipa: kɔmɑ̃ ditɔ̃, basis: judgement}
+- {id: fr.phrase.quest-ce-que-cest, lemma: 'qu''est-ce que c''est ?', pos: phrase, gloss: 'what is it?', ipa: kɛs kə sɛ, basis: judgement}
+- {id: fr.phrase.quest-ce-que, lemma: qu'est-ce que, pos: phrase, gloss: what (question opener), ipa: kɛs kə, basis: judgement}
+- {id: fr.phrase.cest, lemma: c'est, pos: phrase, gloss: it is; this is, ipa: sɛ, basis: judgement}
+- {id: fr.phrase.il-y-a, lemma: il y a, pos: phrase, gloss: there is; there are, ipa: ilja, basis: judgement}
+- {id: fr.phrase.voila, lemma: voilà, pos: phrase, gloss: here is; there you are, ipa: vwala, basis: judgement}
+- {id: fr.phrase.je-voudrais, lemma: je voudrais, pos: phrase, gloss: I would like, ipa: ʒə vudʁɛ, basis: judgement}
+- {id: fr.phrase.combien-ca-coute, lemma: 'combien ça coûte ?', pos: phrase, gloss: 'how much is it?', ipa: kɔ̃bjɛ̃ sa kut, basis: judgement}
+- {id: fr.phrase.cest-combien, lemma: 'c''est combien ?', pos: phrase, gloss: 'how much is it?', ipa: sɛ kɔ̃bjɛ̃, basis: judgement}
+- {id: fr.phrase.ou-est, lemma: 'où est... ?', pos: phrase, gloss: 'where is...?', ipa: u ɛ, basis: judgement}
+- {id: fr.phrase.jai-faim, lemma: j'ai faim, pos: phrase, gloss: I am hungry, ipa: ʒe fɛ̃, basis: judgement}
+- {id: fr.phrase.jai-soif, lemma: j'ai soif, pos: phrase, gloss: I am thirsty, ipa: ʒe swaf, basis: judgement}
+- {id: fr.phrase.jhabite-a, lemma: j'habite à, pos: phrase, gloss: I live in (a city), ipa: ʒabit a, basis: judgement}
+- {id: fr.phrase.je-viens-de, lemma: je viens de, pos: phrase, gloss: I come from, ipa: ʒə vjɛ̃ də, basis: judgement}
+- {id: fr.phrase.jai-ans, lemma: j'ai... ans, pos: phrase, gloss: I am... years old, ipa: ʒe ɑ̃, basis: judgement}
+- {id: fr.phrase.avec-plaisir, lemma: avec plaisir, pos: phrase, gloss: gladly; with pleasure, ipa: avɛk plɛziʁ, basis: judgement}
+- {id: fr.phrase.bien-sur, lemma: bien sûr, pos: phrase, gloss: of course, ipa: bjɛ̃ syʁ, basis: judgement}
+- {id: fr.phrase.daccord, lemma: d'accord, pos: phrase, gloss: OK; agreed, ipa: dakɔʁ, basis: judgement}
+- {id: fr.phrase.tout-de-suite, lemma: tout de suite, pos: phrase, gloss: right away, ipa: tut sɥit, basis: judgement}
+- {id: fr.phrase.a-droite, lemma: à droite, pos: phrase, gloss: on the right, ipa: a dʁwat, basis: judgement}
+- {id: fr.phrase.a-gauche, lemma: à gauche, pos: phrase, gloss: on the left, ipa: a ɡoʃ, basis: judgement}
+- {id: fr.phrase.tout-droit, lemma: tout droit, pos: phrase, gloss: straight ahead, ipa: tu dʁwa, basis: judgement}
+- {id: fr.phrase.il-fait-beau, lemma: il fait beau, pos: phrase, gloss: the weather is nice, ipa: il fɛ bo, basis: judgement}
+- {id: fr.phrase.il-fait-chaud, lemma: il fait chaud, pos: phrase, gloss: it is hot, ipa: il fɛ ʃo, basis: judgement}
+- {id: fr.phrase.il-fait-froid, lemma: il fait froid, pos: phrase, gloss: it is cold, ipa: il fɛ fʁwa, basis: judgement}
+- {id: fr.phrase.il-pleut, lemma: il pleut, pos: phrase, gloss: it is raining, ipa: il plø, basis: judgement}
+- {id: fr.phrase.quelle-heure-est-il, lemma: 'quelle heure est-il ?', pos: phrase, gloss: 'what time is it?', ipa: kɛl œʁ ɛtil, basis: judgement}
+- {id: fr.phrase.je-suis-desole, lemma: je suis désolé, pos: phrase, gloss: I am sorry, ipa: ʒə sɥi dezɔle, basis: judgement}
+- {id: fr.etre.verb, lemma: être, pos: verb, gloss: to be; to exist, ipa: ɛtʁ, verb_class: [auxiliary, irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.je.pron, lemma: je, pos: pron, gloss: I, ipa: ʒə, basis: judgement}
+- {id: fr.de.prep, lemma: de, pos: prep, gloss: of; from, ipa: də, basis: judgement}
+- {id: fr.avoir.verb, lemma: avoir, pos: verb, gloss: to have; to own, ipa: avwaʁ, verb_class: [auxiliary, irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.tu.pron, lemma: tu, pos: pron, gloss: you (informal singular), ipa: ty, basis: judgement}
+- {id: fr.vous.pron, lemma: vous, pos: pron, gloss: you (formal or plural), ipa: vu, basis: judgement}
+- {id: fr.il.pron, lemma: il, pos: pron, gloss: he; it (masculine), ipa: il, basis: judgement}
+- {id: fr.et.conj, lemma: et, pos: conj, gloss: and, ipa: e, basis: judgement}
+- {id: fr.a.prep, lemma: à, pos: prep, gloss: to; at; in, ipa: a, basis: judgement}
+- {id: fr.un.det, lemma: un, pos: det, fem: une, gloss: 'a, an; one', ipa: œ̃, basis: judgement}
+- {id: fr.aller.verb, lemma: aller, pos: verb, gloss: to go; to feel (health), ipa: ale, verb_class: [irregular], aux: etre, basis: judgement}
+- {id: fr.faire.verb, lemma: faire, pos: verb, gloss: to do; to make, ipa: fɛʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.on.pron, lemma: 'on', pos: pron, gloss: one; we (informal), ipa: ɔ̃, basis: judgement}
+- {id: fr.pour.prep, lemma: pour, pos: prep, gloss: for; in order to, ipa: puʁ, basis: judgement}
+- {id: fr.dire.verb, lemma: dire, pos: verb, gloss: to say; to tell, ipa: diʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.pouvoir.verb, lemma: pouvoir, pos: verb, gloss: to be able to; can, ipa: puvwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.en.prep, lemma: en, pos: prep, gloss: in; to (a place), ipa: ɑ̃, basis: judgement}
+- {id: fr.vouloir.verb, lemma: vouloir, pos: verb, gloss: to want; to wish, ipa: vulwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.qui.pron, lemma: qui, pos: pron, gloss: 'who; which, that', ipa: ki, basis: judgement}
+- {id: fr.mais.conj, lemma: mais, pos: conj, gloss: but, ipa: mɛ, basis: judgement}
+- {id: fr.nous.pron, lemma: nous, pos: pron, gloss: we; us, ipa: nu, basis: judgement}
+- {id: fr.dans.prep, lemma: dans, pos: prep, gloss: in; inside, ipa: dɑ̃, basis: judgement}
+- {id: fr.savoir.verb, lemma: savoir, pos: verb, gloss: to know (facts); to know how, ipa: savwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.elle.pron, lemma: elle, pos: pron, gloss: she; it (feminine), ipa: ɛl, basis: judgement}
+- {id: fr.bien.adv, lemma: bien, pos: adv, gloss: well; very, ipa: bjɛ̃, basis: judgement}
+- {id: fr.voir.verb, lemma: voir, pos: verb, gloss: to see, ipa: vwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.que.conj, lemma: que, pos: conj, gloss: that; than, ipa: kə, basis: judgement}
+- {id: fr.en.pron, lemma: en, pos: pron, gloss: of it; some; of them, ipa: ɑ̃, basis: judgement}
+- {id: fr.avec.prep, lemma: avec, pos: prep, gloss: with, ipa: avɛk, basis: judgement}
+- {id: fr.moi.pron, lemma: moi, pos: pron, gloss: me; myself, ipa: mwa, basis: judgement}
+- {id: fr.devoir.verb, lemma: devoir, pos: verb, gloss: must; to have to; to owe, ipa: dəvwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.ils.pron, lemma: ils, pos: pron, gloss: they (masculine or mixed), ipa: il, basis: judgement}
+- {id: fr.se.pron, lemma: se, pos: pron, gloss: 'oneself; himself, herself', ipa: sə, basis: judgement}
+- {id: fr.venir.verb, lemma: venir, pos: verb, gloss: to come, ipa: vəniʁ, verb_class: [irregular, irregular-participle], aux: etre, basis: judgement}
+- {id: fr.sur.prep, lemma: sur, pos: prep, gloss: on; about, ipa: syʁ, basis: judgement}
+- {id: fr.toi.pron, lemma: toi, pos: pron, gloss: you; yourself, ipa: twa, basis: judgement}
+- {id: fr.quoi.pron, lemma: quoi, pos: pron, gloss: what, ipa: kwa, basis: judgement}
+- {id: fr.ici.adv, lemma: ici, pos: adv, gloss: here, ipa: isi, basis: judgement}
+- {id: fr.lui.pron, lemma: lui, pos: pron, gloss: 'him; to him, to her', ipa: lɥi, basis: judgement}
+- {id: fr.ou.adv, lemma: où, pos: adv, gloss: where, ipa: u, basis: judgement}
+- {id: fr.la.adv, lemma: là, pos: adv, gloss: there; here, ipa: la, basis: judgement}
+- {id: fr.parler.verb, lemma: parler, pos: verb, gloss: to speak; to talk, ipa: paʁle, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.prendre.verb, lemma: prendre, pos: verb, gloss: to take; to have (food), ipa: pʁɑ̃dʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.quand.conj, lemma: quand, pos: conj, gloss: when, ipa: kɑ̃, basis: judgement}
+- {id: fr.aimer.verb, lemma: aimer, pos: verb, gloss: to like; to love, ipa: ɛme, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.tres.adv, lemma: très, pos: adv, gloss: very, ipa: tʁɛ, basis: judgement}
+- {id: fr.ou.conj, lemma: ou, pos: conj, gloss: or, ipa: u, basis: judgement}
+- {id: fr.bon.adj, lemma: bon, pos: adj, fem: bonne, gloss: good, ipa: bɔ̃, basis: judgement}
+- {id: fr.aussi.adv, lemma: aussi, pos: adv, gloss: 'also, too', ipa: osi, basis: judgement}
+- {id: fr.donner.verb, lemma: donner, pos: verb, gloss: to give, ipa: dɔne, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.attendre.verb, lemma: attendre, pos: verb, gloss: to wait; to expect, ipa: atɑ̃dʁ, verb_class: [regular-re], aux: avoir, basis: judgement}
+- {id: fr.jamais.adv, lemma: jamais, pos: adv, gloss: never; ever, ipa: ʒamɛ, basis: judgement}
+- {id: fr.trouver.verb, lemma: trouver, pos: verb, gloss: to find; to think (opinion), ipa: tʁuve, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.pourquoi.adv, lemma: pourquoi, pos: adv, gloss: why, ipa: puʁkwa, basis: judgement}
+- {id: fr.petit.adj, lemma: petit, pos: adj, fem: petite, gloss: 'small, little', ipa: pəti, basis: judgement}
+- {id: fr.arriver.verb, lemma: arriver, pos: verb, gloss: to arrive; to happen, ipa: aʁive, verb_class: [regular-er], aux: etre, basis: judgement}
+- {id: fr.appeler.verb, lemma: appeler, pos: verb, gloss: to call; to phone, ipa: aple, verb_class: [spell-eler-double], aux: avoir, basis: judgement}
+- {id: fr.regarder.verb, lemma: regarder, pos: verb, gloss: 'to look at, to watch', ipa: ʁəɡaʁde, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.encore.adv, lemma: encore, pos: adv, gloss: still; again, ipa: ɑ̃kɔʁ, basis: judgement}
+- {id: fr.homme.noun, lemma: homme, pos: noun, gender: m, gloss: man, ipa: ɔm, basis: judgement}
+- {id: fr.partir.verb, lemma: partir, pos: verb, gloss: 'to leave, to go away', ipa: paʁtiʁ, verb_class: [irregular], aux: etre, basis: judgement}
+- {id: fr.comment.adv, lemma: comment, pos: adv, gloss: how, ipa: kɔmɑ̃, basis: judgement}
+- {id: fr.toujours.adv, lemma: toujours, pos: adv, gloss: always; still, ipa: tuʒuʁ, basis: judgement}
+- {id: fr.jour.noun, lemma: jour, pos: noun, gender: m, gloss: day, ipa: ʒuʁ, basis: judgement}
+- {id: fr.femme.noun, lemma: femme, pos: noun, gender: f, gloss: woman; wife, ipa: fam, basis: judgement}
+- {id: fr.mettre.verb, lemma: mettre, pos: verb, gloss: to put; to wear, ipa: mɛtʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.temps.noun, lemma: temps, pos: noun, gender: m, gloss: time; weather, ipa: tɑ̃, basis: judgement}
+- {id: fr.maintenant.adv, lemma: maintenant, pos: adv, gloss: now, ipa: mɛ̃tnɑ̃, basis: judgement}
+- {id: fr.deux.det, lemma: deux, pos: det, gloss: two, ipa: dø, basis: judgement}
+- {id: fr.rester.verb, lemma: rester, pos: verb, gloss: 'to stay, to remain', ipa: ʁɛste, verb_class: [regular-er], aux: etre, basis: judgement}
+- {id: fr.sans.prep, lemma: sans, pos: prep, gloss: without, ipa: sɑ̃, basis: judgement}
+- {id: fr.demander.verb, lemma: demander, pos: verb, gloss: to ask; to request, ipa: dəmɑ̃de, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.pere.noun, lemma: père, pos: noun, gender: m, gloss: father, ipa: pɛʁ, basis: judgement}
+- {id: fr.sortir.verb, lemma: sortir, pos: verb, gloss: to go out; to take out, ipa: sɔʁtiʁ, verb_class: [irregular], aux: both, basis: judgement}
+- {id: fr.trop.adv, lemma: trop, pos: adv, gloss: 'too, too much', ipa: tʁo, basis: judgement}
+- {id: fr.chez.prep, lemma: chez, pos: prep, gloss: at the home of; among, ipa: ʃe, basis: judgement}
+- {id: fr.fille.noun, lemma: fille, pos: noun, gender: f, gloss: girl; daughter, ipa: fij, basis: judgement}
+- {id: fr.an.noun, lemma: an, pos: noun, gender: m, gloss: year, ipa: ɑ̃, basis: judgement}
+- {id: fr.ami.noun, lemma: ami, pos: noun, gender: m, fem: amie, gloss: friend, ipa: ami, basis: judgement}
+- {id: fr.beau.adj, lemma: beau, pos: adj, fem: belle, alt: bel, gloss: 'beautiful, handsome; nice', ipa: bo, basis: judgement}
+- {id: fr.ecouter.verb, lemma: écouter, pos: verb, gloss: to listen to, ipa: ekute, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.monsieur.noun, lemma: monsieur, pos: noun, gender: m, plural: messieurs, gloss: 'sir, mister; gentleman', ipa: məsjø, basis: judgement}
+- {id: fr.enfant.noun, lemma: enfant, pos: noun, gender: mf, gloss: child, ipa: ɑ̃fɑ̃, basis: judgement}
+- {id: fr.chercher.verb, lemma: chercher, pos: verb, gloss: 'to look for, to search', ipa: ʃɛʁʃe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.heure.noun, lemma: heure, pos: noun, gender: f, gloss: hour; time, ipa: œʁ, basis: judgement}
+- {id: fr.deja.adv, lemma: déjà, pos: adv, gloss: already; before, ipa: deʒa, basis: judgement}
+- {id: fr.mere.noun, lemma: mère, pos: noun, gender: f, gloss: mother, ipa: mɛʁ, basis: judgement}
+- {id: fr.nouveau.adj, lemma: nouveau, pos: adj, fem: nouvelle, alt: nouvel, gloss: new, ipa: nuvo, basis: judgement}
+- {id: fr.grand.adj, lemma: grand, pos: adj, fem: grande, gloss: 'big, tall; great', ipa: ɡʁɑ̃, basis: judgement}
+- {id: fr.beaucoup.adv, lemma: beaucoup, pos: adv, gloss: a lot; much, ipa: boku, basis: judgement}
+- {id: fr.maison.noun, lemma: maison, pos: noun, gender: f, gloss: 'house, home', ipa: mɛzɔ̃, basis: judgement}
+- {id: fr.nuit.noun, lemma: nuit, pos: noun, gender: f, gloss: night, ipa: nɥi, basis: judgement}
+- {id: fr.personne.pron, lemma: personne, pos: pron, gloss: 'nobody, no one', ipa: pɛʁsɔn, basis: judgement}
+- {id: fr.soir.noun, lemma: soir, pos: noun, gender: m, gloss: evening, ipa: swaʁ, basis: judgement}
+- {id: fr.jouer.verb, lemma: jouer, pos: verb, gloss: to play; to act, ipa: ʒwe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.finir.verb, lemma: finir, pos: verb, gloss: 'to finish, to end', ipa: finiʁ, verb_class: [regular-ir], aux: avoir, basis: judgement}
+- {id: fr.un.pron, lemma: un, pos: pron, gloss: one (of several), ipa: œ̃, basis: judgement}
+- {id: fr.madame.noun, lemma: madame, pos: noun, gender: f, plural: mesdames, gloss: 'madam, Mrs', ipa: madam, basis: judgement}
+- {id: fr.premier.adj, lemma: premier, pos: adj, fem: première, gloss: first, ipa: pʁəmje, basis: judgement}
+- {id: fr.argent.noun, lemma: argent, pos: noun, gender: m, gloss: money; silver, ipa: aʁʒɑ̃, basis: judgement}
+- {id: fr.bon.intj, lemma: bon, pos: intj, gloss: 'well, right, OK', ipa: bɔ̃, basis: judgement}
+- {id: fr.main.noun, lemma: main, pos: noun, gender: f, gloss: hand, ipa: mɛ̃, basis: judgement}
+- {id: fr.travailler.verb, lemma: travailler, pos: verb, gloss: to work, ipa: tʁavaje, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.tete.noun, lemma: tête, pos: noun, gender: f, gloss: head, ipa: tɛt, basis: judgement}
+- {id: fr.fils.noun, lemma: fils, pos: noun, gender: m, gloss: son, ipa: fis, basis: judgement}
+- {id: fr.demain.adv, lemma: demain, pos: adv, gloss: tomorrow, ipa: dəmɛ̃, basis: judgement}
+- {id: fr.manger.verb, lemma: manger, pos: verb, gloss: to eat, ipa: mɑ̃ʒe, verb_class: [spell-ger], aux: avoir, basis: judgement}
+- {id: fr.vieux.adj, lemma: vieux, pos: adj, fem: vieille, alt: vieil, gloss: old, ipa: vjø, basis: judgement}
+- {id: fr.mal.adv, lemma: mal, pos: adv, gloss: badly; poorly, ipa: mal, basis: judgement}
+- {id: fr.entrer.verb, lemma: entrer, pos: verb, gloss: 'to enter, to go in', ipa: ɑ̃tʁe, verb_class: [regular-er], aux: etre, basis: judgement}
+- {id: fr.commencer.verb, lemma: commencer, pos: verb, gloss: 'to begin, to start', ipa: kɔmɑ̃se, verb_class: [spell-cer], aux: avoir, basis: judgement}
+- {id: fr.voiture.noun, lemma: voiture, pos: noun, gender: f, gloss: car, ipa: vwatyʁ, region_note: 'Quebec: char', basis: judgement}
+- {id: fr.oeil.noun, lemma: œil, pos: noun, gender: m, plural: yeux, gloss: eye, ipa: œj, basis: judgement}
+- {id: fr.frere.noun, lemma: frère, pos: noun, gender: m, gloss: brother, ipa: fʁɛʁ, basis: judgement}
+- {id: fr.combien.adv, lemma: combien, pos: adv, gloss: 'how much, how many', ipa: kɔ̃bjɛ̃, basis: judgement}
+- {id: fr.travail.noun, lemma: travail, pos: noun, gender: m, plural: travaux, gloss: work; job, ipa: tʁavaj, basis: judgement}
+- {id: fr.famille.noun, lemma: famille, pos: noun, gender: f, gloss: family, ipa: famij, basis: judgement}
+- {id: fr.trois.det, lemma: trois, pos: det, gloss: three, ipa: tʁwa, basis: judgement}
+- {id: fr.elles.pron, lemma: elles, pos: pron, gloss: they (feminine), ipa: ɛl, basis: judgement}
+- {id: fr.entre.prep, lemma: entre, pos: prep, gloss: between, ipa: ɑ̃tʁ, basis: judgement}
+- {id: fr.aujourdhui.adv, lemma: aujourd'hui, pos: adv, gloss: today, ipa: oʒuʁdɥi, basis: judgement}
+- {id: fr.minute.noun, lemma: minute, pos: noun, gender: f, gloss: minute, ipa: minyt, basis: judgement}
+- {id: fr.boire.verb, lemma: boire, pos: verb, gloss: to drink, ipa: bwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.porte.noun, lemma: porte, pos: noun, gender: f, gloss: door, ipa: pɔʁt, basis: judgement}
+- {id: fr.mal.noun, lemma: mal, pos: noun, gender: m, gloss: pain; harm, ipa: mal, basis: judgement}
+- {id: fr.annee.noun, lemma: année, pos: noun, gender: f, gloss: year, ipa: ane, basis: judgement}
+- {id: fr.sous.prep, lemma: sous, pos: prep, gloss: under, ipa: su, basis: judgement}
+- {id: fr.mois.noun, lemma: mois, pos: noun, gender: m, gloss: month, ipa: mwa, basis: judgement}
+- {id: fr.eau.noun, lemma: eau, pos: noun, gender: f, plural: eaux, gloss: water, ipa: o, basis: judgement}
+- {id: fr.coeur.noun, lemma: cœur, pos: noun, gender: m, gloss: heart, ipa: kœʁ, basis: judgement}
+- {id: fr.jeune.adj, lemma: jeune, pos: adj, gloss: young, ipa: ʒœn, basis: judgement}
+- {id: fr.personne.noun, lemma: personne, pos: noun, gender: f, gloss: person, ipa: pɛʁsɔn, basis: judgement}
+- {id: fr.ville.noun, lemma: ville, pos: noun, gender: f, gloss: 'city, town', ipa: vil, basis: judgement}
+- {id: fr.eux.pron, lemma: eux, pos: pron, gloss: them (masculine), ipa: ø, basis: judgement}
+- {id: fr.semaine.noun, lemma: semaine, pos: noun, gender: f, gloss: week, ipa: səmɛn, basis: judgement}
+- {id: fr.acheter.verb, lemma: acheter, pos: verb, gloss: to buy, ipa: aʃte, verb_class: [spell-e-egrave], aux: avoir, basis: judgement}
+- {id: fr.chambre.noun, lemma: chambre, pos: noun, gender: f, gloss: bedroom; room, ipa: ʃɑ̃bʁ, basis: judgement}
+- {id: fr.matin.noun, lemma: matin, pos: noun, gender: m, gloss: morning, ipa: matɛ̃, basis: judgement}
+- {id: fr.mari.noun, lemma: mari, pos: noun, gender: m, fem: épouse, gloss: husband, ipa: maʁi, basis: judgement}
+- {id: fr.mauvais.adj, lemma: mauvais, pos: adj, fem: mauvaise, gloss: 'bad, poor', ipa: mɔvɛ, basis: judgement}
+- {id: fr.garcon.noun, lemma: garçon, pos: noun, gender: m, gloss: boy; waiter, ipa: ɡaʁsɔ̃, basis: judgement}
+- {id: fr.heureux.adj, lemma: heureux, pos: adj, fem: heureuse, gloss: happy; lucky, ipa: øʁø, basis: judgement}
+- {id: fr.repondre.verb, lemma: répondre, pos: verb, gloss: 'to answer, to reply', ipa: ʁepɔ̃dʁ, verb_class: [regular-re], aux: avoir, basis: judgement}
+- {id: fr.train.noun, lemma: train, pos: noun, gender: m, gloss: train, ipa: tʁɛ̃, basis: judgement}
+- {id: fr.peu.adv, lemma: peu, pos: adv, gloss: 'little, not much', ipa: pø, basis: judgement}
+- {id: fr.corps.noun, lemma: corps, pos: noun, gender: m, gloss: body, ipa: kɔʁ, basis: judgement}
+- {id: fr.soeur.noun, lemma: sœur, pos: noun, gender: f, gloss: sister, ipa: sœʁ, basis: judgement}
+- {id: fr.cher.adj, lemma: cher, pos: adj, fem: chère, gloss: expensive; dear, ipa: ʃɛʁ, basis: judgement}
+- {id: fr.hier.adv, lemma: hier, pos: adv, gloss: yesterday, ipa: jɛʁ, basis: judgement}
+- {id: fr.chien.noun, lemma: chien, pos: noun, gender: m, fem: chienne, gloss: dog, ipa: ʃjɛ̃, basis: judgement}
+- {id: fr.pied.noun, lemma: pied, pos: noun, gender: m, gloss: foot, ipa: pje, basis: judgement}
+- {id: fr.seconde.noun, lemma: seconde, pos: noun, gender: f, gloss: second (unit of time), ipa: səɡɔ̃d, basis: judgement}
+- {id: fr.ecole.noun, lemma: école, pos: noun, gender: f, gloss: school, ipa: ekɔl, basis: judgement}
+- {id: fr.devant.prep, lemma: devant, pos: prep, gloss: in front of; before, ipa: dəvɑ̃, basis: judgement}
+- {id: fr.joli.adj, lemma: joli, pos: adj, fem: jolie, gloss: pretty, ipa: ʒɔli, basis: judgement}
+- {id: fr.livre.noun, lemma: livre, pos: noun, gender: m, gloss: book, ipa: livʁ, basis: judgement}
+- {id: fr.bebe.noun, lemma: bébé, pos: noun, gender: m, gloss: baby, ipa: bebe, basis: judgement}
+- {id: fr.gentil.adj, lemma: gentil, pos: adj, fem: gentille, gloss: 'kind, nice', ipa: ʒɑ̃ti, basis: judgement}
+- {id: fr.content.adj, lemma: content, pos: adj, fem: contente, gloss: 'happy, pleased', ipa: kɔ̃tɑ̃, basis: judgement}
+- {id: fr.lit.noun, lemma: lit, pos: noun, gender: m, gloss: bed, ipa: li, basis: judgement}
+- {id: fr.coucher.verb, lemma: coucher, pos: verb, gloss: to put to bed; to lay down, ipa: kuʃe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.choisir.verb, lemma: choisir, pos: verb, gloss: to choose, ipa: ʃwaziʁ, verb_class: [regular-ir], aux: avoir, basis: judgement}
+- {id: fr.lever.verb, lemma: lever, pos: verb, gloss: to lift; to raise, ipa: ləve, verb_class: [spell-e-egrave], aux: avoir, basis: judgement}
+- {id: fr.cafe.noun, lemma: café, pos: noun, gender: m, gloss: coffee; café, ipa: kafe, basis: judgement}
+- {id: fr.telephone.noun, lemma: téléphone, pos: noun, gender: m, gloss: telephone; phone, ipa: telefɔn, basis: judgement}
+- {id: fr.cinq.det, lemma: cinq, pos: det, gloss: five, ipa: sɛ̃k, basis: judgement}
+- {id: fr.facile.adj, lemma: facile, pos: adj, gloss: easy, ipa: fasil, basis: judgement}
+- {id: fr.rue.noun, lemma: rue, pos: noun, gender: f, gloss: street, ipa: ʁy, basis: judgement}
+- {id: fr.quatre.det, lemma: quatre, pos: det, gloss: four, ipa: katʁ, basis: judgement}
+- {id: fr.difficile.adj, lemma: difficile, pos: adj, gloss: difficult; hard, ipa: difisil, basis: judgement}
+- {id: fr.bras.noun, lemma: bras, pos: noun, gender: m, gloss: arm, ipa: bʁa, basis: judgement}
+- {id: fr.noir.adj, lemma: noir, pos: adj, fem: noire, gloss: black, ipa: nwaʁ, basis: judgement}
+- {id: fr.visage.noun, lemma: visage, pos: noun, gender: m, gloss: face, ipa: vizaʒ, basis: judgement}
+- {id: fr.medecin.noun, lemma: médecin, pos: noun, gender: m, gloss: 'doctor, physician', ipa: medsɛ̃, basis: judgement}
+- {id: fr.hopital.noun, lemma: hôpital, pos: noun, gender: m, plural: hôpitaux, gloss: hospital, ipa: ɔpital, basis: judgement}
+- {id: fr.chaud.adj, lemma: chaud, pos: adj, fem: chaude, gloss: 'hot, warm', ipa: ʃo, basis: judgement}
+- {id: fr.souvent.adv, lemma: souvent, pos: adv, gloss: often, ipa: suvɑ̃, basis: judgement}
+- {id: fr.cheval.noun, lemma: cheval, pos: noun, gender: m, plural: chevaux, gloss: horse, ipa: ʃəval, basis: judgement}
+- {id: fr.avion.noun, lemma: avion, pos: noun, gender: m, gloss: 'plane, aircraft', ipa: avjɔ̃, basis: judgement}
+- {id: fr.habiter.verb, lemma: habiter, pos: verb, gloss: 'to live, to reside', ipa: abite, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.froid.adj, lemma: froid, pos: adj, fem: froide, gloss: cold, ipa: fʁwa, basis: judgement}
+- {id: fr.oncle.noun, lemma: oncle, pos: noun, gender: m, gloss: uncle, ipa: ɔ̃kl, basis: judgement}
+- {id: fr.prix.noun, lemma: prix, pos: noun, gender: m, gloss: price; prize, ipa: pʁi, basis: judgement}
+- {id: fr.grand-pere.noun, lemma: grand-père, pos: noun, gender: m, plural: grands-pères, gloss: grandfather, ipa: ɡʁɑ̃pɛʁ, basis: judgement}
+- {id: fr.bateau.noun, lemma: bateau, pos: noun, gender: m, plural: bateaux, gloss: 'boat, ship', ipa: bato, basis: judgement}
+- {id: fr.sac.noun, lemma: sac, pos: noun, gender: m, gloss: bag; sack, ipa: sak, basis: judgement}
+- {id: fr.grand-mere.noun, lemma: grand-mère, pos: noun, gender: f, plural: grands-mères, gloss: grandmother, ipa: ɡʁɑ̃mɛʁ, basis: judgement}
+- {id: fr.hotel.noun, lemma: hôtel, pos: noun, gender: m, gloss: hotel, ipa: otɛl, basis: judgement}
+- {id: fr.cheveu.noun, lemma: cheveu, pos: noun, gender: m, plural: cheveux, gloss: a single hair (on the head), ipa: ʃəvø, basis: judgement}
+- {id: fr.blanc.adj, lemma: blanc, pos: adj, fem: blanche, gloss: white; blank, ipa: blɑ̃, basis: judgement}
+- {id: fr.table.noun, lemma: table, pos: noun, gender: f, gloss: table (furniture), ipa: tabl, basis: judgement}
+- {id: fr.dix.det, lemma: dix, pos: det, gloss: ten, ipa: dis, basis: judgement}
+- {id: fr.cle.noun, lemma: clé, pos: noun, gender: f, gloss: key; spanner, ipa: kle, basis: judgement}
+- {id: fr.pouvoir.noun, lemma: pouvoir, pos: noun, gender: m, gloss: power; authority, ipa: puvwaʁ, basis: judgement}
+- {id: fr.six.det, lemma: six, pos: det, gloss: six, ipa: sis, basis: judgement}
+- {id: fr.americain.adj, lemma: américain, pos: adj, fem: américaine, gloss: American, ipa: ameʁikɛ̃, basis: judgement}
+- {id: fr.jambe.noun, lemma: jambe, pos: noun, gender: f, gloss: leg, ipa: ʒɑ̃b, basis: judgement}
+- {id: fr.derriere.prep, lemma: derrière, pos: prep, gloss: behind, ipa: dɛʁjɛʁ, basis: judgement}
+- {id: fr.bien.noun, lemma: bien, pos: noun, gender: m, gloss: 'good; asset, property', ipa: bjɛ̃, basis: judgement}
+- {id: fr.triste.adj, lemma: triste, pos: adj, gloss: sad, ipa: tʁist, basis: judgement}
+- {id: fr.rouge.adj, lemma: rouge, pos: adj, gloss: red, ipa: ʁuʒ, basis: judgement}
+- {id: fr.apres-midi.noun, lemma: après-midi, pos: noun, gender: m, gloss: afternoon, ipa: apʁɛmidi, basis: judgement, plural: après-midi}
+- {id: fr.dos.noun, lemma: dos, pos: noun, gender: m, gloss: back, ipa: do, basis: judgement}
+- {id: fr.professeur.noun, lemma: professeur, pos: noun, gender: mf, gloss: 'teacher, professor', ipa: pʁɔfɛsœʁ, basis: judgement, fem: professeure}
+- {id: fr.appartement.noun, lemma: appartement, pos: noun, gender: m, gloss: 'flat, apartment', ipa: apaʁtəmɑ̃, basis: judgement}
+- {id: fr.diner.verb, lemma: dîner, pos: verb, gloss: to have dinner, ipa: dine, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.chat.noun, lemma: chat, pos: noun, gender: m, fem: chatte, gloss: cat, ipa: ʃa, basis: judgement}
+- {id: fr.grand.noun, lemma: grand, pos: noun, gender: m, gloss: tall person; grown-up, ipa: ɡʁɑ̃, basis: judgement}
+- {id: fr.fenetre.noun, lemma: fenêtre, pos: noun, gender: f, gloss: window, ipa: fənɛtʁ, basis: judgement}
+- {id: fr.bouche.noun, lemma: bouche, pos: noun, gender: f, gloss: mouth, ipa: buʃ, basis: judgement}
+- {id: fr.soleil.noun, lemma: soleil, pos: noun, gender: m, gloss: sun; sunshine, ipa: sɔlɛj, basis: judgement}
+- {id: fr.diner.noun, lemma: dîner, pos: noun, gender: m, gloss: 'dinner, evening meal', ipa: dine, basis: judgement}
+- {id: fr.cuisine.noun, lemma: cuisine, pos: noun, gender: f, gloss: kitchen; cooking, ipa: kɥizin, basis: judgement}
+- {id: fr.doigt.noun, lemma: doigt, pos: noun, gender: m, gloss: finger, ipa: dwa, basis: judgement}
+- {id: fr.robe.noun, lemma: robe, pos: noun, gender: f, gloss: dress, ipa: ʁɔb, basis: judgement}
+- {id: fr.poste.noun, lemma: poste, pos: noun, gender: mf, gloss: 'post, job; post office', ipa: pɔst, basis: judgement}
+- {id: fr.poisson.noun, lemma: poisson, pos: noun, gender: m, gloss: fish, ipa: pwasɔ̃, basis: judgement}
+- {id: fr.biere.noun, lemma: bière, pos: noun, gender: f, gloss: beer, ipa: bjɛʁ, basis: judgement}
+- {id: fr.noir.noun, lemma: noir, pos: noun, gender: m, gloss: black, ipa: nwaʁ, basis: judgement}
+- {id: fr.banque.noun, lemma: banque, pos: noun, gender: f, gloss: bank, ipa: bɑ̃k, basis: judgement}
+- {id: fr.oiseau.noun, lemma: oiseau, pos: noun, gender: m, plural: oiseaux, gloss: bird, ipa: wazo, basis: judgement}
+- {id: fr.vent.noun, lemma: vent, pos: noun, gender: m, gloss: wind, ipa: vɑ̃, basis: judgement}
+- {id: fr.tante.noun, lemma: tante, pos: noun, gender: f, gloss: aunt, ipa: tɑ̃t, basis: judgement}
+- {id: fr.nez.noun, lemma: nez, pos: noun, gender: m, gloss: nose, ipa: ne, basis: judgement}
+- {id: fr.laver.verb, lemma: laver, pos: verb, gloss: to wash, ipa: lave, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.ete.noun, lemma: été, pos: noun, gender: m, gloss: summer, ipa: ete, basis: judgement}
+- {id: fr.dent.noun, lemma: dent, pos: noun, gender: f, gloss: tooth, ipa: dɑ̃, basis: judgement}
+- {id: fr.cousin.noun, lemma: cousin, pos: noun, gender: m, fem: cousine, gloss: male cousin, ipa: kuzɛ̃, basis: judgement}
+- {id: fr.chaussure.noun, lemma: chaussure, pos: noun, gender: f, gloss: shoe, ipa: ʃosyʁ, basis: judgement}
+- {id: fr.oreille.noun, lemma: oreille, pos: noun, gender: f, gloss: ear, ipa: ɔʁɛj, basis: judgement}
+- {id: fr.derriere.adv, lemma: derrière, pos: adv, gloss: behind; at the back, ipa: dɛʁjɛʁ, basis: judgement}
+- {id: fr.eglise.noun, lemma: église, pos: noun, gender: f, gloss: church, ipa: eɡliz, basis: judgement}
+- {id: fr.etudier.verb, lemma: étudier, pos: verb, gloss: to study, ipa: etydje, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.bleu.adj, lemma: bleu, pos: adj, fem: bleue, gloss: blue, ipa: blø, basis: judgement}
+- {id: fr.the.noun, lemma: thé, pos: noun, gender: m, gloss: tea, ipa: te, basis: judgement}
+- {id: fr.pain.noun, lemma: pain, pos: noun, gender: m, gloss: bread, ipa: pɛ̃, basis: judgement}
+- {id: fr.bon.adv, lemma: bon, pos: adv, gloss: 'nice, pleasant (il fait bon)', ipa: bɔ̃, basis: judgement}
+- {id: fr.glace.noun, lemma: glace, pos: noun, gender: f, gloss: ice; ice cream, ipa: ɡlas, basis: judgement}
+- {id: fr.vin.noun, lemma: vin, pos: noun, gender: m, gloss: wine, ipa: vɛ̃, basis: judgement}
+- {id: fr.sept.det, lemma: sept, pos: det, gloss: seven, ipa: sɛt, basis: judgement}
+- {id: fr.dimanche.noun, lemma: dimanche, pos: noun, gender: m, gloss: Sunday, ipa: dimɑ̃ʃ, basis: judgement}
+- {id: fr.taxi.noun, lemma: taxi, pos: noun, gender: m, gloss: taxi, ipa: taksi, basis: judgement}
+- {id: fr.devoir.noun, lemma: devoir, pos: noun, gender: m, gloss: duty; homework, ipa: dəvwaʁ, basis: judgement}
+- {id: fr.magasin.noun, lemma: magasin, pos: noun, gender: m, gloss: 'shop, store', ipa: maɡazɛ̃, basis: judgement}
+- {id: fr.jardin.noun, lemma: jardin, pos: noun, gender: m, gloss: garden, ipa: ʒaʁdɛ̃, basis: judgement}
+- {id: fr.lait.noun, lemma: lait, pos: noun, gender: m, gloss: milk, ipa: lɛ, basis: judgement}
+- {id: fr.neuf.adj, lemma: neuf, pos: adj, fem: neuve, gloss: new; brand new, ipa: nœf, basis: judgement}
+- {id: fr.neuf.det, lemma: neuf, pos: det, gloss: nine, ipa: nœf, basis: judgement}
+- {id: fr.mademoiselle.noun, lemma: mademoiselle, pos: noun, gender: f, gloss: 'miss, young lady', ipa: madmwazɛl, basis: judgement}
+- {id: fr.devant.adv, lemma: devant, pos: adv, gloss: 'in front, ahead', ipa: dəvɑ̃, basis: judgement}
+- {id: fr.huit.det, lemma: huit, pos: det, gloss: eight, ipa: ɥit, basis: judgement}
+- {id: fr.mille.det, lemma: mille, pos: det, gloss: thousand, ipa: mil, basis: judgement}
+- {id: fr.gateau.noun, lemma: gâteau, pos: noun, gender: m, plural: gâteaux, gloss: cake, ipa: ɡato, basis: judgement}
+- {id: fr.metier.noun, lemma: métier, pos: noun, gender: m, gloss: 'job, trade', ipa: metje, basis: judgement}
+- {id: fr.chapeau.noun, lemma: chapeau, pos: noun, gender: m, plural: chapeaux, gloss: hat, ipa: ʃapo, basis: judgement}
+- {id: fr.jeune.noun, lemma: jeune, pos: noun, gender: mf, gloss: young person, ipa: ʒœn, basis: judgement}
+- {id: fr.gare.noun, lemma: gare, pos: noun, gender: f, gloss: train station, ipa: ɡaʁ, basis: judgement}
+- {id: fr.vert.adj, lemma: vert, pos: adj, fem: verte, gloss: green, ipa: vɛʁ, basis: judgement}
+- {id: fr.dejeuner.noun, lemma: déjeuner, pos: noun, gender: m, gloss: lunch; midday meal, ipa: deʒøne, basis: judgement, region_note: 'Quebec: dîner (lunch)'}
+- {id: fr.oeuf.noun, lemma: œuf, pos: noun, gender: m, plural: œufs, gloss: egg, ipa: œf, basis: judgement}
+- {id: fr.anglais.noun, lemma: anglais, pos: noun, gender: m, gloss: English (language), ipa: ɑ̃ɡlɛ, basis: judgement}
+- {id: fr.bus.noun, lemma: bus, pos: noun, gender: m, gloss: bus, ipa: bys, basis: judgement}
+- {id: fr.restaurant.noun, lemma: restaurant, pos: noun, gender: m, gloss: restaurant, ipa: ʁɛstoʁɑ̃, basis: judgement}
+- {id: fr.pomme-de-terre.noun, lemma: pomme de terre, pos: noun, gender: f, gloss: potato, ipa: pɔm də tɛʁ, basis: judgement, region_note: 'Quebec: patate', plural: pommes de terre}
+- {id: fr.salle-de-bain.noun, lemma: salle de bain, pos: noun, gender: f, gloss: bathroom, ipa: sal də bɛ̃, basis: judgement}
+- {id: fr.repas.noun, lemma: repas, pos: noun, gender: m, gloss: meal, ipa: ʁəpa, basis: judgement}
+- {id: fr.ventre.noun, lemma: ventre, pos: noun, gender: m, gloss: 'belly, stomach', ipa: vɑ̃tʁ, basis: judgement}
+- {id: fr.blanc.noun, lemma: blanc, pos: noun, gender: m, gloss: white (color); white wine, ipa: blɑ̃, basis: judgement}
+- {id: fr.samedi.noun, lemma: samedi, pos: noun, gender: m, gloss: Saturday, ipa: samdi, basis: judgement}
+- {id: fr.pluie.noun, lemma: pluie, pos: noun, gender: f, gloss: rain, ipa: plɥi, basis: judgement}
+- {id: fr.viande.noun, lemma: viande, pos: noun, gender: f, gloss: meat, ipa: vjɑ̃d, basis: judgement}
+- {id: fr.cou.noun, lemma: cou, pos: noun, gender: m, gloss: neck, ipa: ku, basis: judgement}
+- {id: fr.deuxieme.adj, lemma: deuxième, pos: adj, gloss: 'second, coming after the first', ipa: døzjɛm, basis: judgement}
+- {id: fr.chemise.noun, lemma: chemise, pos: noun, gender: f, gloss: shirt, ipa: ʃəmiz, basis: judgement}
+- {id: fr.chinois.adj, lemma: chinois, pos: adj, fem: chinoise, gloss: Chinese, ipa: ʃinwa, basis: judgement}
+- {id: fr.allemand.adj, lemma: allemand, pos: adj, fem: allemande, gloss: German, ipa: almɑ̃, basis: judgement}
+- {id: fr.francais.adj, lemma: français, pos: adj, fem: française, gloss: French, ipa: fʁɑ̃sɛ, basis: judgement}
+- {id: fr.cent.det, lemma: cent, pos: det, gloss: hundred, ipa: sɑ̃, basis: judgement}
+- {id: fr.pomme.noun, lemma: pomme, pos: noun, gender: f, gloss: apple, ipa: pɔm, basis: judgement}
+- {id: fr.poulet.noun, lemma: poulet, pos: noun, gender: m, gloss: chicken (meat or animal), ipa: pulɛ, basis: judgement}
+- {id: fr.chaise.noun, lemma: chaise, pos: noun, gender: f, gloss: chair, ipa: ʃɛz, basis: judgement}
+- {id: fr.manteau.noun, lemma: manteau, pos: noun, gender: m, gloss: coat, ipa: mɑ̃to, basis: judgement}
+- {id: fr.infirmier.noun, lemma: infirmier, pos: noun, gender: m, fem: infirmière, gloss: nurse, ipa: ɛ̃fiʁmje, basis: judgement}
+- {id: fr.francais.noun, lemma: français, pos: noun, gender: m, gloss: French (language), ipa: fʁɑ̃sɛ, basis: judgement}
+- {id: fr.fruit.noun, lemma: fruit, pos: noun, gender: m, gloss: fruit, ipa: fʁɥi, basis: judgement}
+- {id: fr.neige.noun, lemma: neige, pos: noun, gender: f, gloss: snow, ipa: nɛʒ, basis: judgement}
+- {id: fr.salon.noun, lemma: salon, pos: noun, gender: m, gloss: living room; salon, ipa: salɔ̃, basis: judgement}
+- {id: fr.hiver.noun, lemma: hiver, pos: noun, gender: m, gloss: winter, ipa: ivɛʁ, basis: judgement}
+- {id: fr.zero.noun, lemma: zéro, pos: noun, gender: m, gloss: zero, ipa: zeʁo, basis: judgement}
+- {id: fr.etudiant.noun, lemma: étudiant, pos: noun, gender: m, fem: étudiante, gloss: student, ipa: etydjɑ̃, basis: judgement}
+- {id: fr.veste.noun, lemma: veste, pos: noun, gender: f, gloss: jacket, ipa: vɛst, basis: judgement}
+- {id: fr.pantalon.noun, lemma: pantalon, pos: noun, gender: m, gloss: 'trousers, pants', ipa: pɑ̃talɔ̃, basis: judgement}
+- {id: fr.savoir.noun, lemma: savoir, pos: noun, gender: m, gloss: 'knowledge, learning', ipa: savwaʁ, basis: judgement}
+- {id: fr.ordinateur.noun, lemma: ordinateur, pos: noun, gender: m, gloss: computer, ipa: ɔʁdinatœʁ, basis: judgement}
+- {id: fr.rouge.noun, lemma: rouge, pos: noun, gender: m, gloss: red, ipa: ʁuʒ, basis: judgement}
+- {id: fr.lundi.noun, lemma: lundi, pos: noun, gender: m, gloss: Monday, ipa: lœ̃di, basis: judgement}
+- {id: fr.eleve.noun, lemma: élève, pos: noun, gender: mf, gloss: 'pupil, student', ipa: elɛv, basis: judgement}
+- {id: fr.fatigue.adj, lemma: fatigué, pos: adj, fem: fatiguée, gloss: tired, ipa: fatiɡe, basis: judgement}
+- {id: fr.velo.noun, lemma: vélo, pos: noun, gender: m, gloss: 'bicycle, bike', ipa: velo, basis: judgement}
+- {id: fr.dejeuner.verb, lemma: déjeuner, pos: verb, gloss: to have lunch, ipa: deʒøne, verb_class: [regular-er], aux: avoir, basis: judgement, region_note: 'Quebec: dîner'}
+- {id: fr.cent.noun, lemma: cent, pos: noun, gender: m, gloss: hundred, ipa: sɑ̃, basis: judgement}
+- {id: fr.cher.adv, lemma: cher, pos: adv, gloss: 'dearly, at a high price', ipa: ʃɛʁ, basis: judgement}
+- {id: fr.bien.adj, lemma: bien, pos: adj, gloss: 'good, fine, nice (invariable)', ipa: bjɛ̃, basis: judgement}
+- {id: fr.aeroport.noun, lemma: aéroport, pos: noun, gender: m, gloss: airport, ipa: aeʁɔpɔʁ, basis: judgement}
+- {id: fr.parc.noun, lemma: parc, pos: noun, gender: m, gloss: park, ipa: paʁk, basis: judgement}
+- {id: fr.vendredi.noun, lemma: vendredi, pos: noun, gender: m, gloss: Friday, ipa: vɑ̃dʁədi, basis: judgement}
+- {id: fr.pizza.noun, lemma: pizza, pos: noun, gender: f, gloss: pizza, ipa: pidza, basis: judgement}
+- {id: fr.soupe.noun, lemma: soupe, pos: noun, gender: f, gloss: soup, ipa: sup, basis: judgement}
+- {id: fr.anglais.adj, lemma: anglais, pos: adj, fem: anglaise, gloss: English, ipa: ɑ̃ɡlɛ, basis: judgement}
+- {id: fr.sucre.noun, lemma: sucre, pos: noun, gender: m, gloss: sugar, ipa: sykʁ, basis: judgement}
+- {id: fr.chocolat.noun, lemma: chocolat, pos: noun, gender: m, gloss: chocolate, ipa: ʃɔkɔla, basis: judgement}
+- {id: fr.nuage.noun, lemma: nuage, pos: noun, gender: m, gloss: cloud, ipa: nɥaʒ, basis: judgement}
+- {id: fr.mille.noun, lemma: mille, pos: noun, gender: m, gloss: thousand; mile, ipa: mil, basis: judgement}
+- {id: fr.vingt.det, lemma: vingt, pos: det, gloss: twenty, ipa: vɛ̃, basis: judgement}
+- {id: fr.froid.noun, lemma: froid, pos: noun, gender: m, gloss: cold (temperature), ipa: fʁwa, basis: judgement}
+- {id: fr.printemps.noun, lemma: printemps, pos: noun, gender: m, gloss: spring (season), ipa: pʁɛ̃tɑ̃, basis: judgement}
+- {id: fr.fromage.noun, lemma: fromage, pos: noun, gender: m, gloss: cheese, ipa: fʁɔmaʒ, basis: judgement}
+- {id: fr.japonais.adj, lemma: japonais, pos: adj, fem: japonaise, gloss: Japanese, ipa: ʒapɔnɛ, basis: judgement}
+- {id: fr.bleu.noun, lemma: bleu, pos: noun, gender: m, fem: bleue, gloss: blue; bruise, ipa: blø, basis: judgement}
+- {id: fr.jeudi.noun, lemma: jeudi, pos: noun, gender: m, gloss: Thursday, ipa: ʒødi, basis: judgement}
+- {id: fr.italien.adj, lemma: italien, pos: adj, fem: italienne, gloss: Italian, ipa: italjɛ̃, basis: judgement}
+- {id: fr.rose.noun, lemma: rose, pos: noun, gender: f, gloss: rose, ipa: ʁoz, basis: judgement}
+- {id: fr.mai.noun, lemma: mai, pos: noun, gender: m, gloss: May, ipa: mɛ, basis: judgement}
+- {id: fr.rose.adj, lemma: rose, pos: adj, gloss: pink, ipa: ʁoz, basis: judgement}
+- {id: fr.mardi.noun, lemma: mardi, pos: noun, gender: m, gloss: Tuesday, ipa: maʁdi, basis: judgement}
+- {id: fr.espagnol.adj, lemma: espagnol, pos: adj, fem: espagnole, gloss: Spanish, ipa: ɛspaɲɔl, basis: judgement}
+- {id: fr.jus.noun, lemma: jus, pos: noun, gender: m, gloss: juice, ipa: ʒy, basis: judgement}
+- {id: fr.quinze.det, lemma: quinze, pos: det, gloss: fifteen, ipa: kɛ̃z, basis: judgement}
+- {id: fr.sel.noun, lemma: sel, pos: noun, gender: m, gloss: salt, ipa: sɛl, basis: judgement}
+- {id: fr.douze.det, lemma: douze, pos: det, gloss: twelve, ipa: duz, basis: judgement}
+- {id: fr.salade.noun, lemma: salade, pos: noun, gender: f, gloss: salad; lettuce, ipa: salad, basis: judgement}
+- {id: fr.petit-dejeuner.noun, lemma: petit-déjeuner, pos: noun, gender: m, gloss: breakfast, ipa: pəti deʒøne, basis: judgement, region_note: 'Quebec: déjeuner', plural: petits-déjeuners}
+- {id: fr.mercredi.noun, lemma: mercredi, pos: noun, gender: m, gloss: Wednesday, ipa: mɛʁkʁədi, basis: judgement}
+- {id: fr.ingenieur.noun, lemma: ingénieur, pos: noun, gender: m, gloss: engineer, ipa: ɛ̃ʒenjœʁ, basis: judgement}
+- {id: fr.jaune.adj, lemma: jaune, pos: adj, gloss: yellow, ipa: ʒon, basis: judgement}
+- {id: fr.tomate.noun, lemma: tomate, pos: noun, gender: f, gloss: tomato, ipa: tɔmat, basis: judgement}
+- {id: fr.musee.noun, lemma: musée, pos: noun, gender: m, gloss: museum, ipa: myze, basis: judgement}
+- {id: fr.gris.adj, lemma: gris, pos: adj, fem: grise, gloss: grey, ipa: ɡʁi, basis: judgement}
+- {id: fr.trente.det, lemma: trente, pos: det, gloss: thirty, ipa: tʁɑ̃t, basis: judgement}
+- {id: fr.riz.noun, lemma: riz, pos: noun, gender: m, gloss: rice, ipa: ʁi, basis: judgement}
+- {id: fr.metro.noun, lemma: métro, pos: noun, gender: m, gloss: metro; subway, ipa: metʁo, basis: judgement}
+- {id: fr.stylo.noun, lemma: stylo, pos: noun, gender: m, gloss: pen, ipa: stilo, basis: judgement}
+- {id: fr.automne.noun, lemma: automne, pos: noun, gender: m, gloss: 'autumn, fall', ipa: otɔn, basis: judgement}
+- {id: fr.vendeur.noun, lemma: vendeur, pos: noun, gender: m, fem: vendeuse, gloss: 'salesperson, seller', ipa: vɑ̃dœʁ, basis: judgement}
+- {id: fr.chaussette.noun, lemma: chaussette, pos: noun, gender: f, gloss: sock, ipa: ʃosɛt, basis: judgement}
+- {id: fr.orange.noun, lemma: orange, pos: noun, gender: f, gloss: orange (fruit), ipa: ɔʁɑ̃ʒ, basis: judgement}
+- {id: fr.septembre.noun, lemma: septembre, pos: noun, gender: m, gloss: September, ipa: sɛptɑ̃bʁ, basis: judgement}
+- {id: fr.legume.noun, lemma: légume, pos: noun, gender: m, gloss: vegetable, ipa: leɡym, basis: judgement}
+- {id: fr.beurre.noun, lemma: beurre, pos: noun, gender: m, gloss: butter, ipa: bœʁ, basis: judgement}
+- {id: fr.mal.adj, lemma: mal, pos: adj, gloss: bad (set phrases); unwell, ipa: mal, basis: judgement}
+- {id: fr.mairie.noun, lemma: mairie, pos: noun, gender: f, gloss: town hall, ipa: mɛʁi, basis: judgement}
+- {id: fr.pull.noun, lemma: pull, pos: noun, gender: m, gloss: sweater; jumper, ipa: pyl, basis: judgement, region_note: 'Quebec: chandail', plural: pulls}
+- {id: fr.juin.noun, lemma: juin, pos: noun, gender: m, gloss: June, ipa: ʒɥɛ̃, basis: judgement}
+- {id: fr.deuxieme.noun, lemma: deuxième, pos: noun, gender: mf, gloss: second one; second floor, ipa: døzjɛm, basis: judgement}
+- {id: fr.jupe.noun, lemma: jupe, pos: noun, gender: f, gloss: skirt, ipa: ʒyp, basis: judgement}
+- {id: fr.aout.noun, lemma: août, pos: noun, gender: m, gloss: August, ipa: ut, basis: judgement}
+- {id: fr.petit.adv, lemma: petit, pos: adv, gloss: a little, ipa: pəti, basis: judgement}
+- {id: fr.supermarche.noun, lemma: supermarché, pos: noun, gender: m, gloss: supermarket, ipa: sypɛʁmaʁʃe, basis: judgement}
+- {id: fr.fraise.noun, lemma: fraise, pos: noun, gender: f, gloss: strawberry, ipa: fʁɛz, basis: judgement}
+- {id: fr.juillet.noun, lemma: juillet, pos: noun, gender: m, gloss: July, ipa: ʒɥijɛ, basis: judgement}
+- {id: fr.octobre.noun, lemma: octobre, pos: noun, gender: m, gloss: October, ipa: ɔktɔbʁ, basis: judgement}
+- {id: fr.onze.det, lemma: onze, pos: det, gloss: eleven, ipa: ɔ̃z, basis: judgement}
+- {id: fr.avril.noun, lemma: avril, pos: noun, gender: m, gloss: April, ipa: avʁil, basis: judgement}
+- {id: fr.banane.noun, lemma: banane, pos: noun, gender: f, gloss: banana, ipa: banan, basis: judgement}
+- {id: fr.vert.noun, lemma: vert, pos: noun, gender: m, gloss: green (colour), ipa: vɛʁ, basis: judgement}
+- {id: fr.pharmacie.noun, lemma: pharmacie, pos: noun, gender: f, gloss: pharmacy; chemist's shop, ipa: faʁmasi, basis: judgement}
+- {id: fr.euro.noun, lemma: euro, pos: noun, gender: m, gloss: euro (currency), ipa: øʁo, basis: judgement}
+- {id: fr.mars.noun, lemma: mars, pos: noun, gender: m, gloss: March, ipa: maʁs, basis: judgement}
+- {id: fr.cinquante.det, lemma: cinquante, pos: det, gloss: fifty, ipa: sɛ̃kɑ̃t, basis: judgement}
+- {id: fr.novembre.noun, lemma: novembre, pos: noun, gender: m, gloss: November, ipa: nɔvɑ̃bʁ, basis: judgement}
+- {id: fr.etudiant.adj, lemma: étudiant, pos: adj, fem: étudiante, gloss: student (attributive); of students, ipa: etydjɑ̃, basis: judgement}
+- {id: fr.decembre.noun, lemma: décembre, pos: noun, gender: m, gloss: December, ipa: desɑ̃bʁ, basis: judgement}
+- {id: fr.janvier.noun, lemma: janvier, pos: noun, gender: m, gloss: January, ipa: ʒɑ̃vje, basis: judgement}
+- {id: fr.quarante.det, lemma: quarante, pos: det, gloss: forty, ipa: kaʁɑ̃t, basis: judgement}
+- {id: fr.fevrier.noun, lemma: février, pos: noun, gender: m, gloss: February, ipa: fevʁije, basis: judgement}
+- {id: fr.jaune.noun, lemma: jaune, pos: noun, gender: m, gloss: yellow, ipa: ʒon, basis: judgement}
+- {id: fr.coucher.noun, lemma: coucher, pos: noun, gender: m, gloss: bedtime; setting (of sun), ipa: kuʃe, basis: judgement}
+- {id: fr.seize.det, lemma: seize, pos: det, gloss: sixteen, ipa: sɛz, basis: judgement}
+- {id: fr.canadien.adj, lemma: canadien, pos: adj, fem: canadienne, gloss: Canadian, ipa: kanadjɛ̃, basis: judgement}
+- {id: fr.treize.det, lemma: treize, pos: det, gloss: thirteen, ipa: tʁɛz, basis: judgement}
+- {id: fr.cahier.noun, lemma: cahier, pos: noun, gender: m, gloss: 'notebook, exercise book', ipa: kaje, basis: judgement}
+- {id: fr.quatorze.det, lemma: quatorze, pos: det, gloss: fourteen, ipa: katɔʁz, basis: judgement}
+- {id: fr.sappeler.verb, lemma: s'appeler, pos: verb, gloss: 'to be called, be named', ipa: saple, verb_class: [spell-eler-double, pronominal], aux: etre, basis: judgement}
+- {id: fr.cuisinier.noun, lemma: cuisinier, pos: noun, gender: m, fem: cuisinière, gloss: 'cook, chef', ipa: kɥizinje, basis: judgement}
+- {id: fr.marron.adj, lemma: marron, pos: adj, gloss: brown, ipa: maʁɔ̃, basis: judgement, plural: marron}
+- {id: fr.marron.noun, lemma: marron, pos: noun, gender: m, gloss: chestnut (the nut), ipa: maʁɔ̃, basis: judgement, plural: marrons}
+- {id: fr.orange.adj, lemma: orange, pos: adj, gloss: orange (colour), ipa: ɔʁɑ̃ʒ, basis: judgement}
+- {id: fr.violet.adj, lemma: violet, pos: adj, fem: violette, gloss: 'purple, violet', ipa: vjɔlɛ, basis: judgement}
+- {id: fr.devant.noun, lemma: devant, pos: noun, gender: m, gloss: front (of a garment or building), ipa: dəvɑ̃, basis: judgement}
+- {id: fr.boulangerie.noun, lemma: boulangerie, pos: noun, gender: f, gloss: bakery, ipa: bulɑ̃ʒʁi, basis: judgement}
+- {id: fr.soixante.det, lemma: soixante, pos: det, gloss: sixty, ipa: swasɑ̃t, basis: judgement}
+- {id: fr.cinquante.noun, lemma: cinquante, pos: noun, gender: m, gloss: fifty, ipa: sɛ̃kɑ̃t, basis: judgement}
+- {id: fr.gris.noun, lemma: gris, pos: noun, gender: m, gloss: grey (colour), ipa: ɡʁi, basis: judgement}
+- {id: fr.onze.noun, lemma: onze, pos: noun, gender: m, gloss: eleven, ipa: ɔ̃z, basis: judgement}
+- {id: fr.chocolat.adj, lemma: chocolat, pos: adj, gloss: chocolate-coloured, ipa: ʃɔkɔla, basis: judgement}
+- {id: fr.violet.noun, lemma: violet, pos: noun, gender: m, gloss: the colour purple, ipa: vjɔlɛ, basis: judgement}
+- {id: fr.quarante.noun, lemma: quarante, pos: noun, gender: m, gloss: forty, ipa: kaʁɑ̃t, basis: judgement}
+- {id: fr.soixante.noun, lemma: soixante, pos: noun, gender: m, gloss: sixty, ipa: swasɑ̃t, basis: judgement}
+- {id: fr.trente.noun, lemma: trente, pos: noun, gender: m, gloss: thirty, ipa: tʁɑ̃t, basis: judgement}
+- {id: fr.quoi.intj, lemma: quoi, pos: intj, gloss: 'what?; huh?', ipa: kwa, basis: judgement}
+- {id: fr.de.det, lemma: de, pos: det, gloss: 'some, any (after negation/quantity)', ipa: də, basis: judgement}
+- {id: fr.quatre.noun, lemma: quatre, pos: noun, gender: m, gloss: four, ipa: katʁ, basis: judgement}
+- {id: fr.sept.noun, lemma: sept, pos: noun, gender: m, gloss: seven, ipa: sɛt, basis: judgement}
+- {id: fr.le.det, lemma: le, pos: det, fem: la, gloss: the, ipa: lə, basis: judgement}
+- {id: fr.pas.adv, lemma: pas, pos: adv, gloss: not (negation particle), ipa: pɑ, basis: judgement}
+- {id: fr.ne.adv, lemma: ne, pos: adv, gloss: not (negation particle), ipa: nə, basis: judgement}
+- {id: fr.les.det, lemma: les, pos: det, gloss: the (plural), ipa: le, basis: judgement}
+- {id: fr.ca.pron, lemma: ça, pos: pron, gloss: that; it, ipa: sa, basis: judgement}
+- {id: fr.une.det, lemma: une, pos: det, gloss: 'a, an; one', ipa: yn, basis: judgement}
+- {id: fr.ce.det, lemma: ce, pos: det, fem: cette, gloss: this; that, ipa: sə, basis: judgement}
+- {id: fr.des.det, lemma: des, pos: det, gloss: some; plural of un/une, ipa: de, basis: judgement}
+- {id: fr.ce.pron, lemma: ce, pos: pron, gloss: this; that; it, ipa: sə, basis: judgement}
+- {id: fr.me.pron, lemma: me, pos: pron, gloss: me; myself, ipa: mə, basis: judgement}
+- {id: fr.si.conj, lemma: si, pos: conj, gloss: if; whether, ipa: si, basis: judgement}
+- {id: fr.y.pron, lemma: y, pos: pron, gloss: there; to it, ipa: i, basis: judgement}
+- {id: fr.au.prep, lemma: au, pos: prep, gloss: to the; at the (masculine), ipa: o, basis: judgement}
+- {id: fr.du.det, lemma: du, pos: det, gloss: some; of the, ipa: dy, basis: judgement}
+- {id: fr.plus.adv, lemma: plus, pos: adv, gloss: more; no longer, ipa: ply, basis: judgement}
+- {id: fr.non.adv, lemma: non, pos: adv, gloss: 'no', ipa: nɔ̃, basis: judgement}
+- {id: fr.te.pron, lemma: te, pos: pron, gloss: you; yourself, ipa: tə, basis: judgement}
+- {id: fr.mon.det, lemma: mon, pos: det, fem: ma, gloss: my, ipa: mɔ̃, basis: judgement}
+- {id: fr.son.det, lemma: son, pos: det, fem: sa, gloss: his; her; its, ipa: sɔ̃, basis: judgement}
+- {id: fr.ton.det, lemma: ton, pos: det, fem: ta, gloss: your (informal singular), ipa: tɔ̃, basis: judgement}
+- {id: fr.le.pron, lemma: le, pos: pron, gloss: him; it, ipa: lə, basis: judgement}
+- {id: fr.oui.adv, lemma: oui, pos: adv, gloss: 'yes', ipa: wi, basis: judgement}
+- {id: fr.tout.adj, lemma: tout, pos: adj, fem: toute, gloss: all; whole; every, ipa: tu, basis: judgement}
+- {id: fr.tout.det, lemma: tout, pos: det, fem: toute, gloss: all; every, ipa: tu, basis: judgement}
+- {id: fr.comme.conj, lemma: comme, pos: conj, gloss: like; as; since, ipa: kɔm, basis: judgement}
+- {id: fr.votre.det, lemma: votre, pos: det, gloss: your (formal or plural), ipa: vɔtʁ, basis: judgement}
+- {id: fr.rien.pron, lemma: rien, pos: pron, gloss: nothing; anything, ipa: ʁjɛ̃, basis: judgement}
+- {id: fr.ma.det, lemma: ma, pos: det, gloss: my, ipa: ma, basis: judgement}
+- {id: fr.chose.noun, lemma: chose, pos: noun, gender: f, gloss: thing, ipa: ʃoz, basis: judgement}
+- {id: fr.alors.adv, lemma: alors, pos: adv, gloss: then; so, ipa: alɔʁ, basis: judgement}
+- {id: fr.croire.verb, lemma: croire, pos: verb, gloss: to believe; to think, ipa: kʁwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.falloir.verb, lemma: falloir, pos: verb, gloss: to be necessary; must (il faut), ipa: falwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.par.prep, lemma: par, pos: prep, gloss: by; through, ipa: paʁ, basis: judgement}
+- {id: fr.penser.verb, lemma: penser, pos: verb, gloss: to think, ipa: pɑ̃se, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.laisser.verb, lemma: laisser, pos: verb, gloss: 'to leave, to let', ipa: lɛse, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.notre.det, lemma: notre, pos: det, gloss: our, ipa: nɔtʁ, basis: judgement}
+- {id: fr.passer.verb, lemma: passer, pos: verb, gloss: to pass; to spend (time), ipa: pɑse, verb_class: [regular-er], aux: both, basis: judgement}
+- {id: fr.tout.pron, lemma: tout, pos: pron, gloss: everything; all, ipa: tu, basis: judgement}
+- {id: fr.oh.intj, lemma: oh, pos: intj, gloss: oh, ipa: o, basis: judgement}
+- {id: fr.quel.det, lemma: quel, pos: det, fem: quelle, gloss: 'which, what', ipa: kɛl, basis: judgement}
+- {id: fr.mourir.verb, lemma: mourir, pos: verb, gloss: to die, ipa: muʁiʁ, verb_class: [irregular, irregular-participle], aux: etre, basis: judgement}
+- {id: fr.tout.adv, lemma: tout, pos: adv, gloss: 'all, entirely; very', ipa: tu, basis: judgement}
+- {id: fr.vie.noun, lemma: vie, pos: noun, gender: f, gloss: life, ipa: vi, basis: judgement}
+- {id: fr.arreter.verb, lemma: arrêter, pos: verb, gloss: to stop; to arrest, ipa: aʁete, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.connaitre.verb, lemma: connaître, pos: verb, gloss: 'to know (person, place)', ipa: kɔnɛtʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.vraiment.adv, lemma: vraiment, pos: adv, gloss: 'really, truly', ipa: vʁɛmɑ̃, basis: judgement}
+- {id: fr.seul.adj, lemma: seul, pos: adj, fem: seule, gloss: 'alone; only, single', ipa: sœl, basis: judgement}
+- {id: fr.quelque.det, lemma: quelque, pos: det, gloss: some; a few (quelques), ipa: kɛlkə, basis: judgement}
+- {id: fr.desole.adj, lemma: désolé, pos: adj, fem: désolée, gloss: sorry, ipa: dezɔle, basis: judgement}
+- {id: fr.sur.adj-2, lemma: sûr, pos: adj, fem: sûre, gloss: 'sure, certain', ipa: syʁ, basis: judgement}
+- {id: fr.meme.adv, lemma: même, pos: adv, gloss: even, ipa: mɛm, basis: judgement}
+- {id: fr.tuer.verb, lemma: tuer, pos: verb, gloss: to kill, ipa: tɥe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.fois.noun, lemma: fois, pos: noun, gender: f, gloss: 'time, occasion', ipa: fwa, basis: judgement}
+- {id: fr.comprendre.verb, lemma: comprendre, pos: verb, gloss: to understand; to include, ipa: kɔ̃pʁɑ̃dʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.phrase.parce-que, lemma: parce que, pos: phrase, gloss: because, ipa: paʁskə, basis: judgement}
+- {id: fr.monde.noun, lemma: monde, pos: noun, gender: m, gloss: world; people, ipa: mɔ̃d, basis: judgement}
+- {id: fr.vrai.adj, lemma: vrai, pos: adj, fem: vraie, gloss: 'true, real', ipa: vʁɛ, basis: judgement}
+- {id: fr.autre.adj, lemma: autre, pos: adj, gloss: other, ipa: otʁ, basis: judgement}
+- {id: fr.besoin.noun, lemma: besoin, pos: noun, gender: m, gloss: need, ipa: bəzwɛ̃, basis: judgement}
+- {id: fr.entendre.verb, lemma: entendre, pos: verb, gloss: to hear; to understand, ipa: ɑ̃tɑ̃dʁ, verb_class: [regular-re], aux: avoir, basis: judgement}
+- {id: fr.aider.verb, lemma: aider, pos: verb, gloss: to help, ipa: ede, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.ok.intj, lemma: ok, pos: intj, gloss: 'OK, all right', ipa: ɔke, basis: judgement}
+- {id: fr.mieux.adv, lemma: mieux, pos: adv, gloss: better; best, ipa: mjø, basis: judgement}
+- {id: fr.apres.prep, lemma: après, pos: prep, gloss: after, ipa: apʁɛ, basis: judgement}
+- {id: fr.nom.noun, lemma: nom, pos: noun, gender: m, gloss: name; surname, ipa: nɔ̃, basis: judgement}
+- {id: fr.peur.noun, lemma: peur, pos: noun, gender: f, gloss: fear, ipa: pœʁ, basis: judgement}
+- {id: fr.avant.prep, lemma: avant, pos: prep, gloss: before, ipa: avɑ̃, basis: judgement}
+- {id: fr.sentir.verb, lemma: sentir, pos: verb, gloss: to smell; to feel, ipa: sɑ̃tiʁ, verb_class: [irregular], aux: avoir, basis: judgement}
+- {id: fr.probleme.noun, lemma: problème, pos: noun, gender: m, gloss: 'problem, issue', ipa: pʁɔblɛm, basis: judgement}
+- {id: fr.vivre.verb, lemma: vivre, pos: verb, gloss: 'to live, to be alive', ipa: vivʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.tenir.verb, lemma: tenir, pos: verb, gloss: to hold; to keep, ipa: təniʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.dernier.adj, lemma: dernier, pos: adj, fem: dernière, gloss: last; latest, ipa: dɛʁnje, basis: judgement}
+- {id: fr.maman.noun, lemma: maman, pos: noun, gender: f, gloss: 'mum, mom', ipa: mamɑ̃, basis: judgement}
+- {id: fr.moins.adv, lemma: moins, pos: adv, gloss: less; fewer, ipa: mwɛ̃, basis: judgement}
+- {id: fr.oublier.verb, lemma: oublier, pos: verb, gloss: to forget, ipa: ublije, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.autre.pron, lemma: autre, pos: pron, gloss: 'other one, another', ipa: otʁ, basis: judgement}
+- {id: fr.papa.noun, lemma: papa, pos: noun, gender: m, gloss: 'dad, daddy', ipa: papa, basis: judgement}
+- {id: fr.amour.noun, lemma: amour, pos: noun, gender: m, gloss: love, ipa: amuʁ, basis: judgement}
+- {id: fr.ah.intj, lemma: ah, pos: intj, gloss: 'ah, oh', ipa: a, basis: judgement}
+- {id: fr.moment.noun, lemma: moment, pos: noun, gender: m, gloss: 'moment, while', ipa: mɔmɑ̃, basis: judgement}
+- {id: fr.meme.adj, lemma: même, pos: adj, gloss: same; very (emphasis), ipa: mɛm, basis: judgement}
+- {id: fr.coup.noun, lemma: coup, pos: noun, gender: m, gloss: 'blow, hit; knock', ipa: ku, basis: judgement}
+- {id: fr.chance.noun, lemma: chance, pos: noun, gender: f, gloss: luck; chance, ipa: ʃɑ̃s, basis: judgement}
+- {id: fr.ouvrir.verb, lemma: ouvrir, pos: verb, gloss: to open, ipa: uvʁiʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.payer.verb, lemma: payer, pos: verb, gloss: to pay; to pay for, ipa: peje, verb_class: [spell-yer], aux: avoir, basis: judgement}
+- {id: fr.question.noun, lemma: question, pos: noun, gender: f, gloss: question; matter, ipa: kɛstjɔ̃, basis: judgement}
+- {id: fr.tomber.verb, lemma: tomber, pos: verb, gloss: to fall, ipa: tɔ̃be, verb_class: [regular-er], aux: etre, basis: judgement}
+- {id: fr.vite.adv, lemma: vite, pos: adv, gloss: quickly; fast, ipa: vit, basis: judgement}
+- {id: fr.dormir.verb, lemma: dormir, pos: verb, gloss: to sleep, ipa: dɔʁmiʁ, verb_class: [irregular], aux: avoir, basis: judgement}
+- {id: fr.idee.noun, lemma: idée, pos: noun, gender: f, gloss: idea, ipa: ide, basis: judgement}
+- {id: fr.rencontrer.verb, lemma: rencontrer, pos: verb, gloss: 'to meet, to encounter', ipa: ʁɑ̃kɔ̃tʁe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.tard.adv, lemma: tard, pos: adv, gloss: late, ipa: taʁ, basis: judgement}
+- {id: fr.envoyer.verb, lemma: envoyer, pos: verb, gloss: to send, ipa: ɑ̃vwaje, verb_class: [spell-yer, irregular], aux: avoir, basis: judgement}
+- {id: fr.montrer.verb, lemma: montrer, pos: verb, gloss: to show, ipa: mɔ̃tʁe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.marcher.verb, lemma: marcher, pos: verb, gloss: to walk; to work (function), ipa: maʁʃe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.histoire.noun, lemma: histoire, pos: noun, gender: f, gloss: story; history, ipa: istwaʁ, basis: judgement}
+- {id: fr.cheri.adj, lemma: chéri, pos: adj, fem: chérie, gloss: 'dear, darling', ipa: ʃeʁi, basis: judgement}
+- {id: fr.apprendre.verb, lemma: apprendre, pos: verb, gloss: to learn; to teach, ipa: apʁɑ̃dʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.gros.adj, lemma: gros, pos: adj, fem: grosse, gloss: 'big, fat, thick', ipa: ɡʁo, basis: judgement}
+- {id: fr.tout.noun, lemma: tout, pos: noun, gender: m, gloss: 'whole, everything', ipa: tu, basis: judgement}
+- {id: fr.porter.verb, lemma: porter, pos: verb, gloss: to carry; to wear, ipa: pɔʁte, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.pendant.prep, lemma: pendant, pos: prep, gloss: during, ipa: pɑ̃dɑ̃, basis: judgement}
+- {id: fr.pret.adj, lemma: prêt, pos: adj, fem: prête, gloss: ready, ipa: pʁɛ, basis: judgement}
+- {id: fr.cote.noun, lemma: côté, pos: noun, gender: m, gloss: side; direction, ipa: kote, basis: judgement}
+- {id: fr.lire.verb, lemma: lire, pos: verb, gloss: to read, ipa: liʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.plein.adj, lemma: plein, pos: adj, fem: pleine, gloss: full, ipa: plɛ̃, basis: judgement}
+- {id: fr.ecrire.verb, lemma: écrire, pos: verb, gloss: to write, ipa: ekʁiʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.place.noun, lemma: place, pos: noun, gender: f, gloss: 'place, seat; square', ipa: plas, basis: judgement}
+- {id: fr.terre.noun, lemma: terre, pos: noun, gender: f, gloss: 'earth, ground; land', ipa: tɛʁ, basis: judgement}
+- {id: fr.longtemps.adv, lemma: longtemps, pos: adv, gloss: a long time, ipa: lɔ̃tɑ̃, basis: judgement}
+- {id: fr.leur.pron, lemma: leur, pos: pron, gloss: to them, ipa: lœʁ, basis: judgement}
+- {id: fr.mot.noun, lemma: mot, pos: noun, gender: m, gloss: word, ipa: mo, basis: judgement}
+- {id: fr.monter.verb, lemma: monter, pos: verb, gloss: 'to go up, to climb', ipa: mɔ̃te, verb_class: [regular-er], aux: both, basis: judgement}
+- {id: fr.police.noun, lemma: police, pos: noun, gender: f, gloss: police, ipa: pɔlis, basis: judgement}
+- {id: fr.leur.det, lemma: leur, pos: det, gloss: their, ipa: lœʁ, basis: judgement}
+- {id: fr.garder.verb, lemma: garder, pos: verb, gloss: to keep; to look after, ipa: ɡaʁde, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.voici.prep, lemma: voici, pos: prep, gloss: 'here is, here are', ipa: vwasi, basis: judgement}
+- {id: fr.ensemble.adv, lemma: ensemble, pos: adv, gloss: together, ipa: ɑ̃sɑ̃bl, basis: judgement}
+- {id: fr.film.noun, lemma: film, pos: noun, gender: m, gloss: 'film, movie', ipa: film, basis: judgement}
+- {id: fr.la-bas.adv, lemma: là-bas, pos: adv, gloss: over there, ipa: labɑ, basis: judgement}
+- {id: fr.parent.noun, lemma: parent, pos: noun, gender: m, gloss: parent; relative, ipa: paʁɑ̃, basis: judgement}
+- {id: fr.loin.adv, lemma: loin, pos: adv, gloss: 'far, far away', ipa: lwɛ̃, basis: judgement}
+- {id: fr.fermer.verb, lemma: fermer, pos: verb, gloss: 'to close, to shut', ipa: fɛʁme, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.compter.verb, lemma: compter, pos: verb, gloss: to count; to intend, ipa: kɔ̃te, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.docteur.noun, lemma: docteur, pos: noun, gender: m, gloss: doctor, ipa: dɔktœʁ, basis: judgement, fem: docteure, plural: docteurs}
+- {id: fr.avant.adv, lemma: avant, pos: adv, gloss: 'before, beforehand', ipa: avɑ̃, basis: judgement}
+- {id: fr.poser.verb, lemma: poser, pos: verb, gloss: 'to put down, to place; to ask', ipa: poze, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.dehors.adv, lemma: dehors, pos: adv, gloss: 'outside, outdoors', ipa: dəɔʁ, basis: judgement}
+- {id: fr.apporter.verb, lemma: apporter, pos: verb, gloss: to bring, ipa: apɔʁte, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.photo.noun, lemma: photo, pos: noun, gender: f, gloss: 'photo, photograph', ipa: fɔto, basis: judgement}
+- {id: fr.dur.adj, lemma: dur, pos: adj, fem: dure, gloss: hard; tough, ipa: dyʁ, basis: judgement}
+- {id: fr.vendre.verb, lemma: vendre, pos: verb, gloss: to sell, ipa: vɑ̃dʁ, verb_class: [regular-re], aux: avoir, basis: judgement}
+- {id: fr.revoir.verb, lemma: revoir, pos: verb, gloss: to see again; to review, ipa: ʁəvwaʁ, verb_class: [irregular, irregular-participle], aux: avoir, basis: judgement}
+- {id: fr.pays.noun, lemma: pays, pos: noun, gender: m, gloss: country, ipa: pei, basis: judgement}
+- {id: fr.possible.adj, lemma: possible, pos: adj, gloss: possible, ipa: pɔsibl, basis: judgement}
+- {id: fr.malade.adj, lemma: malade, pos: adj, gloss: sick; ill, ipa: malad, basis: judgement}
+- {id: fr.jeter.verb, lemma: jeter, pos: verb, gloss: to throw; to throw away, ipa: ʒəte, verb_class: [spell-eter-double], aux: avoir, basis: judgement}
+- {id: fr.apres.adv, lemma: après, pos: adv, gloss: afterwards; then, ipa: apʁɛ, basis: judgement}
+- {id: fr.jeu.noun, lemma: jeu, pos: noun, gender: m, plural: jeux, gloss: game, ipa: ʒø, basis: judgement}
+- {id: fr.bientot.adv, lemma: bientôt, pos: adv, gloss: soon, ipa: bjɛ̃to, basis: judgement}
+- {id: fr.haut.adj, lemma: haut, pos: adj, fem: haute, gloss: 'high, tall', ipa: o, h_aspire: true, basis: judgement}
+- {id: fr.roi.noun, lemma: roi, pos: noun, gender: m, gloss: king, ipa: ʁwa, basis: judgement, fem: reine}
+- {id: fr.verre.noun, lemma: verre, pos: noun, gender: m, gloss: glass (object); drink, ipa: vɛʁ, basis: judgement}
+- {id: fr.bas.adj, lemma: bas, pos: adj, fem: basse, gloss: low; short (height), ipa: bɑ, basis: judgement}
+- {id: fr.preparer.verb, lemma: préparer, pos: verb, gloss: to prepare, ipa: pʁepaʁe, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.numero.noun, lemma: numéro, pos: noun, gender: m, gloss: number, ipa: nymeʁo, basis: judgement}
+- {id: fr.propre.adj, lemma: propre, pos: adj, gloss: clean; own, ipa: pʁɔpʁ, basis: judgement}
+- {id: fr.musique.noun, lemma: musique, pos: noun, gender: f, gloss: music, ipa: myzik, basis: judgement}
+- {id: fr.bureau.noun, lemma: bureau, pos: noun, gender: m, plural: bureaux, gloss: desk; office, ipa: byʁo, basis: judgement}
+- {id: fr.route.noun, lemma: route, pos: noun, gender: f, gloss: road; route, ipa: ʁut, basis: judgement}
+- {id: fr.chanter.verb, lemma: chanter, pos: verb, gloss: to sing, ipa: ʃɑ̃te, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.long.adj, lemma: long, pos: adj, fem: longue, gloss: long, ipa: lɔ̃, basis: judgement}
+- {id: fr.age.noun, lemma: âge, pos: noun, gender: m, gloss: age, ipa: ɑʒ, basis: judgement}
+- {id: fr.attention.intj, lemma: attention, pos: intj, gloss: watch out!; careful!, ipa: atɑ̃sjɔ̃, basis: judgement}
+- {id: fr.copain.noun, lemma: copain, pos: noun, gender: m, fem: copine, gloss: friend; buddy, ipa: kɔpɛ̃, basis: judgement}
+- {id: fr.impossible.adj, lemma: impossible, pos: adj, gloss: impossible, ipa: ɛ̃pɔsibl, basis: judgement}
+- {id: fr.fete.noun, lemma: fête, pos: noun, gender: f, gloss: party; festival, ipa: fɛt, basis: judgement}
+- {id: fr.lettre.noun, lemma: lettre, pos: noun, gender: f, gloss: letter, ipa: lɛtʁ, basis: judgement}
+- {id: fr.carte.noun, lemma: carte, pos: noun, gender: f, gloss: card; map; menu, ipa: kaʁt, basis: judgement}
+- {id: fr.cours.noun, lemma: cours, pos: noun, gender: m, gloss: class; course; flow, ipa: kuʁ, basis: judgement}
+- {id: fr.danser.verb, lemma: danser, pos: verb, gloss: to dance, ipa: dɑ̃se, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.clair.adj, lemma: clair, pos: adj, fem: claire, gloss: clear; light (colour), ipa: klɛʁ, basis: judgement}
+- {id: fr.pres.prep, lemma: près, pos: prep, gloss: 'near, close to', ipa: pʁɛ, basis: judgement}
+- {id: fr.faim.noun, lemma: faim, pos: noun, gender: f, gloss: hunger, ipa: fɛ̃, basis: judgement}
+- {id: fr.cadeau.noun, lemma: cadeau, pos: noun, gender: m, plural: cadeaux, gloss: 'present, gift', ipa: kado, basis: judgement}
+- {id: fr.voyage.noun, lemma: voyage, pos: noun, gender: m, gloss: 'trip, journey', ipa: vwajaʒ, basis: judgement}
+- {id: fr.papier.noun, lemma: papier, pos: noun, gender: m, gloss: paper; a document, ipa: papje, basis: judgement}
+- {id: fr.allo.intj, lemma: allô, pos: intj, gloss: hello (on the phone), ipa: alo, basis: judgement}
+- {id: fr.salle.noun, lemma: salle, pos: noun, gender: f, gloss: 'room, hall', ipa: sal, basis: judgement}
+- {id: fr.boite.noun, lemma: boîte, pos: noun, gender: f, gloss: box; tin; company, ipa: bwat, basis: judgement}
+- {id: fr.mer.noun, lemma: mer, pos: noun, gender: f, gloss: sea, ipa: mɛʁ, basis: judgement}
+- {id: fr.doux.adj, lemma: doux, pos: adj, fem: douce, gloss: 'soft, gentle; sweet', ipa: du, basis: judgement}
+- {id: fr.okay.intj, lemma: okay, pos: intj, gloss: OK, ipa: ɔkɛ, basis: judgement}
+- {id: fr.fleur.noun, lemma: fleur, pos: noun, gender: f, gloss: flower, ipa: flœʁ, basis: judgement}
+- {id: fr.dame.noun, lemma: dame, pos: noun, gender: f, gloss: lady, ipa: dam, basis: judgement}
+- {id: fr.reponse.noun, lemma: réponse, pos: noun, gender: f, gloss: answer, ipa: ʁepɔ̃s, basis: judgement}
+- {id: fr.village.noun, lemma: village, pos: noun, gender: m, gloss: village, ipa: vilaʒ, basis: judgement}
+- {id: fr.fort.adj, lemma: fort, pos: adj, fem: forte, gloss: strong; loud, ipa: fɔʁ, basis: judgement}
+- {id: fr.coin.noun, lemma: coin, pos: noun, gender: m, gloss: corner; spot, ipa: kwɛ̃, basis: judgement}
+- {id: fr.ciel.noun, lemma: ciel, pos: noun, gender: m, plural: cieux, gloss: sky; heaven, ipa: sjɛl, basis: judgement}
+- {id: fr.est.noun, lemma: est, pos: noun, gender: m, gloss: east, ipa: ɛst, basis: judgement}
+- {id: fr.chanson.noun, lemma: chanson, pos: noun, gender: f, gloss: song, ipa: ʃɑ̃sɔ̃, basis: judgement}
+- {id: fr.couter.verb, lemma: coûter, pos: verb, gloss: to cost, ipa: kute, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.interessant.adj, lemma: intéressant, pos: adj, fem: intéressante, gloss: interesting, ipa: ɛ̃teʁɛsɑ̃, basis: judgement}
+- {id: fr.surprise.noun, lemma: surprise, pos: noun, gender: f, gloss: surprise, ipa: syʁpʁiz, basis: judgement}
+- {id: fr.anniversaire.noun, lemma: anniversaire, pos: noun, gender: m, gloss: birthday; anniversary, ipa: anivɛʁsɛʁ, basis: judgement}
+- {id: fr.pres.adv, lemma: près, pos: adv, gloss: 'near, close by', ipa: pʁɛ, basis: judgement}
+- {id: fr.couleur.noun, lemma: couleur, pos: noun, gender: f, gloss: colour, ipa: kulœʁ, basis: judgement}
+- {id: fr.arbre.noun, lemma: arbre, pos: noun, gender: m, gloss: tree, ipa: aʁbʁ, basis: judgement}
+- {id: fr.animal.noun, lemma: animal, pos: noun, gender: m, plural: animaux, gloss: animal, ipa: animal, basis: judgement}
+- {id: fr.tele.noun, lemma: télé, pos: noun, gender: f, gloss: TV; television, ipa: tele, register: informal, basis: judgement}
+- {id: fr.classe.noun, lemma: classe, pos: noun, gender: f, gloss: class; classroom, ipa: klas, basis: judgement}
+- {id: fr.radio.noun, lemma: radio, pos: noun, gender: f, gloss: radio; X-ray, ipa: ʁadjo, basis: judgement}
+- {id: fr.droit.adj, lemma: droit, pos: adj, fem: droite, gloss: straight; right (not left), ipa: dʁwa, basis: judgement}
+- {id: fr.ferme.noun, lemma: ferme, pos: noun, gender: f, gloss: farm, ipa: fɛʁm, basis: judgement}
+- {id: fr.bain.noun, lemma: bain, pos: noun, gender: m, gloss: bath; bathing, ipa: bɛ̃, basis: judgement}
+- {id: fr.marche.noun, lemma: marché, pos: noun, gender: m, gloss: market, ipa: maʁʃe, basis: judgement}
+- {id: fr.adresse.noun, lemma: adresse, pos: noun, gender: f, gloss: address; skill, ipa: adʁɛs, basis: judgement}
+- {id: fr.kilometre.noun, lemma: kilomètre, pos: noun, gender: m, gloss: kilometre, ipa: kilɔmɛtʁ, basis: judgement}
+- {id: fr.gauche.noun, lemma: gauche, pos: noun, gender: f, gloss: left; left-hand side, ipa: ɡoʃ, basis: judgement}
+- {id: fr.telephoner.verb, lemma: téléphoner, pos: verb, gloss: 'to phone, to call', ipa: telefɔne, verb_class: [regular-er], aux: avoir, basis: judgement}
+- {id: fr.langue.noun, lemma: langue, pos: noun, gender: f, gloss: tongue; language, ipa: lɑ̃ɡ, basis: judgement}
+- {id: fr.bar.noun, lemma: bar, pos: noun, gender: m, gloss: bar; pub, ipa: baʁ, basis: judgement}
+- {id: fr.camion.noun, lemma: camion, pos: noun, gender: m, gloss: 'truck, lorry', ipa: kamjɔ̃, basis: judgement}
+- {id: fr.pate.noun, lemma: pâte, pos: noun, gender: f, gloss: dough; paste; pasta, ipa: pat, basis: judgement}
+- {id: fr.lune.noun, lemma: lune, pos: noun, gender: f, gloss: moon, ipa: lyn, basis: judgement}
+- {id: fr.bravo.intj, lemma: bravo, pos: intj, gloss: well done! bravo!, ipa: bʁavo, basis: judgement}
+- {id: fr.cinema.noun, lemma: cinéma, pos: noun, gender: m, gloss: cinema; film-making, ipa: sinema, basis: judgement}
+- {id: fr.phrase.asseyez-vous, lemma: asseyez-vous, pos: phrase, gloss: sit down (polite/plural), ipa: asɛje vu, basis: judgement}
+- {id: fr.toilette.noun, lemma: toilette, pos: noun, gender: f, gloss: 'washing, grooming; toilets', ipa: twalɛt, basis: judgement}

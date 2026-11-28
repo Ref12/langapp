@@ -1,0 +1,138 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+- id: fr.b2.subjonctif-passe
+  name: Past subjunctive
+  explain: Subjunctive of avoir or être plus participle.
+  forms:
+  - qu'il soit venu
+  - bien que j'aie fini
+- id: fr.b2.concordance-temps
+  name: Sequence of tenses
+  explain: How tenses line up between main and subordinate clauses in reported speech and conditions.
+  forms:
+  - il a dit qu'il viendrait
+  concept: true
+  concept_reason: Sequencing combines many tenses and shifts of viewpoint, so it needs a worked page rather than a rule line.
+- id: fr.b2.conditionnel-nuance
+  name: Conditional for nuance
+  explain: The conditional reports unconfirmed information and softens requests.
+  forms:
+  - il y aurait des retards
+  - pourriez-vous
+- id: fr.b2.gerondif-participe
+  name: Participle and gerund contrast
+  explain: Present participle describes a noun; gerund describes the verb's manner.
+  forms:
+  - un homme parlant
+  - en parlant
+- id: fr.b2.pronoms-relatifs-composes
+  name: Compound relatives
+  explain: Lequel and its forms after prepositions, auquel, duquel, ce dont, ce que.
+  forms:
+  - ce dont j'ai besoin
+  - la raison pour laquelle
+- id: fr.b2.passif-avance
+  name: Passive and its alternatives
+  explain: Se faire plus infinitive, se voir, on, and pronominal passives.
+  forms:
+  - cela se dit
+  - il s'est fait voler
+- id: fr.b2.expression-hypothese
+  name: Hypothesis
+  explain: À condition que, au cas où, à moins que, supposons que.
+  forms:
+  - à moins qu'il ne vienne
+  - au cas où
+- id: fr.b2.expression-concession
+  name: Concession
+  explain: Quoique, bien que, quel que soit, tout ... que.
+  forms:
+  - quoi qu'il en soit
+- id: fr.b2.nominalisation
+  name: Nominalisation
+  explain: Turning verbs and adjectives into nouns for formal writing.
+  forms:
+  - la décision
+  - l'arrivée
+- id: fr.b2.discours-rapporte-avance
+  name: Advanced reported speech
+  explain: Reporting commands, questions and exclamations with tense and pronoun shifts.
+  forms:
+  - il m'a demandé ce que je faisais
+- id: fr.b2.articulateurs
+  name: Discourse connectors
+  explain: Certes, toutefois, en revanche, ainsi, d'ailleurs.
+  forms:
+  - en revanche
+  - d'ailleurs
+- id: fr.b2.mise-en-relief-avancee
+  name: Cleft constructions
+  explain: Ce qui ... c'est, ce que ... c'est, et dislocation.
+  forms:
+  - ce qui m'intéresse, c'est le sens
+- id: fr.b2.negation-litteraire
+  name: Formal negation
+  explain: Ne ... ni ... ni, ne ... guère, aucun, nul.
+  forms:
+  - ni l'un ni l'autre
+- id: fr.b2.infinitif-passe
+  name: Past infinitive
+  explain: Après avoir plus participle for an action before another.
+  forms:
+  - après avoir mangé
+- id: fr.b2.accord-participe-avance
+  name: Difficult participle agreement
+  explain: Agreement with en, with fait, and with pronominal verbs followed by an object.
+  forms:
+  - elle s'est lavé les mains
+- id: fr.b2.adjectifs-verbaux
+  name: Verbal adjectives
+  explain: -ant adjectives that agree, unlike participles.
+  forms:
+  - une histoire amusante
+- id: fr.b2.pronoms-indefinis-avances
+  name: Advanced indefinites
+  explain: Quiconque, n'importe qui, quelconque, autrui.
+  forms:
+  - n'importe quoi
+- id: fr.b2.subjonctif-vs-indicatif
+  name: Subjunctive or indicative
+  explain: Verbs that take either with a change of meaning, like penser que and ne pas penser que.
+  forms:
+  - je pense qu'il vient
+  - je ne pense pas qu'il vienne
+- id: fr.b2.temps-narratifs
+  name: Narrative tenses
+  explain: Mixing imperfect, passé composé and the present of narration.
+  forms:
+  - le récit au présent
+- id: fr.b2.causalite-consequence
+  name: Cause and consequence
+  explain: Si bien que, de sorte que, tellement ... que, tant de ... que.
+  forms:
+  - tellement fatigué que
+- id: fr.b2.expressions-idiomatiques
+  name: Fixed expressions
+  explain: Idioms that cannot be built from their parts.
+  forms:
+  - avoir le cafard
+  - poser un lapin
+- id: fr.b2.restriction-exception
+  name: Restriction and exception
+  explain: Sauf, excepté, hormis, seulement, uniquement.
+  forms:
+  - sauf si
+- id: fr.b2.ponctuation-ecrit
+  name: Written French
+  explain: Formal punctuation and paragraph logic.
+  forms:
+  - en conclusion
+- id: fr.b2.anaphore
+  name: Referring back
+  explain: Ce dernier, celui-ci, ce, cela used to avoid repetition.
+  forms:
+  - ce dernier
+- id: fr.b2.prepositions-avancees
+  name: Advanced prepositions
+  explain: Compound prepositions such as au sujet de, à l'égard de, en dépit de.
+  forms:
+  - en dépit de

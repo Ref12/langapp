@@ -1,0 +1,57 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+- id: fr.c2.passe-anterieur
+  name: Passé antérieur (recognition)
+  explain: 'Literary compound past: eut parlé.'
+  forms:
+  - il eut fini
+- id: fr.c2.conditionnel-litteraire
+  name: Literary conditional
+  explain: The second form of the past conditional (eût).
+  forms:
+  - il eût été
+- id: fr.c2.ordre-mots-litteraire
+  name: Literary word order
+  explain: Fronting and inversion in written style.
+  forms:
+  - telle fut sa décision
+- id: fr.c2.niveaux-langue
+  name: Slang and verlan
+  explain: 'Everyday slang, verlan and texting spellings: recognition.'
+  forms:
+  - meuf
+  - relou
+  - chelou
+  concept: true
+  concept_reason: Verlan and texting spellings follow reversal and clipping patterns that are not in any dictionary and need a short explanation.
+- id: fr.c2.proverbes
+  name: Proverbs and sayings
+  explain: Fixed phrases with their own grammar.
+  forms:
+  - à bon entendeur salut
+- id: fr.c2.nuances-lexicales
+  name: Fine lexical nuance
+  explain: Near-synonyms and their register and collocations.
+  forms:
+  - entendre / écouter
+- id: fr.c2.syntaxe-complexe
+  name: Long sentences
+  explain: Embedded clauses and parenthetical structures in formal prose.
+  forms:
+  - dont la portée
+- id: fr.c2.variantes-regionales
+  name: Regional varieties
+  explain: 'France, Quebec, Belgium, Switzerland and Africa: differences in vocabulary and usage.'
+  forms:
+  - char / voiture
+  - septante
+- id: fr.c2.ecriture-professionnelle
+  name: Professional writing
+  explain: Letters, reports and formal formulas.
+  forms:
+  - je vous prie d'agréer
+- id: fr.c2.traduction-nuance
+  name: Translation and nuance
+  explain: Faux amis and equivalents.
+  forms:
+  - actuellement
+  - éventuellement

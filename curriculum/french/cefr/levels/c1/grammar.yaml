@@ -1,0 +1,85 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+- id: fr.c1.passe-simple
+  name: Passé simple (recognition)
+  explain: 'The literary past of narration: read it, do not use it in speech.'
+  forms:
+  - il parla
+  - ils finirent
+  - elle fut
+  concept: true
+  concept_reason: It is the standard tense of written narration, so a reader meets it in every novel while it has no use in speech.
+- id: fr.c1.subjonctif-imparfait
+  name: Imperfect subjunctive (recognition)
+  explain: 'Formal and literary subjunctive after a past main verb: read it.'
+  forms:
+  - qu'il vînt
+  - il fallait qu'il partît
+- id: fr.c1.plus-que-parfait-subjonctif
+  name: Pluperfect subjunctive (recognition)
+  explain: Literary substitute for the past conditional.
+  forms:
+  - il eût fallu
+- id: fr.c1.participes-absolus
+  name: Absolute participle clauses
+  explain: A participle clause with its own subject frames the main clause.
+  forms:
+  - le temps aidant
+  - cela dit
+- id: fr.c1.inversion-stylistique
+  name: Stylistic inversion
+  explain: Subject after verb for formal effect.
+  forms:
+  - peut-être viendra-t-il
+  - ainsi parlait-il
+- id: fr.c1.structures-emphase
+  name: Rhetorical emphasis
+  explain: Repetition, enumeration, litotes and understatement.
+  forms:
+  - ce n'est pas rien
+- id: fr.c1.conjonctions-formelles
+  name: Formal conjunctions
+  explain: Néanmoins, tandis que, alors que, d'autant que.
+  forms:
+  - d'autant plus que
+- id: fr.c1.subjonctif-avance
+  name: Advanced subjunctive
+  explain: Subjunctive in relatives, after superlatives and in concessive structures.
+  forms:
+  - le seul qui puisse
+- id: fr.c1.modalisation
+  name: Hedging and stance
+  explain: Il semble que, apparemment, vraisemblablement.
+  forms:
+  - il semblerait que
+- id: fr.c1.registres-avances
+  name: Register and tone
+  explain: Adjusting vocabulary and structures to formal, neutral and familiar settings.
+  forms:
+  - tutoyer
+  - vouvoyer
+- id: fr.c1.figures-style
+  name: Figures of speech
+  explain: Metaphor, metonymy and comparisons in text.
+  forms:
+  - une pluie de
+- id: fr.c1.ellipse
+  name: Ellipsis and compression
+  explain: 'Newspaper and note style: leaving out verbs and articles.'
+  forms:
+  - cas unique en France
+- id: fr.c1.derivation
+  name: Word formation
+  explain: 'Prefixes and suffixes: re-, dé-, in-, -ment, -tion, -able.'
+  forms:
+  - défaire
+  - impensable
+- id: fr.c1.tournures-impersonnelles
+  name: Impersonal constructions
+  explain: Il est question de, il s'agit de, il convient de.
+  forms:
+  - il s'agit de
+- id: fr.c1.discours-argumentatif
+  name: Argumentative writing
+  explain: Thesis, antithesis, concession, conclusion.
+  forms:
+  - en somme

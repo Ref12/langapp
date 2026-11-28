@@ -1,0 +1,30 @@
+# Tenses and moods of the inventory with the level each is taught at and its learner-facing name.
+# Persons are metropolitan French. On is everyday "we". Vous is formal singular and all plurals of tu.
+# Conjugation tables are NOT stored here; a later session generates them with a rule conjugator.
+persons:
+  - {id: je, taught: true, note: "j' before a vowel or silent h"}
+  - {id: tu, taught: true, note: "familiar singular"}
+  - {id: il/elle/on, taught: true, note: "on is the everyday way to say 'we' and takes the il form"}
+  - {id: nous, taught: true, note: "formal or written 'we'; everyday speech uses on"}
+  - {id: vous, taught: true, note: "formal singular and all plural 'you'"}
+  - {id: ils/elles, taught: true}
+tenses:
+  - {id: present-indicative, mood: indicative, level: a1, learner_name: "Present", note: "regular -er, -ir, -re, then être, avoir, aller, faire and other irregular verbs"}
+  - {id: futur-proche, mood: indicative, level: a1, learner_name: "Going to (near future)", note: "aller + infinitive; periphrasis"}
+  - {id: passe-compose, mood: indicative, level: a2, learner_name: "Past (have done)", note: "avoir or être + past participle; être verbs agree"}
+  - {id: imparfait, mood: indicative, level: a2, learner_name: "Past, ongoing or habitual"}
+  - {id: futur-simple, mood: indicative, level: a2, learner_name: "Will"}
+  - {id: imperatif, mood: imperative, level: a2, learner_name: "Commands (tu, nous, vous)"}
+  - {id: passe-recent, mood: indicative, level: a2, learner_name: "Just did", note: "venir de + infinitive; periphrasis"}
+  - {id: conditionnel-present, mood: conditional, level: b1, learner_name: "Would", note: "je voudrais is taught earlier as a fixed phrase"}
+  - {id: plus-que-parfait, mood: indicative, level: b1, learner_name: "Had done"}
+  - {id: subjonctif-present, mood: subjunctive, level: b1, learner_name: "Wishes and doubts (present)"}
+  - {id: futur-anterieur, mood: indicative, level: b1, learner_name: "Will have done"}
+  - {id: conditionnel-passe, mood: conditional, level: b1, learner_name: "Would have done"}
+  - {id: subjonctif-passe, mood: subjunctive, level: b2, learner_name: "Wishes and doubts (past)"}
+  - {id: gerondif, mood: participle, level: b1, learner_name: "While doing (en + -ant)"}
+  - {id: passe-simple, mood: indicative, level: c1, learner_name: "Literary past", recognition_only: true}
+  - {id: subjonctif-imparfait, mood: subjunctive, level: c1, learner_name: "Literary subjunctive", recognition_only: true}
+  - {id: subjonctif-plus-que-parfait, mood: subjunctive, level: c1, learner_name: "Literary past subjunctive", recognition_only: true}
+  - {id: passe-anterieur, mood: indicative, level: c2, learner_name: "Literary past perfect", recognition_only: true}
+  - {id: conditionnel-passe-2e-forme, mood: conditional, level: c2, learner_name: "Literary 'would have'", recognition_only: true}

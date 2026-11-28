@@ -1,0 +1,339 @@
+# A1 teaching sequence in course order: units of about 5 items (words, phrases and grammar together), modules of 8-12 units.
+# Items are ids from levels/a1/vocabulary.yaml and levels/a1/grammar.yaml.
+modules:
+- id: fr.a1.m01
+  title: Greet and say goodbye
+  units:
+  - id: fr.a1.m01.u01
+    items: [fr.phrase.bonjour, fr.a1.greetings-farewells, fr.phrase.salut, fr.phrase.bonsoir, fr.phrase.au-revoir, fr.phrase.a-bientot]
+  - id: fr.a1.m01.u02
+    items: [fr.phrase.a-demain, fr.phrase.a-tout-a-lheure, fr.phrase.bonne-journee, fr.phrase.bonne-soiree, fr.phrase.bonne-nuit]
+  - id: fr.a1.m01.u03
+    items: [fr.a1.sounds-spelling, fr.a1.silent-letters, fr.a1.accents-cedilla, fr.phrase.merci, fr.phrase.merci-beaucoup]
+  - id: fr.a1.m01.u04
+    items: [fr.phrase.de-rien, fr.oui.adv, fr.non.adv, fr.a1.subject-pronouns, fr.je.pron]
+  - id: fr.a1.m01.u05
+    items: [fr.tu.pron, fr.il.pron, fr.elle.pron, fr.on.pron, fr.nous.pron]
+  - id: fr.a1.m01.u06
+    items: [fr.vous.pron, fr.ils.pron, fr.elles.pron, fr.a1.tu-vous, fr.a1.punctuation-spacing]
+  - id: fr.a1.m01.u07
+    items: [fr.phrase.ca-va, fr.phrase.et-vous, fr.phrase.et-toi, fr.phrase.sil-vous-plait, fr.phrase.sil-te-plait]
+  - id: fr.a1.m01.u08
+    items: [fr.a1.liaison-elision, fr.phrase.pardon, fr.phrase.excusez-moi, fr.phrase.je-suis-desole, fr.roi.noun]
+- id: fr.a1.m02
+  title: Introduce yourself
+  units:
+  - id: fr.a1.m02.u01
+    items: [fr.phrase.je-mappelle, fr.phrase.enchante, fr.phrase.comment-tu-tappelles, fr.phrase.comment-vous-appelez-vous, fr.comment.adv]
+  - id: fr.a1.m02.u02
+    items: [fr.monsieur.noun, fr.madame.noun, fr.mademoiselle.noun, fr.phrase.bienvenue, fr.phrase.comment-allez-vous]
+  - id: fr.a1.m02.u03
+    items: [fr.phrase.ca-va-bien, fr.phrase.pas-mal, fr.bien.adv, fr.tres.adv, fr.et.conj]
+  - id: fr.a1.m02.u04
+    items: [fr.mais.conj, fr.aussi.adv, fr.moi.pron, fr.toi.pron, fr.a1.etre-present]
+  - id: fr.a1.m02.u05
+    items: [fr.fatigue.adj, fr.content.adj, fr.avec.prep, fr.ami.noun, fr.a1.noun-gender]
+  - id: fr.a1.m02.u06
+    items: [fr.a1.indefinite-articles, fr.a1.definite-articles, fr.phrase.cest, fr.phrase.quest-ce-que-cest, fr.a1.c-est-il-est]
+  - id: fr.a1.m02.u07
+    items: [fr.personne.noun, fr.de.prep, fr.a.prep, fr.phrase.jhabite-a, fr.phrase.je-viens-de]
+  - id: fr.a1.m02.u08
+    items: [fr.phrase.jai-ans, fr.a1.nationalities-jobs, fr.metier.noun, fr.professeur.noun, fr.etudiant.noun]
+  - id: fr.a1.m02.u09
+    items: [fr.etudiant.adj, fr.eleve.noun, fr.medecin.noun, fr.infirmier.noun, fr.ingenieur.noun]
+  - id: fr.a1.m02.u10
+    items: [fr.americain.adj, fr.chinois.adj, fr.allemand.adj, fr.anglais.noun, fr.francais.noun]
+- id: fr.a1.m03
+  title: Say where you live
+  units:
+  - id: fr.a1.m03.u01
+    items: [fr.ici.adv, fr.ou.adv, fr.phrase.ou-est, fr.la-bas.adv, fr.loin.adv, fr.pres.prep]
+  - id: fr.a1.m03.u02
+    items: [fr.ville.noun, fr.pays.noun, fr.le.det, fr.les.det, fr.un.det]
+  - id: fr.a1.m03.u03
+    items: [fr.une.det, fr.maison.noun, fr.appartement.noun, fr.rue.noun, fr.village.noun]
+  - id: fr.a1.m03.u04
+    items: [fr.ferme.noun, fr.mon.det, fr.ma.det, fr.dans.prep, fr.chez.prep]
+  - id: fr.a1.m03.u05
+    items: [fr.a1.present-er, fr.habiter.verb, fr.parler.verb, fr.travailler.verb, fr.etudier.verb]
+  - id: fr.a1.m03.u06
+    items: [fr.arriver.verb, fr.rester.verb, fr.a1.on-we, fr.a1.cities-countries, fr.en.prep]
+  - id: fr.a1.m03.u07
+    items: [fr.a1.contractions, fr.au.prep, fr.de.det, fr.a1.aller-present, fr.francais.adj]
+  - id: fr.a1.m03.u08
+    items: [fr.anglais.adj, fr.japonais.adj, fr.italien.adj, fr.espagnol.adj, fr.canadien.adj]
+  - id: fr.a1.m03.u09
+    items: [fr.a1.negation, fr.ne.adv, fr.pas.adv, fr.phrase.parce-que, fr.phrase.bonne-chance]
+- id: fr.a1.m04
+  title: Count and say your age
+  units:
+  - id: fr.a1.m04.u01
+    items: [fr.zero.noun, fr.un.pron, fr.deux.det, fr.trois.det, fr.quatre.det]
+  - id: fr.a1.m04.u02
+    items: [fr.cinq.det, fr.six.det, fr.sept.det, fr.huit.det, fr.neuf.det]
+  - id: fr.a1.m04.u03
+    items: [fr.dix.det, fr.onze.det, fr.douze.det, fr.treize.det, fr.quatorze.det]
+  - id: fr.a1.m04.u04
+    items: [fr.quinze.det, fr.seize.det, fr.vingt.det, fr.a1.numbers-0-20, fr.trente.det]
+  - id: fr.a1.m04.u05
+    items: [fr.quarante.det, fr.cinquante.det, fr.soixante.det, fr.cent.det, fr.mille.det]
+  - id: fr.a1.m04.u06
+    items: [fr.a1.numbers-21-100, fr.numero.noun, fr.telephone.noun, fr.combien.adv, fr.phrase.cest-combien]
+  - id: fr.a1.m04.u07
+    items: [fr.phrase.combien-ca-coute, fr.prix.noun, fr.euro.noun, fr.a1.noun-plural, fr.des.det]
+  - id: fr.a1.m04.u08
+    items: [fr.quel.det, fr.a1.avoir-present, fr.an.noun, fr.age.noun]
+  - id: fr.a1.m04.u09
+    items: [fr.a1.age-avoir, fr.phrase.il-y-a, fr.seconde.noun, fr.deuxieme.adj]
+- id: fr.a1.m05
+  title: Talk about your family
+  units:
+  - id: fr.a1.m05.u01
+    items: [fr.famille.noun, fr.pere.noun, fr.mere.noun, fr.papa.noun, fr.maman.noun]
+  - id: fr.a1.m05.u02
+    items: [fr.frere.noun, fr.soeur.noun, fr.fils.noun, fr.fille.noun, fr.parent.noun]
+  - id: fr.a1.m05.u03
+    items: [fr.enfant.noun, fr.bebe.noun, fr.grand-pere.noun, fr.grand-mere.noun, fr.oncle.noun]
+  - id: fr.a1.m05.u04
+    items: [fr.tante.noun, fr.cousin.noun, fr.mari.noun, fr.femme.noun, fr.homme.noun]
+  - id: fr.a1.m05.u05
+    items: [fr.garcon.noun, fr.copain.noun, fr.a1.il-y-a, fr.chien.noun, fr.chat.noun]
+  - id: fr.a1.m05.u06
+    items: [fr.a1.possessives, fr.son.det, fr.ton.det, fr.notre.det, fr.votre.det]
+  - id: fr.a1.m05.u07
+    items: [fr.leur.det, fr.a1.adjective-agreement, fr.heureux.adj, fr.triste.adj, fr.gentil.adj]
+  - id: fr.a1.m05.u08
+    items: [fr.cheri.adj, fr.a1.adjective-position, fr.petit.adj, fr.grand.adj, fr.jeune.adj]
+  - id: fr.a1.m05.u09
+    items: [fr.vieux.adj, fr.grand.noun, fr.vie.noun, fr.a1.faire-present]
+- id: fr.a1.m06
+  title: Describe people and things
+  units:
+  - id: fr.a1.m06.u01
+    items: [fr.phrase.bon-appetit, fr.couleur.noun, fr.rouge.adj, fr.bleu.adj, fr.vert.adj, fr.jaune.adj]
+  - id: fr.a1.m06.u02
+    items: [fr.noir.adj, fr.blanc.adj, fr.gris.adj, fr.rose.adj, fr.marron.adj, fr.orange.adj]
+  - id: fr.a1.m06.u03
+    items: [fr.chose.noun, fr.a1.demonstratives, fr.ce.det, fr.ce.pron, fr.ca.pron]
+  - id: fr.a1.m06.u04
+    items: [fr.etre.verb, fr.avoir.verb, fr.beau.adj, fr.joli.adj, fr.nouveau.adj]
+  - id: fr.a1.m06.u05
+    items: [fr.petit.adv, fr.gros.adj, fr.long.adj, fr.jeune.noun, fr.bon.adj]
+  - id: fr.a1.m06.u06
+    items: [fr.mauvais.adj, fr.cher.adj, fr.facile.adj, fr.difficile.adj, fr.fort.adj]
+  - id: fr.a1.m06.u07
+    items: [fr.tete.noun, fr.visage.noun, fr.oeil.noun, fr.bouche.noun, fr.cheveu.noun]
+  - id: fr.a1.m06.u08
+    items: [fr.corps.noun, fr.bras.noun, fr.main.noun, fr.doigt.noun, fr.jambe.noun]
+  - id: fr.a1.m06.u09
+    items: [fr.pied.noun, fr.dos.noun, fr.qui.pron, fr.que.conj, fr.ou.conj]
+  - id: fr.a1.m06.u10
+    items: [fr.comme.conj, fr.sans.prep, fr.a1.stressed-pronouns, fr.lui.pron, fr.eux.pron]
+- id: fr.a1.m07
+  title: Ask simple questions
+  units:
+  - id: fr.a1.m07.u01
+    items: [fr.phrase.bien-sur, fr.phrase.daccord, fr.phrase.je-comprends, fr.phrase.je-ne-comprends-pas, fr.phrase.je-ne-sais-pas]
+  - id: fr.a1.m07.u02
+    items: [fr.phrase.pouvez-vous-repeter, fr.phrase.parlez-plus-lentement, fr.phrase.comment-dit-on, fr.mot.noun, fr.langue.noun]
+  - id: fr.a1.m07.u03
+    items: [fr.classe.noun, fr.question.noun, fr.reponse.noun, fr.a1.questions-intonation, fr.phrase.quest-ce-que]
+  - id: fr.a1.m07.u04
+    items: [fr.demander.verb, fr.poser.verb, fr.a1.question-words, fr.quoi.pron, fr.quand.conj]
+  - id: fr.a1.m07.u05
+    items: [fr.pourquoi.adv, fr.si.conj, fr.phrase.quelle-heure-est-il, fr.heure.noun, fr.maintenant.adv]
+  - id: fr.a1.m07.u06
+    items: [fr.la.adv, fr.a1.conjunctions, fr.alors.adv, fr.pour.prep, fr.sur.prep]
+  - id: fr.a1.m07.u07
+    items: [fr.rien.pron, fr.personne.pron, fr.beaucoup.adv, fr.encore.adv, fr.jamais.adv]
+  - id: fr.a1.m07.u08
+    items: [fr.toujours.adv, fr.plus.adv, fr.vraiment.adv, fr.possible.adj, fr.tout.adj]
+  - id: fr.a1.m07.u09
+    items: [fr.tout.det, fr.quelque.det, fr.propre.adj, fr.doux.adj]
+  - id: fr.a1.m07.u10
+    items: [fr.savoir.noun, fr.nez.noun, fr.dent.noun, fr.oreille.noun]
+- id: fr.a1.m08
+  title: Say what you do daily
+  units:
+  - id: fr.a1.m08.u01
+    items: [fr.jour.noun, fr.matin.noun, fr.apres-midi.noun, fr.soir.noun, fr.nuit.noun]
+  - id: fr.a1.m08.u02
+    items: [fr.aujourdhui.adv, fr.demain.adv, fr.hier.adv, fr.semaine.noun, fr.a1.time-and-dates]
+  - id: fr.a1.m08.u03
+    items: [fr.lundi.noun, fr.mardi.noun, fr.mercredi.noun, fr.jeudi.noun, fr.vendredi.noun]
+  - id: fr.a1.m08.u04
+    items: [fr.samedi.noun, fr.dimanche.noun, fr.minute.noun, fr.souvent.adv, fr.tard.adv]
+  - id: fr.a1.m08.u05
+    items: [fr.deja.adv, fr.avant.prep, fr.apres.prep, fr.pendant.prep, fr.petit-dejeuner.noun]
+  - id: fr.a1.m08.u06
+    items: [fr.travail.noun, fr.ecole.noun, fr.dejeuner.verb, fr.diner.verb, fr.a1.present-ir]
+  - id: fr.a1.m08.u07
+    items: [fr.finir.verb, fr.choisir.verb, fr.a1.present-re, fr.attendre.verb, fr.vendre.verb]
+  - id: fr.a1.m08.u08
+    items: [fr.repondre.verb, fr.se.pron, fr.a1.pronominal-present, fr.laver.verb, fr.coucher.verb]
+  - id: fr.a1.m08.u09
+    items: [fr.coucher.noun, fr.bain.noun, fr.devoir.noun, fr.cuisinier.noun, fr.docteur.noun]
+- id: fr.a1.m09
+  title: Name foods and drinks
+  units:
+  - id: fr.a1.m09.u01
+    items: [fr.phrase.je-voudrais, fr.eau.noun, fr.cafe.noun, fr.the.noun, fr.lait.noun]
+  - id: fr.a1.m09.u02
+    items: [fr.jus.noun, fr.biere.noun, fr.vin.noun, fr.phrase.avec-plaisir, fr.phrase.voila]
+  - id: fr.a1.m09.u03
+    items: [fr.voici.prep, fr.phrase.jai-faim, fr.phrase.jai-soif, fr.pain.noun, fr.fromage.noun]
+  - id: fr.a1.m09.u04
+    items: [fr.viande.noun, fr.poisson.noun, fr.poulet.noun, fr.oeuf.noun, fr.riz.noun]
+  - id: fr.a1.m09.u05
+    items: [fr.pizza.noun, fr.soupe.noun, fr.salade.noun, fr.fruit.noun, fr.legume.noun]
+  - id: fr.a1.m09.u06
+    items: [fr.pomme.noun, fr.pomme-de-terre.noun, fr.tomate.noun, fr.orange.noun, fr.fraise.noun]
+  - id: fr.a1.m09.u07
+    items: [fr.banane.noun, fr.sucre.noun, fr.beurre.noun, fr.sel.noun, fr.a1.partitive-articles]
+  - id: fr.a1.m09.u08
+    items: [fr.du.det, fr.en.pron, fr.a1.quantity, fr.trop.adv, fr.peu.adv]
+  - id: fr.a1.m09.u09
+    items: [fr.moins.adv, fr.repas.noun, fr.dejeuner.noun, fr.diner.noun]
+  - id: fr.a1.m09.u10
+    items: [fr.a1.spell-change-present, fr.manger.verb, fr.acheter.verb, fr.lever.verb]
+- id: fr.a1.m10
+  title: Order at a cafe
+  units:
+  - id: fr.a1.m10.u01
+    items: [fr.phrase.tout-de-suite, fr.desole.adj, fr.ok.intj, fr.bon.intj, fr.bien.adj, fr.attention.intj]
+  - id: fr.a1.m10.u02
+    items: [fr.phrase.asseyez-vous, fr.table.noun, fr.chaise.noun, fr.carte.noun, fr.restaurant.noun]
+  - id: fr.a1.m10.u03
+    items: [fr.bar.noun, fr.verre.noun, fr.chocolat.noun, fr.chocolat.adj, fr.glace.noun]
+  - id: fr.a1.m10.u04
+    items: [fr.gateau.noun, fr.pate.noun, fr.faim.noun, fr.besoin.noun, fr.a1.modal-verbs]
+  - id: fr.a1.m10.u05
+    items: [fr.vouloir.verb, fr.pouvoir.verb, fr.devoir.verb, fr.a1.irregular-present, fr.prendre.verb]
+  - id: fr.a1.m10.u06
+    items: [fr.boire.verb, fr.donner.verb, fr.apporter.verb, fr.payer.verb, fr.couter.verb]
+  - id: fr.a1.m10.u07
+    items: [fr.cher.adv, fr.aller.verb, fr.faire.verb, fr.dire.verb, fr.venir.verb]
+  - id: fr.a1.m10.u08
+    items: [fr.savoir.verb, fr.me.pron, fr.le.pron, fr.vite.adv, fr.ensemble.adv]
+- id: fr.a1.m11
+  title: Say where things are
+  units:
+  - id: fr.a1.m11.u01
+    items: [fr.phrase.a-droite, fr.phrase.a-gauche, fr.chambre.noun, fr.salon.noun, fr.cuisine.noun]
+  - id: fr.a1.m11.u02
+    items: [fr.salle-de-bain.noun, fr.salle.noun, fr.toilette.noun, fr.jardin.noun, fr.a1.prepositions-place]
+  - id: fr.a1.m11.u03
+    items: [fr.sous.prep, fr.devant.prep, fr.derriere.prep, fr.entre.prep, fr.cote.noun]
+  - id: fr.a1.m11.u04
+    items: [fr.coin.noun, fr.devant.adv, fr.derriere.adv, fr.dehors.adv, fr.pres.adv]
+  - id: fr.a1.m11.u05
+    items: [fr.y.pron, fr.lit.noun, fr.porte.noun, fr.fenetre.noun, fr.bureau.noun]
+  - id: fr.a1.m11.u06
+    items: [fr.place.noun, fr.livre.noun, fr.cahier.noun, fr.stylo.noun, fr.sac.noun]
+  - id: fr.a1.m11.u07
+    items: [fr.cle.noun, fr.ordinateur.noun, fr.tele.noun, fr.photo.noun, fr.boite.noun]
+  - id: fr.a1.m11.u08
+    items: [fr.papier.noun, fr.lettre.noun, fr.plein.adj, fr.haut.adj]
+  - id: fr.a1.m11.u09
+    items: [fr.bas.adj, fr.oiseau.noun, fr.vivre.verb, fr.tenir.verb]
+- id: fr.a1.m12
+  title: Ask for directions
+  units:
+  - id: fr.a1.m12.u01
+    items: [fr.phrase.tout-droit, fr.gauche.noun, fr.droit.adj, fr.devant.noun, fr.avant.adv]
+  - id: fr.a1.m12.u02
+    items: [fr.apres.adv, fr.gare.noun, fr.hotel.noun, fr.hopital.noun, fr.banque.noun]
+  - id: fr.a1.m12.u03
+    items: [fr.eglise.noun, fr.poste.noun, fr.pharmacie.noun, fr.boulangerie.noun, fr.mairie.noun]
+  - id: fr.a1.m12.u04
+    items: [fr.musee.noun, fr.parc.noun, fr.cinema.noun, fr.marche.noun, fr.magasin.noun]
+  - id: fr.a1.m12.u05
+    items: [fr.supermarche.noun, fr.police.noun, fr.aeroport.noun, fr.route.noun, fr.adresse.noun]
+  - id: fr.a1.m12.u06
+    items: [fr.kilometre.noun, fr.par.prep, fr.est.noun, fr.bus.noun, fr.train.noun]
+  - id: fr.a1.m12.u07
+    items: [fr.metro.noun, fr.taxi.noun, fr.avion.noun, fr.bateau.noun, fr.velo.noun]
+  - id: fr.a1.m12.u08
+    items: [fr.voiture.noun, fr.camion.noun, fr.voyage.noun, fr.monter.verb, fr.deuxieme.noun]
+  - id: fr.a1.m12.u09
+    items: [fr.terre.noun, fr.ouvrir.verb, fr.fermer.verb, fr.garder.verb, fr.jeter.verb]
+- id: fr.a1.m13
+  title: Talk about days and weather
+  units:
+  - id: fr.a1.m13.u01
+    items: [fr.phrase.il-fait-beau, fr.phrase.il-fait-chaud, fr.phrase.il-fait-froid, fr.phrase.il-pleut, fr.a1.weather-impersonal, fr.temps.noun]
+  - id: fr.a1.m13.u02
+    items: [fr.chaud.adj, fr.froid.adj, fr.froid.noun, fr.soleil.noun, fr.vent.noun, fr.pluie.noun]
+  - id: fr.a1.m13.u03
+    items: [fr.neige.noun, fr.nuage.noun, fr.ciel.noun, fr.lune.noun, fr.mer.noun]
+  - id: fr.a1.m13.u04
+    items: [fr.annee.noun, fr.mois.noun, fr.janvier.noun, fr.fevrier.noun, fr.mars.noun]
+  - id: fr.a1.m13.u05
+    items: [fr.avril.noun, fr.mai.noun, fr.juin.noun, fr.juillet.noun, fr.aout.noun]
+  - id: fr.a1.m13.u06
+    items: [fr.septembre.noun, fr.octobre.noun, fr.novembre.noun, fr.decembre.noun, fr.printemps.noun]
+  - id: fr.a1.m13.u07
+    items: [fr.ete.noun, fr.automne.noun, fr.hiver.noun, fr.premier.adj, fr.dernier.adj]
+  - id: fr.a1.m13.u08
+    items: [fr.moment.noun, fr.fete.noun, fr.anniversaire.noun, fr.bon.adv, fr.mal.noun]
+  - id: fr.a1.m13.u09
+    items: [fr.mal.adj, fr.malade.adj, fr.ventre.noun, fr.dur.adj, fr.tomber.verb]
+- id: fr.a1.m14
+  title: Talk about likes and hobbies
+  units:
+  - id: fr.a1.m14.u01
+    items: [fr.bravo.intj, fr.ah.intj, fr.oh.intj, fr.a1.aimer-likes, fr.aimer.verb, fr.amour.noun]
+  - id: fr.a1.m14.u02
+    items: [fr.coeur.noun, fr.peur.noun, fr.bien.noun, fr.mal.adv, fr.mieux.adv, fr.tout.adv]
+  - id: fr.a1.m14.u03
+    items: [fr.musique.noun, fr.chanson.noun, fr.film.noun, fr.radio.noun, fr.jeu.noun]
+  - id: fr.a1.m14.u04
+    items: [fr.jouer.verb, fr.regarder.verb, fr.ecouter.verb, fr.chanter.verb, fr.danser.verb]
+  - id: fr.a1.m14.u05
+    items: [fr.lire.verb, fr.ecrire.verb, fr.marcher.verb, fr.passer.verb, fr.preparer.verb]
+  - id: fr.a1.m14.u06
+    items: [fr.penser.verb, fr.trouver.verb, fr.entendre.verb, fr.sentir.verb, fr.interessant.adj]
+  - id: fr.a1.m14.u07
+    items: [fr.vrai.adj, fr.autre.adj, fr.meme.adj, fr.seul.adj, fr.quoi.intj]
+  - id: fr.a1.m14.u08
+    items: [fr.fois.noun, fr.animal.noun, fr.cheval.noun, fr.fleur.noun, fr.arbre.noun]
+- id: fr.a1.m15
+  title: Shop for clothes
+  units:
+  - id: fr.a1.m15.u01
+    items: [fr.chemise.noun, fr.pantalon.noun, fr.robe.noun, fr.jupe.noun, fr.pull.noun, fr.veste.noun]
+  - id: fr.a1.m15.u02
+    items: [fr.manteau.noun, fr.chapeau.noun, fr.chaussure.noun, fr.chaussette.noun, fr.noir.noun, fr.blanc.noun]
+  - id: fr.a1.m15.u03
+    items: [fr.rouge.noun, fr.bleu.noun, fr.vert.noun, fr.jaune.noun, fr.rose.noun]
+  - id: fr.a1.m15.u04
+    items: [fr.gris.noun, fr.marron.noun, fr.violet.adj, fr.violet.noun, fr.clair.adj]
+  - id: fr.a1.m15.u05
+    items: [fr.neuf.adj, fr.porter.verb, fr.mettre.verb, fr.chercher.verb, fr.montrer.verb]
+  - id: fr.a1.m15.u06
+    items: [fr.falloir.verb, fr.vendeur.noun, fr.dame.noun, fr.cadeau.noun, fr.argent.noun]
+  - id: fr.a1.m15.u07
+    items: [fr.quatre.noun, fr.sept.noun, fr.onze.noun, fr.trente.noun, fr.quarante.noun]
+  - id: fr.a1.m15.u08
+    items: [fr.cinquante.noun, fr.soixante.noun, fr.cent.noun, fr.mille.noun, fr.cou.noun]
+- id: fr.a1.m16
+  title: Make plans and chat
+  units:
+  - id: fr.a1.m16.u01
+    items: [fr.allo.intj, fr.okay.intj, fr.sappeler.verb, fr.nom.noun, fr.appeler.verb, fr.telephoner.verb]
+  - id: fr.a1.m16.u02
+    items: [fr.idee.noun, fr.chance.noun, fr.surprise.noun, fr.bientot.adv, fr.longtemps.adv, fr.pret.adj]
+  - id: fr.a1.m16.u03
+    items: [fr.impossible.adj, fr.sur.adj-2, fr.a1.futur-proche, fr.sortir.verb, fr.partir.verb]
+  - id: fr.a1.m16.u04
+    items: [fr.entrer.verb, fr.rencontrer.verb, fr.voir.verb, fr.revoir.verb, fr.commencer.verb]
+  - id: fr.a1.m16.u05
+    items: [fr.arreter.verb, fr.compter.verb, fr.envoyer.verb, fr.dormir.verb, fr.laisser.verb]
+  - id: fr.a1.m16.u06
+    items: [fr.comprendre.verb, fr.croire.verb, fr.oublier.verb, fr.aider.verb, fr.apprendre.verb]
+  - id: fr.a1.m16.u07
+    items: [fr.connaitre.verb, fr.probleme.noun, fr.histoire.noun, fr.te.pron, fr.leur.pron]
+  - id: fr.a1.m16.u08
+    items: [fr.tout.pron, fr.autre.pron, fr.meme.adv, fr.monde.noun, fr.cours.noun]
+  - id: fr.a1.m16.u09
+    items: [fr.coup.noun, fr.tout.noun, fr.mourir.verb, fr.tuer.verb, fr.pouvoir.noun]

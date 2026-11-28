@@ -1,0 +1,221 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+- id: fr.a2.passe-compose-avoir
+  name: Past with avoir
+  explain: 'The usual past tense: a present form of avoir plus the past participle (parlé, fini, vendu).'
+  forms:
+  - j'ai parlé
+  - tu as fini
+  - nous avons vendu
+- id: fr.a2.passe-compose-etre
+  name: Past with être
+  explain: Aller, venir, arriver, partir, naître, mourir, rester, tomber and all pronominal verbs use être, and the participle agrees with the subject.
+  forms:
+  - je suis allé
+  - elle est allée
+  - nous sommes partis
+  - je me suis levée
+  concept: true
+  concept_reason: Choosing the auxiliary and then agreeing the participle (or not) is a two-step decision that English does not have, and it affects spelling on every past sentence.
+- id: fr.a2.participes-irreguliers
+  name: Irregular past participles
+  explain: 'Many common verbs have their own participle and must be learned: fait, pris, eu, été, vu, dit, mis, venu, voulu, pu.'
+  forms:
+  - fait
+  - pris
+  - eu
+  - été
+  - vu
+  - dit
+  - mis
+- id: fr.a2.passe-compose-negation
+  name: Negation in the past
+  explain: In the passé composé ne ... pas wraps the auxiliary, and the participle stays after pas.
+  forms:
+  - je n'ai pas mangé
+  - elle n'est pas venue
+- id: fr.a2.imparfait
+  name: Imperfect
+  explain: 'The imperfect describes the past as a background, a habit or a state: nous-form stem plus -ais, -ais, -ait, -ions, -iez, -aient.'
+  forms:
+  - je parlais
+  - il faisait
+  - nous étions
+- id: fr.a2.futur-simple
+  name: Simple future
+  explain: The future is the infinitive plus -ai, -as, -a, -ons, -ez, -ont; common verbs have irregular stems.
+  forms:
+  - je parlerai
+  - il sera
+  - nous aurons
+  - elle ira
+- id: fr.a2.imperatif
+  name: Imperative
+  explain: Commands use the tu, nous and vous present forms without the pronoun; -er verbs drop the s of tu.
+  forms:
+  - parle !
+  - finissons
+  - faites attention
+  - ne partez pas
+- id: fr.a2.direct-object-pronouns
+  name: Direct object pronouns
+  explain: Me, te, le, la, l', nous, vous, les stand before the verb and replace a noun the verb acts on directly.
+  forms:
+  - je le vois
+  - tu la connais
+  - il nous aide
+- id: fr.a2.indirect-object-pronouns
+  name: Indirect object pronouns
+  explain: Me, te, lui, nous, vous, leur replace à + person and stand before the verb.
+  forms:
+  - je lui parle
+  - il leur donne
+  - elle me téléphone
+- id: fr.a2.y-en
+  name: The pronouns y and en
+  explain: Y replaces a place or à + thing; en replaces de + thing or a quantity.
+  forms:
+  - j'y vais
+  - j'en veux
+  - il y en a trois
+  concept: true
+  concept_reason: Y and en have no English counterpart, replace whole phrases and are placed before the verb, so they need their own page.
+- id: fr.a2.partitive-negative
+  name: De after a negative
+  explain: After a negative and after quantity words, un, une, du, de la and des become de.
+  forms:
+  - je n'ai pas de frère
+  - beaucoup de gens
+- id: fr.a2.comparatives
+  name: Comparing
+  explain: Plus ... que, moins ... que, aussi ... que compare; meilleur and mieux are the irregular forms of good and well.
+  forms:
+  - plus grand que
+  - moins cher
+  - aussi vite
+  - meilleur
+- id: fr.a2.superlatives
+  name: The most
+  explain: Le plus, la plus, les plus and le moins make the superlative; the adjective keeps its place.
+  forms:
+  - le plus grand
+  - la meilleure
+  - c'est le moins cher
+- id: fr.a2.adverbs-ment
+  name: Adverbs in -ment
+  explain: Many adverbs add -ment to the feminine adjective; some have their own (bien, vite, mal).
+  forms:
+  - lentement
+  - heureusement
+  - bien
+  - vite
+- id: fr.a2.depuis-pendant
+  name: Duration words
+  explain: Depuis is for something still going on, pendant for a stretch of time, il y a for ago.
+  forms:
+  - j'habite ici depuis deux ans
+  - pendant une heure
+  - il y a trois jours
+- id: fr.a2.venir-de
+  name: Recent past with venir de
+  explain: Venir de plus an infinitive says something has just happened.
+  forms:
+  - je viens de manger
+  - elle vient d'arriver
+- id: fr.a2.etre-en-train-de
+  name: Being in the middle of doing
+  explain: Être en train de plus an infinitive says an action is in progress.
+  forms:
+  - je suis en train de lire
+- id: fr.a2.ordinal-numbers
+  name: Ordinal numbers
+  explain: Add -ième to the number (deuxième, troisième) except premier and première.
+  forms:
+  - premier
+  - deuxième
+  - vingtième
+- id: fr.a2.numbers-100-plus
+  name: Big numbers
+  explain: Cent, mille and million follow regular patterns; mille never takes s and cent takes s only when round and final.
+  forms:
+  - cent
+  - deux cents
+  - mille
+  - un million
+- id: fr.a2.relative-qui-que
+  name: Qui and que
+  explain: Qui replaces a subject and que replaces an object; que becomes qu' before a vowel.
+  forms:
+  - l'homme qui parle
+  - le livre que j'ai lu
+- id: fr.a2.interrogative-inversion
+  name: Question inversion
+  explain: In careful French the verb comes before the pronoun with a hyphen, and a -t- appears when two vowels meet.
+  forms:
+  - Parlez-vous anglais ?
+  - A-t-il faim ?
+- id: fr.a2.pronominal-passe
+  name: Pronominal verbs in the past
+  explain: Pronominal verbs form the passé composé with être, and the participle agrees with the reflexive pronoun when it is the direct object.
+  forms:
+  - elle s'est levée
+  - ils se sont vus
+- id: fr.a2.negation-expressions
+  name: More negative words
+  explain: Ne ... jamais, ne ... rien, ne ... personne, ne ... plus and ne ... que wrap the verb; personne and rien can also begin a sentence.
+  forms:
+  - je ne mange jamais de viande
+  - il n'y a personne
+  - je n'ai plus faim
+- id: fr.a2.quel-lequel
+  name: Which one
+  explain: Quel agrees with its noun (quel, quelle, quels, quelles); lequel replaces a noun already named.
+  forms:
+  - quelle heure est-il ?
+  - quel jour
+  - lequel ?
+- id: fr.a2.possessives-pronouns
+  name: Possessive pronouns
+  explain: Le mien, le tien, le sien, le nôtre, le vôtre, le leur replace a noun with its possessive.
+  forms:
+  - le mien
+  - la tienne
+  - les nôtres
+- id: fr.a2.tout-adjective
+  name: Tout
+  explain: Tout, toute, tous, toutes means all, every or whole and agrees with its noun.
+  forms:
+  - tous les jours
+  - toute la journée
+  - tout le monde
+- id: fr.a2.si-present
+  name: Simple conditions with si
+  explain: Si plus the present, then the present, the future or the imperative.
+  forms:
+  - si tu veux, on y va
+  - s'il pleut, je reste
+- id: fr.a2.modal-past
+  name: Modals in the past
+  explain: Devoir, pouvoir and vouloir in the passé composé say that you had to, managed to or wanted to.
+  forms:
+  - j'ai dû partir
+  - il a pu venir
+- id: fr.a2.savoir-connaitre
+  name: Savoir or connaître
+  explain: Savoir is for facts and skills, connaître for people and places you know.
+  forms:
+  - je sais nager
+  - je connais Paris
+- id: fr.a2.prepositions-time
+  name: Prepositions of time
+  explain: À for the time, en for months and years, dans for a future point, de ... à for a range.
+  forms:
+  - à huit heures
+  - en juin
+  - dans une semaine
+- id: fr.a2.jouer-faire-de
+  name: Sports and instruments
+  explain: Jouer à for games and sports, jouer de for instruments, faire de for activities.
+  forms:
+  - jouer au football
+  - jouer du piano
+  - faire du sport

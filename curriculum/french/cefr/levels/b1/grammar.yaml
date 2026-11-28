@@ -1,0 +1,187 @@
+# Grammar for the level. concept: true marks items that need a longer explanation than one line.
+- id: fr.b1.passe-compose-vs-imparfait
+  name: Passé composé or imparfait
+  explain: The passé composé reports events that happened and are finished; the imperfect sets the scene or a habit; stories use both together.
+  forms:
+  - il pleuvait quand je suis sorti
+  - j'ai ouvert la porte
+  concept: true
+  concept_reason: Choosing between them is a matter of how the speaker views the event, not of the verb, and it drives the whole logic of storytelling.
+- id: fr.b1.plus-que-parfait
+  name: Past perfect
+  explain: The pluperfect (avoir or être in the imperfect plus the participle) says something had already happened.
+  forms:
+  - j'avais fini
+  - elle était partie
+- id: fr.b1.conditionnel-present
+  name: Conditional
+  explain: 'Future stem plus imperfect endings: politeness, wishes, advice and unreal conditions.'
+  forms:
+  - je voudrais
+  - tu pourrais
+  - il serait
+- id: fr.b1.si-conditionnel
+  name: If clauses with the conditional
+  explain: Si plus the imperfect pairs with the conditional for unreal present situations.
+  forms:
+  - si j'avais le temps, je voyagerais
+- id: fr.b1.subjonctif-present
+  name: Present subjunctive
+  explain: 'After il faut que, vouloir que, avoir peur que and similar, the verb takes the subjunctive: ils-form stem plus -e, -es, -e, -ions, -iez, -ent.'
+  forms:
+  - il faut que je parte
+  - je veux que tu viennes
+  - bien que
+  concept: true
+  concept_reason: The subjunctive is triggered by what the main clause means and requires its own forms, and learners must decide when it is needed.
+- id: fr.b1.subjonctif-irregulier
+  name: Irregular subjunctives
+  explain: Être, avoir, aller, faire, pouvoir, savoir and vouloir have irregular subjunctive stems.
+  forms:
+  - que je sois
+  - que tu aies
+  - qu'il aille
+  - que nous fassions
+- id: fr.b1.pronoms-doubles
+  name: Two pronouns together
+  explain: 'Order before the verb: me/te/nous/vous, then le/la/les, then lui/leur, then y, then en.'
+  forms:
+  - je te le donne
+  - il nous en parle
+- id: fr.b1.relatifs-dont-ou
+  name: Dont and où
+  explain: Dont replaces de + noun; où replaces a place or a time.
+  forms:
+  - le film dont je parle
+  - le jour où je suis arrivé
+- id: fr.b1.gerondif
+  name: Gerund
+  explain: En plus the present participle says how or while.
+  forms:
+  - en marchant
+  - en parlant
+- id: fr.b1.participe-present
+  name: Present participle
+  explain: The -ant form describes an action happening at the same time or gives a reason.
+  forms:
+  - voyant
+  - ayant mangé
+- id: fr.b1.passif
+  name: Passive voice
+  explain: Être plus the participle (agreeing with the subject) and par for the agent; French often prefers on or a pronominal verb.
+  forms:
+  - la porte est fermée
+  - il a été vu
+- id: fr.b1.discours-indirect
+  name: Reported speech
+  explain: Dire que and demander si report words; tenses move back as in English.
+  forms:
+  - il dit qu'il vient
+  - elle a demandé si j'étais prêt
+- id: fr.b1.accord-participe
+  name: Participle agreement with avoir
+  explain: With avoir the participle agrees with a direct object that comes before the verb.
+  forms:
+  - la lettre que j'ai écrite
+  - les fleurs qu'il a achetées
+  concept: true
+  concept_reason: The rule depends on where the object stands, which is invisible when the participle sounds the same, so it needs its own page.
+- id: fr.b1.futur-anterieur
+  name: Future perfect
+  explain: 'Future of avoir or être plus participle: something done before a future moment.'
+  forms:
+  - quand j'aurai fini
+  - il sera parti
+- id: fr.b1.expression-cause-but
+  name: Cause and purpose
+  explain: Parce que, car, puisque, comme for cause; pour, afin de for purpose; grâce à and à cause de with nouns.
+  forms:
+  - parce que
+  - pour que
+  - à cause de
+- id: fr.b1.opposition-concession
+  name: Contrast
+  explain: Mais, pourtant, cependant, bien que and même si.
+  forms:
+  - pourtant
+  - même si
+- id: fr.b1.pronoms-demonstratifs
+  name: Demonstrative pronouns
+  explain: Celui, celle, ceux, celles, ceci, cela, ça.
+  forms:
+  - celui-ci
+  - celle que j'aime
+- id: fr.b1.indefinis
+  name: Indefinite words
+  explain: Quelqu'un, quelque chose, chacun, plusieurs, certains, n'importe.
+  forms:
+  - quelqu'un
+  - chacun
+  - plusieurs
+- id: fr.b1.pronoms-relatifs-prepositions
+  name: Relatives after prepositions
+  explain: Avec qui, pour lequel, chez qui, auquel.
+  forms:
+  - la personne avec qui je travaille
+- id: fr.b1.mise-en-relief
+  name: Emphasis
+  explain: C'est ... qui and c'est ... que highlight one part of a sentence.
+  forms:
+  - c'est moi qui ai raison
+- id: fr.b1.causatif-faire
+  name: Faire plus infinitive
+  explain: Faire plus infinitive says to have something done or to make someone do something.
+  forms:
+  - je fais réparer ma voiture
+- id: fr.b1.verbes-prepositions
+  name: Verbs and prepositions
+  explain: Many verbs take à or de before an infinitive or a noun and must be learned together.
+  forms:
+  - commencer à
+  - décider de
+  - penser à
+  - parler de
+- id: fr.b1.negation-restrictive
+  name: Ne ... que
+  explain: Ne ... que means only.
+  forms:
+  - je n'ai que dix euros
+- id: fr.b1.futur-proche-passe
+  name: Past of the near future
+  explain: 'Aller in the imperfect plus infinitive: was going to.'
+  forms:
+  - j'allais partir
+- id: fr.b1.pronoms-possessifs-emphase
+  name: Emphatic possessive
+  explain: À moi, à toi and the like say whose something is.
+  forms:
+  - c'est à moi
+- id: fr.b1.conditionnel-passe
+  name: Past conditional
+  explain: 'Would have: conditional of avoir or être plus participle.'
+  forms:
+  - j'aurais voulu
+  - il serait venu
+- id: fr.b1.subordonnees-temps
+  name: Time clauses
+  explain: Quand, lorsque, dès que, après que, avant que, pendant que.
+  forms:
+  - dès que tu arrives
+  - avant qu'il parte
+- id: fr.b1.quantificateurs
+  name: Quantifiers
+  explain: Chaque, quelques, plusieurs, la plupart de, peu de.
+  forms:
+  - la plupart des gens
+- id: fr.b1.registres
+  name: Informal and formal speech
+  explain: Spoken French drops ne, uses on and ça; written French keeps the full forms.
+  forms:
+  - je sais pas
+  - ça va ?
+- id: fr.b1.enchainement-discours
+  name: Linking ideas
+  explain: D'abord, ensuite, puis, enfin, en effet, par contre.
+  forms:
+  - d'abord
+  - enfin
