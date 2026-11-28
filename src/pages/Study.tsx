@@ -1,4 +1,6 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react'
+import { Dialogue } from '../components/Dialogue'
+import { isDialogue } from '../components/dialogue-lines'
 import { getPack, bandName, spokenText } from '../core/language'
 import { BandName } from '../components/BandName'
 import { PatternText } from '../components/PatternText'
@@ -102,7 +104,7 @@ export function ChoiceQuestion({ exercise, attempt, submit, next, busy, readings
     <ToneHold when={!attempt}><fieldset className="answer-options" disabled={busy || Boolean(attempt)}><legend className="visually-hidden">Choose an answer</legend>
       {visibleOptions(exercise).map(index => [exercise.options[index], index] as const).map(([option, index]) => <label key={index} className={`answer-option ${selected === index ? 'selected' : ''} ${attempt && index === exercise.answer ? 'correct-option' : ''}`}>
         <input type="radio" name={name} value={index} checked={selected === index} onChange={() => choose(index)} />
-        {chineseQuestion ? <span lang="en">{option}</span> : <span><AnnotatedChinese text={option} readings={readings} pinyin={pinyin} /></span>}
+        {chineseQuestion ? <span lang="en"><Dialogue text={option} /></span> : isDialogue(option) ? <span lang={getPack().learningTag}><Dialogue text={option} /></span> : <span><AnnotatedChinese text={option} readings={readings} pinyin={pinyin} /></span>}
         {!chineseQuestion && <HearButton text={option} locale={getPack().speechLocale} kind="word" reading={readingOf(option, readings)} label={`Hear option ${index + 1}`} iconOnly />}
         <span className="answer-option-mark">{attempt && index === exercise.answer && <CheckCircle2 size={18} aria-label="Correct answer" />}</span>
       </label>)}
@@ -131,7 +133,7 @@ export function TilesQuestion({ exercise, attempt, submit, next, busy, readings,
     try { playBrowserSpeech(speechId, spoken(all[index], readings), getPack().speechLocale) } catch (reason) { console.error('Tile speech failed.', reason) }
   }
   return <>
-    <p className="practice-prompt" lang="en">{exercise.translation}</p>
+    <p className="practice-prompt" lang="en"><Dialogue text={exercise.translation} /></p>
     <div className="tile-answer" lang={getPack().learningTag} role="group" aria-label="Your sentence">
       {placed.length ? placed.map(index => <button key={index} type="button" className="tile" disabled={locked} onClick={() => { setPlaced(placed.filter(item => item !== index)); say(index) }}><AnnotatedChinese text={all[index]} readings={readings} pinyin={pinyin} /></button>)
         : <span className="small muted">Tap the tiles in order to build the sentence.</span>}

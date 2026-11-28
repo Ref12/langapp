@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import { Dialogue } from '../Dialogue'
+import { isDialogue } from '../dialogue-lines'
 import { Check, Plus } from 'lucide-react'
 import { addToKnowledge } from '../../core/study/knowledge'
 import { exampleReadingTokens, renderExample, type AuthoredExample, type Catalog, type Unit } from '../../core/study/catalog'
@@ -25,9 +27,9 @@ export function ExampleLine({ catalog, example, pinyin, actions }: { catalog: Ca
   const table = usePackFormsTable()
   const press = useWriteLongPress()
   const text = <>
-    <p lang={getPack().learningTag} className="example" {...press}>{rendered.text}</p>
+    <p lang={getPack().learningTag} className="example" {...press}>{isDialogue(rendered.text) ? <Dialogue text={rendered.text} /> : rendered.text}</p>
     {pinyin && shows(rendered.pinyin, rendered.text) && <p className="small muted" data-assistant-exclude><ReadingText kana={rendered.pinyin} tokens={exampleReadingTokens(catalog, example, table)} /></p>}
-    <p className="small muted">{example.translation}</p>
+    <p className="small muted"><Dialogue text={example.translation} /></p>
   </>
   return <div className="study-example">{actions ? <div className="phrase-row"><div className="phrase-row-text">{text}</div>{actions}</div> : text}</div>
 }

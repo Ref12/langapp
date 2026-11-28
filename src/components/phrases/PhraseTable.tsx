@@ -1,4 +1,6 @@
 import { PracticeSnippet } from '../assistant/SnippetActions'
+import { Dialogue } from '../Dialogue'
+import { isDialogue } from '../dialogue-lines'
 import { Trash2 } from 'lucide-react'
 import { SpeakButton } from '../useSpeechButton'
 import { getPack, spokenText } from '../../core/language'
@@ -27,9 +29,9 @@ export function PhraseTable({ rows, pinyin, route, onRemove, busy, view }: { row
   return <table className="phrase-table">
     <thead><tr><th scope="col">{textHead}</th>{showReading && <th scope="col">{readingHead}</th>}<th scope="col">English</th><th scope="col">Words</th><th scope="col">Grammar</th><th scope="col">Source</th><th scope="col">State</th><th scope="col">Heard</th><th scope="col"><span className="phrase-hidden">Actions</span></th></tr></thead>
     <tbody>{rows.map(row => <tr key={row.phrase.zh} className={row.ready ? 'ready' : 'pending'} data-phrase={row.phrase.zh}>
-      <td data-label={textHead} className="phrase-zh" lang={lang}><ToneText text={row.phrase.zh} reading={row.pinyin} /></td>
+      <td data-label={textHead} className="phrase-zh" lang={lang}>{isDialogue(row.phrase.zh) ? <Dialogue text={row.phrase.zh} /> : <ToneText text={row.phrase.zh} reading={row.pinyin} />}</td>
       {showReading && <td data-label={readingHead} className="phrase-py">{view?.reading ? <span lang={view.lang === 'ja' ? 'ja' : undefined}>{view.reading(row)}</span> : pinyin ? <Pinyin text={row.pinyin} /> : <span className="muted">-</span>}</td>}
-      <td data-label="English">{getPack().meaningText(row.phrase)}</td>
+      <td data-label="English"><Dialogue text={getPack().meaningText(row.phrase)} /></td>
       <td data-label="Words"><div className="phrase-links"><Links items={row.words} section="vocabulary" lang={lang} /></div></td>
       <td data-label="Grammar"><div className="phrase-links phrase-grammar"><Links items={row.grammar} section="grammar" lang={lang} /></div></td>
       <td data-label="Source">{row.sourceLabel}</td>

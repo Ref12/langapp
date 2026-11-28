@@ -5,6 +5,7 @@
 import { cleanup, render, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
+import { getPack } from '../core/language'
 import { settledText } from './screen-settle'
 import { db, initializeWorkspace } from '../core/database'
 import { setBuildLanguageForTests } from '../core/storage-names'
@@ -76,6 +77,17 @@ describe('screen text of the Spanish build for a small seeded learner', () => {
     const text = await screenText('lessons/list', () => expect(screen.getByText('Greet and introduce yourself')).toBeInTheDocument())
     expect(text).toContain('Greet and introduce yourself')
     await pin('lessons-list', text)
+  })
+  it('every band label is the CEFR name, never a bare number', async () => {
+    const list = await screenText('lessons/list', () => expect(screen.getByText('Greet and introduce yourself')).toBeInTheDocument())
+    expect(list).toMatch(/\nA1\n/)
+    expect(list).not.toMatch(/(^|\n)1\n/)
+    cleanup()
+    const lesson = await screenText(`lessons/group/${groupIds()[4]}`, () => expect(document.querySelector('.word-card')).toBeTruthy())
+    expect(lesson).toMatch(/Vocabulary\n\/\nA1\n/)
+    expect(lesson).not.toMatch(/(Vocabulary|Grammar)\n\/\n\d\n/)
+    expect(lesson).toMatch(/A1 \/ LESSON 5|A1, lesson 5/i)
+    expect(getPack().wording.bandNames).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'])
   })
   it('The app switch lists Espa\u00f1ol', async () => {
     await screenText('lessons', () => expect(screen.getByText(/of 163/)).toBeInTheDocument())
