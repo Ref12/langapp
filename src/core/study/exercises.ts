@@ -143,6 +143,7 @@ function describeUnit(catalog: Catalog, unit: Unit) {
   if (unit.kind === 'vocabulary') {
     return { ref: unit.ref, kind: 'vocabulary', chinese: unit.record.ch, pinyin: unit.record.pr, meaning: unit.record.ds }
   }
+  if (!unit.record.ex) return { ref: unit.ref, kind: 'grammar', pattern: unit.record.pt, pinyin: unit.record.pr, meaning: unit.record.ds }
   const example = renderExample(catalog, unit.record.ex)
   return {
     ref: unit.ref, kind: 'grammar', pattern: unit.record.pt, pinyin: unit.record.pr, meaning: unit.record.ds,

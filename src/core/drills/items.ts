@@ -45,18 +45,18 @@ export async function loadItems(refs: readonly string[], catalog?: Catalog): Pro
   return items
 }
 
-const exampleIndexes = new WeakMap<Catalog, Map<string, { text: string; pinyin: string; translation: string; /** The vocabulary refs the example is made of. */ words: string[]; /** The grammar refs it demonstrates, where known. */ grammar: string[]; /** The segments it is made of (a pack that cuts sentences by their tokens reads them). */ tokens: ExampleSegment[] }[]>>()
+const exampleIndexes = new WeakMap<Catalog, Map<string, { text: string; pinyin: string; translation: string; /** The vocabulary refs the example is made of. */ words: string[]; /** The grammar refs it demonstrates, where known. */ grammar: string[]; /** The segments it is made of (a pack that cuts sentences by their tokens reads them). */ tokens: ExampleSegment[]; alt?: string[]; accepts?: string[] }[]>>()
 
 /** Every authored example by the vocabulary refs and grammar labels it uses, built once per catalog. */
 function exampleIndex(catalog: Catalog) {
   let index = exampleIndexes.get(catalog)
   if (index) return index
   index = new Map()
-  const add = (ref: string, example: { segments: ExampleSegment[]; translation: string; grammar?: string[] }) => {
+  const add = (ref: string, example: { segments: ExampleSegment[]; translation: string; grammar?: string[]; alt?: string[]; accepts?: string[] }) => {
     try {
       const rendered = renderExample(catalog, example)
       const list = index!.get(ref) ?? []
-      list.push({ ...rendered, translation: example.translation, words: example.segments.flatMap(segment => segment.word ? [`vocabulary:${segment.word}`] : []), grammar: (example.grammar ?? []).map(label => `grammar:${label}`), tokens: example.segments })
+      list.push({ ...rendered, translation: example.translation, words: example.segments.flatMap(segment => segment.word ? [`vocabulary:${segment.word}`] : []), grammar: (example.grammar ?? []).map(label => `grammar:${label}`), tokens: example.segments, ...(example.alt?.length ? { alt: example.alt } : {}), ...(example.accepts?.length ? { accepts: example.accepts } : {}) })
       index!.set(ref, list)
     } catch { /* an example that cannot be rendered is not offered */ }
   }
@@ -68,6 +68,7 @@ function exampleIndex(catalog: Catalog) {
   }
   for (const unit of catalog.units.values()) {
     if (unit.kind !== 'grammar') continue
+    if (!unit.record.ex) continue
     add(unit.ref, unit.record.ex)
     for (const segment of unit.record.ex.segments) if (segment.word) add(`vocabulary:${segment.word}`, unit.record.ex)
   }

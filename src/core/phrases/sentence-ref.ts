@@ -8,7 +8,7 @@ import type { BankPhrase } from './contracts'
 // so a ref stays the same sentence across releases (a test pins it). A ref whose phrase is no longer shipped resolves to nothing, like a removed word.
 //   Chinese  sentence:b3-1207      Japanese  ja:s:b1-45      Korean  ko:s:b1-45
 
-const PREFIX: Record<LanguageId, string> = { zh: 'sentence:', ja: 'ja:s:', ko: 'ko:s:' }
+const PREFIX: Record<LanguageId, string> = { zh: 'sentence:', ja: 'ja:s:', ko: 'ko:s:', es: 'es:s:' }
 
 /** The ref of a shipped phrase of this band, for the language of the build. */
 export const sentenceRef = (band: string, id: number, language: LanguageId = getPack().id): string => `${PREFIX[language]}b${band}-${id}`
@@ -16,7 +16,7 @@ export const sentenceRef = (band: string, id: number, language: LanguageId = get
 /** The band and id a sentence ref names (undefined when it is not one). */
 export function parseSentenceRef(ref: string): { band: string; id: number } | undefined {
   if (!isSentenceRef(ref)) return undefined
-  const match = /^(?:sentence:|(?:ja|ko):s:)b(\d+)-(\d+)$/.exec(ref)
+  const match = /^(?:sentence:|(?:ja|ko|es):s:)b(\d+)-(\d+)$/.exec(ref)
   return match ? { band: match[1], id: Number(match[2]) } : undefined
 }
 

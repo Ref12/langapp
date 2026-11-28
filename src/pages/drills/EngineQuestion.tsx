@@ -20,6 +20,7 @@ import { ChoiceQuestion, MatchQuestion, TilesQuestion } from '../Study'
 import { ConversationQuestion, ExchangePick, WhichCorrect } from './DatasetQuestions'
 import { ConjugateQuestion, FormPickQuestion, type WordFormContext } from '../../components/WordFormQuestions'
 import { useShowsReading } from '../../components/display-settings'
+import { AccentKeys } from '../../components/AccentKeys'
 import { SentenceAudio } from './SentenceAudio'
 import { PlayButton } from '../../components/PlayButton'
 import { ToneHold, ToneText } from '../../components/ToneText'
@@ -50,7 +51,7 @@ export const INSTRUCTION: Record<Form, string> = zhPractice.instructions
 export const ReadingToggleContext = createContext<{ on: boolean; toggle: () => void } | undefined>(undefined)
 export function ReadingToggle() {
   const reading = useContext(ReadingToggleContext)
-  if (!reading) return null
+  if (!reading || getPack().noReading) return null
   return <button type="button" className="button secondary small engine-pinyin" aria-pressed={reading.on} onClick={reading.toggle}>{reading.on ? getPack().practiceWording.hideReadings : getPack().practiceWording.showReadings}</button>
 }
 /** The instruction line: what to do, a muted note on a second try, and the reading toggle at the right end. */
@@ -127,6 +128,7 @@ function Text({ exercise, ctx, onDone }: { exercise: TextItem; ctx: QuestionCont
   const [checked, setChecked] = useState<{ correct: boolean; grade?: ChineseGrade; meaning?: MeaningGrade; self?: boolean; pinyin?: ReadingGrade }>()
   const [counted, setCounted] = useState(false)
   const [meaning, setMeaning] = useState(false)
+  const field = useRef<HTMLInputElement>(null)
   const capture = useRef<SpeechCaptureSession>()
   useEffect(() => () => capture.current?.cancel(), [])
   const modes = (['type', 'speak', 'write'] as const).filter(value => value !== mode && (value !== 'write' || (ctx.writing && chinese)) && (value !== 'speak' || chinese || exercise.answerLang === 'en'))
@@ -160,9 +162,10 @@ function Text({ exercise, ctx, onDone }: { exercise: TextItem; ctx: QuestionCont
     {exercise.form === 'exchange-reply' && exercise.questionEn && <p className="small engine-meaning"><button type="button" className="link-button" aria-expanded={meaning} onClick={() => setMeaning(!meaning)}>{meaning ? 'Hide meaning' : 'Show meaning'}</button>{meaning && <span lang="en"> “{exercise.questionEn}”</span>}</p>}
     {exercise.hearText && hearNow && !beside && <p><HearButton text={exercise.hearText} locale={getPack().speechLocale} kind={exercise.form === 'recall' || exercise.form === 'pinyin' ? 'word' : 'sentence'} reading={exercise.form === 'recall' || exercise.form === 'pinyin' ? exercise.modelPinyin : undefined} label="Hear it" /></p>}
     <label className="engine-answer dr-free"><span className="visually-hidden">Your answer</span>
-      <input type="text" value={text} disabled={locked || ctx.busy} lang={chinese ? getPack().learningTag : exercise.answerLang === 'py' ? (reading.takesLearningScript ? pack.learningTag : undefined) : 'en'} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} inputMode="text" aria-describedby={pinyinMode ? 'pinyin-hint' : undefined}
+      <input ref={field} type="text" value={text} disabled={locked || ctx.busy} lang={chinese ? getPack().learningTag : exercise.answerLang === 'py' ? (reading.takesLearningScript ? pack.learningTag : undefined) : 'en'} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} inputMode="text" aria-describedby={pinyinMode ? 'pinyin-hint' : undefined}
         placeholder={chinese ? exercise.form === 'exchange-reply' ? getPack().practiceWording.replyNative : getPack().practiceWording.typeNative : exercise.answerLang === 'py' ? getPack().practiceWording.readingPlaceholder : 'Type the meaning'} onChange={event => setText(event.target.value)}
         onKeyDown={event => { if (event.key === 'Enter' && text.trim() && !locked) check() }} /></label>
+    {pack.accentKeys && (chinese || pinyinMode) && <AccentKeys value={text} onChange={setText} input={field} disabled={locked || ctx.busy} />}
     {pinyinMode && <p id="pinyin-hint" className="small muted engine-pinyin-hint">{getPack().practiceWording.readingHelp}</p>}
     {pinyinMode && reading.preview && <p className="engine-pinyin-preview" aria-live="polite" aria-label="Preview" style={locked ? { visibility: 'hidden' } : undefined} aria-hidden={locked}>{reading.preview(text, exercise.accepted) || '\u00a0'}</p>}
     {mode === 'speak' && <div className="button-row" style={locked ? { visibility: 'hidden' } : undefined} aria-hidden={locked}>{speechCaptureSupported() ? <button type="button" className="button secondary" onClick={listen}><Mic size={16} /> {listening || 'Start speaking'}</button> : <p className="small muted">Speech recognition is not available in this browser. Type instead.</p>}</div>}

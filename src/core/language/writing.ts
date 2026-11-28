@@ -123,6 +123,9 @@ export const jaWriting: PackWriting = entry('ja', jaData.strokes, jaData.summari
 /** Korean: Hangul, from its own index; every Hangul character with a guide is written and introduced. */
 export const koWriting: PackWriting = entry('ko', koData.strokes, koData.summaries, isHangul, { speechLocale: 'ko-KR', handwriting: KOREAN_HANDWRITING, writes: isHangul, listGroups: koreanListGroups, breakdown: hangulBreakdown })
 
+/** Spanish: no stroke data, no characters; the language is typed. Nothing is written, nothing guided, nothing introduced. */
+export const esWriting: PackWriting = entry('es', () => new Map(), () => [], () => false, { speechLocale: 'es-MX', handwriting: { language: 'es', chrome: ['es'], google: 'es' }, writes: () => false })
+
 /** A language that is not the build's (the old parallel screens): no index here, so it says yes to anything of its script and the load decides. */
 const foreign = (language: WritingLanguage): PackWriting => {
   const writable = language === 'zh' ? writesHan : language === 'ja' ? writesHanKana : isHangul

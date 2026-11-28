@@ -11,15 +11,17 @@ import { type Band, type UnitKind, bandSchema, unitRef } from './contracts'
 // imported on first use so the Dictionary and study flows do not load ~4 MB up front.
 
 /** `cl` (absent in Chinese): the conjugation class of a word that inflects (ichidan, godan-mu, suru-compound, i-adj, na-adj …), as decided by the forms rules of the language. */
-export interface VocabularyRecord { id: string; ch: string; pr: string; ds: string; lb: string; cl?: string; /** The English part of speech (Korean pack: noun, verb, adjective, adverb, numeral, counter, pronoun, determiner, expression). */ ps?: string }
+export interface VocabularyRecord { id: string; ch: string; pr: string; ds: string; lb: string; cl?: string; /** The English part of speech (Korean pack: noun, verb, adjective, adverb, numeral, counter, pronoun, determiner, expression). */ ps?: string
+  /** Spanish: gender (m, f, m/f, mf), the region note ("Spain: ..."), register, irregular plural, the present table (yo, tú, él, nosotros, ustedes, vosotros as in the pack's table order), the gerund, and the labels of the grammar points that teach the verb's forms. */
+  gn?: string; rn?: string; rg?: string; pl?: string; vt?: string[]; ge?: string; ta?: string[] }
 /**
  * One piece of an authored example: a vocabulary word (`word` = its label), a grammar unit (`grammar` = its label) or punctuation. A Chinese segment has only that; a segment of another language may
  * carry its own surface `text` and `reading`. A conjugated word is one segment: the word's label, the whole surface (勉強します) and `form`, the id of the form it is in (the pack's forms table names it and points at the pattern that teaches it).
  */
 export interface ExampleSegment { word?: string; grammar?: string; punctuation?: string; text?: string; reading?: string; form?: string }
-export interface AuthoredExample { id: string; segments: ExampleSegment[]; translation: string; grammar: string[] }
+export interface AuthoredExample { id: string; segments: ExampleSegment[]; translation: string; grammar: string[]; /** Spanish: other accepted English translations, and other accepted Spanish wordings (tú or usted). */ alt?: string[]; accepts?: string[] }
 /** `st` (absent in Chinese): the pattern's short text, the fixed written part of its name, which names it in a list row. */
-export interface GrammarRecord { id: string; pt: string; pr: string; ds: string; st?: string; lb: string; ex: AuthoredExample | Omit<AuthoredExample, 'id'> }
+export interface GrammarRecord { id: string; pt: string; pr: string; ds: string; st?: string; lb: string; /** Absent in Spanish: its grammar items carry `forms` (examples of the pattern) and no authored sentence. */ ex?: AuthoredExample | Omit<AuthoredExample, 'id'>; /** Spanish: example forms of the pattern, and whether the item is a concept page (concept pages come later). */ forms?: string[]; concept?: boolean }
 export interface StudyGroup { id: string; units: { kind: UnitKind; ref: string }[]; examples: AuthoredExample[] }
 export interface BandData {
   schemaVersion: 1
@@ -60,7 +62,7 @@ function noteSpeech(data: BandData): BandData {
   if (getPack().id === 'ja') {
     noteJapaneseReadings('catalog', data.vocabulary.map(word => [word.ch, word.pr] as const))
     noteJapaneseWords(data.vocabulary)
-    const examples = [...data.grammar.map(item => item.ex), ...data.groups.flatMap(group => group.examples)]
+    const examples = [...data.grammar.flatMap(item => item.ex ? [item.ex] : []), ...data.groups.flatMap(group => group.examples)]
     for (const source of ['phrase', 'piece'] as const) noteJapaneseReadings(source, examples.flatMap(example => example.segments.filter(segment => (segment.grammar !== undefined) === (source === 'piece')).map(segment => [segment.text ?? '', segment.reading] as const)))
   }
   return data
@@ -145,6 +147,10 @@ export function renderExample(catalog: Catalog, example: { segments: ExampleSegm
       if (unit.kind !== 'grammar') throw new Error(`Example segment is not grammar: ${segment.grammar}`)
       text.push(segment.text ?? unit.record.pt)
       pinyin.push(segment.reading ?? unit.record.pr)
+    } else if (segment.text !== undefined) {
+      // a word the sentence uses that is not an item of its own (Spanish: any word of a sentence): its text as written
+      text.push(segment.text)
+      pinyin.push(segment.reading ?? segment.text)
     }
   }
   const rendered = { text: text.join(''), pinyin: pinyin.join(getPack().catalog.readingJoiner) }

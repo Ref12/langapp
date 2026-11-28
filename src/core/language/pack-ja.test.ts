@@ -101,9 +101,10 @@ describe('the Japanese build language', () => {
       expect([rendered.text, rendered.pinyin], group.id).toEqual([bank.zh, bank.py])
     }
     for (const unit of catalog.units.values()) if (unit.kind === 'grammar') {
-      const rendered = renderExample(catalog, unit.record.ex)
+      const example = unit.record.ex!
+      const rendered = renderExample(catalog, example)
       expect(rendered.text, unit.ref).not.toBe('')
-      expect(unit.record.ex.grammar, unit.ref).toContain(unit.record.lb)
+      expect('grammar' in example && example.grammar, unit.ref).toContain(unit.record.lb)
     }
   })
 

@@ -1,0 +1,259 @@
+{
+ "_": "Spanish irregular verb data (hand-written; checked against the rule conjugator by src/core/forms/spanish.test.ts). Persons in order: yo, tú, él/ella/usted, nosotros, vosotros (Spain), ellos/ustedes.",
+ "presentIrregular": {
+  "ser": [
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "sois",
+   "son"
+  ],
+  "estar": [
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "estáis",
+   "están"
+  ],
+  "ir": [
+   "voy",
+   "vas",
+   "va",
+   "vamos",
+   "vais",
+   "van"
+  ],
+  "dar": [
+   "doy",
+   "das",
+   "da",
+   "damos",
+   "dais",
+   "dan"
+  ],
+  "tener": [
+   "tengo",
+   "tienes",
+   "tiene",
+   "tenemos",
+   "tenéis",
+   "tienen"
+  ],
+  "haber": [
+   "he",
+   "has",
+   "ha",
+   "hemos",
+   "habéis",
+   "han"
+  ],
+  "venir": [
+   "vengo",
+   "vienes",
+   "viene",
+   "venimos",
+   "venís",
+   "vienen"
+  ],
+  "hacer": [
+   "hago",
+   "haces",
+   "hace",
+   "hacemos",
+   "hacéis",
+   "hacen"
+  ],
+  "decir": [
+   "digo",
+   "dices",
+   "dice",
+   "decimos",
+   "decís",
+   "dicen"
+  ],
+  "poder": [
+   "puedo",
+   "puedes",
+   "puede",
+   "podemos",
+   "podéis",
+   "pueden"
+  ],
+  "querer": [
+   "quiero",
+   "quieres",
+   "quiere",
+   "queremos",
+   "queréis",
+   "quieren"
+  ],
+  "saber": [
+   "sé",
+   "sabes",
+   "sabe",
+   "sabemos",
+   "sabéis",
+   "saben"
+  ],
+  "ver": [
+   "veo",
+   "ves",
+   "ve",
+   "vemos",
+   "veis",
+   "ven"
+  ],
+  "poner": [
+   "pongo",
+   "pones",
+   "pone",
+   "ponemos",
+   "ponéis",
+   "ponen"
+  ],
+  "salir": [
+   "salgo",
+   "sales",
+   "sale",
+   "salimos",
+   "salís",
+   "salen"
+  ],
+  "oír": [
+   "oigo",
+   "oyes",
+   "oye",
+   "oímos",
+   "oís",
+   "oyen"
+  ],
+  "reír": [
+   "río",
+   "ríes",
+   "ríe",
+   "reímos",
+   "reís",
+   "ríen"
+  ],
+  "sonreír": [
+   "sonrío",
+   "sonríes",
+   "sonríe",
+   "sonreímos",
+   "sonreís",
+   "sonríen"
+  ],
+  "freír": [
+   "frío",
+   "fríes",
+   "fríe",
+   "freímos",
+   "freís",
+   "fríen"
+  ],
+  "enviar": [
+   "envío",
+   "envías",
+   "envía",
+   "enviamos",
+   "enviáis",
+   "envían"
+  ],
+  "confiar": [
+   "confío",
+   "confías",
+   "confía",
+   "confiamos",
+   "confiáis",
+   "confían"
+  ],
+  "continuar": [
+   "continúo",
+   "continúas",
+   "continúa",
+   "continuamos",
+   "continuáis",
+   "continúan"
+  ],
+  "actuar": [
+   "actúo",
+   "actúas",
+   "actúa",
+   "actuamos",
+   "actuáis",
+   "actúan"
+  ],
+  "oler": [
+   "huelo",
+   "hueles",
+   "huele",
+   "olemos",
+   "oléis",
+   "huelen"
+  ],
+  "construir": [
+   "construyo",
+   "construyes",
+   "construye",
+   "construimos",
+   "construís",
+   "construyen"
+  ],
+  "destruir": [
+   "destruyo",
+   "destruyes",
+   "destruye",
+   "destruimos",
+   "destruís",
+   "destruyen"
+  ]
+ },
+ "irregularYo": {
+  "conocer": "conozco",
+  "nacer": "nazco",
+  "conducir": "conduzco",
+  "seguir": "sigo",
+  "traer": "traigo",
+  "caer": "caigo",
+  "valer": "valgo",
+  "parecer": "parezco",
+  "ofrecer": "ofrezco",
+  "traducir": "traduzco"
+ },
+ "gerund": {
+  "ser": "siendo",
+  "estar": "estando",
+  "ir": "yendo",
+  "poder": "pudiendo",
+  "venir": "viniendo",
+  "decir": "diciendo",
+  "oír": "oyendo",
+  "reír": "riendo",
+  "sonreír": "sonriendo",
+  "freír": "friendo",
+  "construir": "construyendo",
+  "destruir": "destruyendo"
+ },
+ "onlyThird": {
+  "gustar": [
+   "3s",
+   "3p"
+  ],
+  "doler": [
+   "3s",
+   "3p"
+  ],
+  "costar": [
+   "3s",
+   "3p"
+  ],
+  "llover": [
+   "3s"
+  ],
+  "nevar": [
+   "3s"
+  ]
+ }
+}

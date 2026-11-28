@@ -37,6 +37,10 @@ export interface BankPhrase {
   impliedSubject?: boolean
   /** The phrase as segments (words, grammar units, punctuation; see ExampleSegment), for languages whose text the Chinese segmenter cannot split. Absent in Chinese. */
   tokens?: ExampleSegment[]
+  /** Spanish: other accepted English translations of the sentence (the course's alt_en). */
+  alt?: string[]
+  /** Spanish: other accepted Spanish wordings, where the English "you" does not decide between tú and usted. */
+  accepts?: string[]
 }
 
 /** A segment of a phrase's tokens (the same shape as an authored example's). */
@@ -54,6 +58,7 @@ export const shippedBandSchema = z.object({
     zh: z.string().min(1), py: z.string().min(1), en: z.string().min(1), words: z.array(z.string().min(1)).min(1),
     grammar: z.array(z.string()).optional(), lookahead: z.number().int().nonnegative().optional(), readyAt: z.number().int().nonnegative().optional(),
     impliedSubject: z.boolean().optional(), source: z.enum(PHRASE_SOURCES), ref: phraseRefSchema.optional(), checked: z.boolean(), tokens: z.array(exampleSegmentSchema).min(1).optional(),
+    alt: z.array(z.string().min(1)).optional(), accepts: z.array(z.string().min(1)).optional(),
   }).strict()),
 }).passthrough()
 

@@ -83,3 +83,20 @@ export const koPractice: PracticeWording = readingLanguage('Korean', '\ud55c\uad
 
 /** The older drill type's name and blurb in this pack's words (an entry the pack does not override keeps its own). */
 export const drillText = (entry: { id: string; name: string; blurb: string }, wording: PracticeWording): { name: string; blurb: string } => ({ ...entry, ...wording.drillTypes[entry.id] })
+
+/** Spanish: Latin script, no reading line, so no reading toggle and no "type the reading" question; the Conjugate question types the form. */
+const esInstructions: Record<Form, string> = {
+  ...zhInstructions, pinyin: 'Type the word', 'translate-zh-en': 'Translate into English', 'translate-en-zh': 'Translate into Spanish', 'exchange-reply': 'Answer the question in Spanish, as the cue says',
+  conjugate: 'Conjugate: type the form', 'which-tones': 'Listen',
+}
+export const esPractice: PracticeWording = {
+  formLabels: { ...FORM_LABEL, pinyin: 'Type the word', 'translate-en-zh': 'Translate to Spanish' }, instructions: esInstructions,
+  readingPlaceholder: 'Type the word', readingHelp: 'Type the Spanish word. Accents help, and a missing one is only noted (except where it changes the word).', readingExample: 'está', readingIs: 'The word is',
+  hideReadings: '', showReadings: '',
+  typeNative: 'Type the Spanish', replyNative: 'Your reply in Spanish', typeNativeOrReading: 'Type the Spanish', nativeNote: 'Type Spanish. Use the accent keys under the box.',
+  hearNative: 'Hear the Spanish', thinkOf: 'Think of the Spanish', listenTo: 'Listen to the Spanish', languageName: 'Spanish',
+  notEnglish: { pattern: /\b(?:el|la|los|las|es|un|una|de|que|y|en)\b|[áéíóúñ¿¡]/iu, note: 'The answer should be in English, not Spanish.' },
+  drillTypes: { meanings: { blurb: 'Spanish \u2194 English: choose or type' }, translate: { blurb: 'English to Spanish: type or speak' } },
+  drillTitles: { translate: 'Translate into Spanish' },
+  presetBlurbs: { writing: 'Produce Spanish: translate, dictation, word order, conjugation.' },
+}

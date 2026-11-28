@@ -17,7 +17,7 @@ export function languageFromEnv(channel: BuildChannel, env: Record<string, strin
 }
 
 /**
- * The compile-time constants `__BUILD_CHANNEL__` ('stable' | 'lab'), `__BUILD_LANGUAGE__` ('zh' | 'ja' | 'ko'), `__BUILD_COMMIT__` (short sha) and `__PACK_DATA__`: whose data the bundle may contain
+ * The compile-time constants `__BUILD_CHANNEL__` ('stable' | 'lab'), `__BUILD_LANGUAGE__` ('zh' | 'ja' | 'ko' | 'es'), `__BUILD_COMMIT__` (short sha) and `__PACK_DATA__`: whose data the bundle may contain
  * (the build language, so a build leaves the other languages' data out; 'all' for tests, which load any pack at run time).
  */
 export function buildDefines(channel: BuildChannel, language: LanguageId = DEFAULT_BUILD_LANGUAGE, packData: LanguageId | 'all' = language): Record<string, string> {

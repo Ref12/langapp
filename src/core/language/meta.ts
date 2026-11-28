@@ -6,14 +6,15 @@ import type { SpeechLocale } from '../assistant/contracts'
 import { isLanguageId, type LanguageId } from './ids'
 import { kanaInput, pinyinInput, romanizationInput, type ReadingInput } from './reading-input'
 import { jaIdentity, koIdentity, zhIdentity, type PhraseIdentity } from './phrase-identity'
-import { zhWriting, jaWriting, koWriting, type PackWriting } from './writing'
+import { zhWriting, jaWriting, koWriting, esWriting, type PackWriting } from './writing'
 import { jaSentence, koSentence, zhSentence, type SentenceForms } from './sentence-forms'
 import { jaWordForms, koWordForms, zhWordForms, type PackWordForms } from './word-forms'
 import { japaneseSpeechText, koreanSpeechText, type SpeechHint } from './speech-text'
 import { chineseSpeechText } from './speech-chinese'
-import { jaPractice, koPractice, zhPractice, type PracticeWording } from './practice-wording'
-import { jaPage, koPage, zhPage, type PracticePage } from './practice-page'
+import { esPractice, jaPractice, koPractice, zhPractice, type PracticeWording } from './practice-wording'
+import { esPage, jaPage, koPage, zhPage, type PracticePage } from './practice-page'
 import { jaDictionary, koDictionary, zhDictionary, type PackDictionary } from './dictionary'
+import { esDictionary, esIdentity, esReadingInput, esSentence, esWordForms } from './spanish'
 import { ownershipOf, type PackOwnership } from './ownership'
 
 /** The wording the screens use about the language; Chinese's values are the literal strings the screens had before packs. */
@@ -26,6 +27,8 @@ export interface PackWording {
   reading: string
   /** What the learner works toward, in a sentence: "the HSK goals", "your goals". */
   goals: string
+  /** The names of the bands, by number (CEFR: A1 ...); absent: `band` with {n} replaced. */
+  bandNames?: readonly string[]
 }
 
 /** How readings are written: pinyin per Han character (annotated with Han runs), or one plain reading line under the text. */
@@ -84,6 +87,10 @@ export interface PackMeta extends PhraseIdentity, SentenceForms, PracticePage, P
   /** Whether a Lab app of this language is published (at lab/ for Chinese, lab/<id>/ for the others): the app switch lists exactly these. Korean has none yet. */
   published: boolean
   readings: ReadingStyle
+  /** The language is written in the Latin alphabet as it is said: no reading line, no reading toggle or setting, no "type the reading" question. */
+  noReading?: boolean
+  /** The typing fields get the accent row (á é í ó ú ü ñ ¿ ¡). */
+  accentKeys?: boolean
   /** Whether the language has tones, so tone colours and their switch apply (Chinese). */
   tones?: boolean
   /** Whether the knowledge counts include a count of Han characters. */
@@ -99,7 +106,7 @@ export interface PackMeta extends PhraseIdentity, SentenceForms, PracticePage, P
 }
 
 /** "HSK 1" or "Level 1". */
-export const bandName = (pack: Pick<PackMeta, 'wording'>, band: string | number): string => pack.wording.band.replace('{n}', String(band))
+export const bandName = (pack: Pick<PackMeta, 'wording'>, band: string | number): string => pack.wording.bandNames?.[Number(band) - 1] ?? pack.wording.band.replace('{n}', String(band))
 /** The reading's name with a capital: "Pinyin", "Readings". */
 export const readingTitle = (pack: Pick<PackMeta, 'wording'>): string => pack.wording.reading.charAt(0).toUpperCase() + pack.wording.reading.slice(1)
 
@@ -124,7 +131,12 @@ export const koMeta: PackMeta = { id: 'ko', name: 'Korean', nativeName: '\uD55C\
   displayForms: koDisplayForms, dictionary: koDictionary(koDisplayForms), writing: koWriting, ...ownershipOf('ko', false), ...koIdentity, ...koSentence, ...koPage, ...koWordForms,
   readingStyles: { label: 'Korean reading format', choices: ['hangul', 'romanized'], default: 'romanized', options: { hangul: { label: 'Hangul only', example: '공부해요' }, romanized: { label: 'Hangul with romanization', example: '공부해요 gongbuhaeyo' } } } }
 
-export const METAS: Record<LanguageId, PackMeta> = { zh: zhMeta, ja: jaMeta, ko: koMeta }
+/** Spanish: its own CEFR curriculum (A1 first), Latin American (Mexican) Spanish. No reading line, tones, characters, handwriting or strokes; the Dictionary and Practice are on, writing is typing. */
+export const esMeta: PackMeta = { id: 'es', name: 'Spanish', nativeName: 'Espa\u00F1ol', learningTag: 'es', htmlLang: 'en', features: { ...nothing, dictionary: true },
+  wording: { language: 'Spanish', band: '{n}', bandNames: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], reading: 'reading', goals: 'your goals' }, speechLocale: 'es-MX', speechText: text => text, glyph: 'ES', published: true, readings: 'line', noReading: true, accentKeys: true, countsCharacters: false,
+  practiceWording: esPractice, readingInput: esReadingInput, writing: esWriting, dictionary: esDictionary, ...ownershipOf('es', false), ...esIdentity, ...esSentence, ...esPage, ...esWordForms }
+
+export const METAS: Record<LanguageId, PackMeta> = { zh: zhMeta, ja: jaMeta, ko: koMeta, es: esMeta }
 
 export function metaFor(id: LanguageId): PackMeta {
   if (!isLanguageId(id)) throw new Error('Unknown language "' + String(id) + '"')

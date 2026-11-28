@@ -3,7 +3,7 @@
  */
 import { noteJapaneseReadings } from './speech-text'
 declare const __PACK_DATA__: string
-export type DictLanguage = 'ja' | 'ko'
+export type DictLanguage = 'ja' | 'ko' | 'es'
 
 interface RawDictionary { v: number; lang: DictLanguage; levels: string[]; pos: string[]; classes?: Record<string, string>; words: (string | number)[][]; grammar: [string, string, string, string, number, [string, string][]][] }
 
@@ -19,6 +19,10 @@ export interface DictWord {
   level?: string
   levelNo: number
   hanja?: string
+  /** Spanish: the region note ("Spain: ordenador"), the gender (m, f, m/f, mf) and the present table of a verb (forms joined by |). */
+  note?: string
+  gender?: string
+  table?: string
   /** A look-up word with several entries of one headword (Korean): the id of each, the first is `id`; and the one-line gloss for a list row. */
   ids?: string[]
   short?: string
@@ -35,6 +39,7 @@ const absent = (name: string) => () => Promise.reject(new Error('The ' + name + 
 const loaders: Record<DictLanguage, () => Promise<{ default: unknown }>> = {
   ja: (typeof __PACK_DATA__ === 'undefined' || __PACK_DATA__ === 'all' || __PACK_DATA__ === 'ja') ? () => import('../../data/dictionary/ja.json') : absent('Japanese'),
   ko: (typeof __PACK_DATA__ === 'undefined' || __PACK_DATA__ === 'all' || __PACK_DATA__ === 'ko') ? () => import('../../data/dictionary/ko.json') : absent('Korean'),
+  es: (typeof __PACK_DATA__ === 'undefined' || __PACK_DATA__ === 'all' || __PACK_DATA__ === 'es') ? () => import('../../data/dictionary/es.json') : absent('Spanish'),
 }
 const cache = new Map<DictLanguage, Promise<Dictionary>>()
 
@@ -47,7 +52,7 @@ export function buildDictionary(raw: RawDictionary): Dictionary {
     const levelNo = (row[5] as number) + 1
     const form = row[1] as string, reading = row[2] as string, meaning = row[3] as string
     return { id: row[0] as string, ref: language + ':w:' + row[0], form, reading, meaning, pos: raw.pos[row[4] as number] ?? '',
-      level: levelNo ? raw.levels[levelNo - 1] : undefined, levelNo, hanja: row[6] as string | undefined, class: raw.classes?.[row[0] as string],
+      level: levelNo ? raw.levels[levelNo - 1] : undefined, levelNo, hanja: language === 'es' ? undefined : row[6] as string | undefined, ...(language === 'es' ? { note: (row[6] as string) || undefined, gender: (row[7] as string) || undefined, table: (row[8] as string) || undefined } : {}), class: raw.classes?.[row[0] as string],
       key: { form: fold(form), reading: fold(reading), meaning: meaning.toLowerCase() } }
   })
   const grammar = raw.grammar.map((row): DictGrammar => ({ id: row[0], ref: language + ':g:' + row[0], pattern: row[1], english: row[2], note: row[3], levelNo: row[4] + 1,

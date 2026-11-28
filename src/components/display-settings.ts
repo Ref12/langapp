@@ -28,6 +28,7 @@ export function useHeadword(record: HeadwordRecord): Headword {
 /** Whether a reading line says something the line above it does not: in kana, not when it is the same as the text; in romaji or Korean romanization, whenever there is a reading (a word written only in kana or Hangul still has a romanization to show). */
 export function useShowsReading(): (kana: string | undefined, text: string) => boolean {
   const style = useDisplaySettings().readingStyle
+  if (getPack().noReading) return () => false
   return (kana, text) => romanizesReading(style) ? Boolean(kana) : showsReading(kana, text)
 }
 

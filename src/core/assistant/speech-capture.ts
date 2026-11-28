@@ -66,6 +66,7 @@ export const captureLanguages: Record<SpeechLocale, { tag: string; name: string 
   'en-US': { tag: 'en-US', name: 'English' },
   'ja-JP': { tag: 'ja-JP', name: 'Japanese' },
   'ko-KR': { tag: 'ko-KR', name: 'Korean' },
+  'es-MX': { tag: 'es-MX', name: 'Spanish' },
 }
 
 function nativeErrorMessage(error: string, locale: SpeechLocale): string {

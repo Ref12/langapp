@@ -93,6 +93,7 @@ export interface ConversationItem extends BaseExercise {
 export interface ConjugateItem extends BaseExercise {
   form: 'conjugate'; lemma: string; lemmaReading?: string; cls: string; formId: string; name: string; label: string; gloss: string
   tiles: string[]; tileReadings: (string | undefined)[]; distractors: string[]; shuffled: number[]
+  /** Spanish: the form is typed, not built from tiles; every wording in accepted counts (ustedes and ellos take one form). */ typed?: boolean; accepted?: string[]
   answer: string; answerReading?: string; rule: string; irregular: boolean; /** The irregular form item (ja:f:<lemma>:<form>) when the form is one. */ itemRef?: string; explanation: string
 }
 /** Form to meaning: pick the lemma and form of an inflected form from the lessons. */

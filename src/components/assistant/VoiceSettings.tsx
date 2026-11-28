@@ -18,6 +18,7 @@ const TEST_PHRASES: Record<SpeechLocale, string> = {
   'zh-Hans': '你好！这是你选择的中文声音。',
   'ja-JP': 'こんにちは。これはあなたが選んだ日本語の声です。',
   'ko-KR': '안녕하세요. 선택하신 한국어 목소리입니다.',
+  'es-MX': 'Hola. Esta es tu voz en español.',
 }
 
 /** One voice picker for a language, with Automatic and the browser and Edge voices; `onPick` gets the chosen voice or undefined for Automatic. */

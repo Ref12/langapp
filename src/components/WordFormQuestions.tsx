@@ -1,4 +1,6 @@
-import { useState, type ReactNode } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
+import { getPack } from '../core/language'
+import { AccentKeys } from './AccentKeys'
 import { Check } from 'lucide-react'
 import { AnswerButton } from './AnswerButton'
 import type { ConjugateResult } from '../core/forms/conjugate'
@@ -25,6 +27,10 @@ export interface WordFormDone { correct: boolean }
 
 /** Conjugate: build the form of a known word from tiles (its stem and ending pieces, plus distractor endings). The answer shows the reading, the rule and, for an irregular form, the item. */
 export function ConjugateQuestion({ exercise, ctx, onDone }: { exercise: ConjugateItem; ctx: WordFormContext; onDone: (done: WordFormDone) => void }) {
+  return exercise.typed ? <TypedConjugate exercise={exercise} ctx={ctx} onDone={onDone} /> : <TileConjugate exercise={exercise} ctx={ctx} onDone={onDone} />
+}
+
+function TileConjugate({ exercise, ctx, onDone }: { exercise: ConjugateItem; ctx: WordFormContext; onDone: (done: WordFormDone) => void }) {
   const all = [...exercise.tiles, ...exercise.distractors]
   const [placed, setPlaced] = useState<number[]>([])
   const [result, setResult] = useState<ConjugateResult>()
@@ -63,5 +69,29 @@ export function FormPickQuestion({ exercise, ctx, onDone }: { exercise: FormPick
     <AnswerButton result={result} busy={ctx.busy} ready={selected >= 0} onCheck={() => setResult(selected === exercise.answer)} onNext={() => onDone({ correct: result === true })} />
     {result !== undefined && <div className="notice answer-feedback" role="status"><p lang="en">{exercise.explanation}</p><p className="small">Rule: <span lang={ctx.lang}>{exercise.rule}</span></p>
       {exercise.phrase && <p className="small"><span lang={ctx.lang}>{exercise.phrase.text}</span> {'\u2014'} {exercise.phrase.en}</p>}</div>}
+  </>
+}
+
+/** Conjugate, typed (Spanish): a verb and a person, type the form. A missing accent is right with a note; the accent row sits under the field. */
+function TypedConjugate({ exercise, ctx, onDone }: { exercise: ConjugateItem; ctx: WordFormContext; onDone: (done: WordFormDone) => void }) {
+  const [text, setText] = useState('')
+  const [result, setResult] = useState<ConjugateResult>()
+  const field = useRef<HTMLInputElement>(null)
+  const locked = ctx.busy || result !== undefined
+  const ok = result === 'right' || result === 'almost'
+  const check = () => setResult(ctx.grade(text, { surface: exercise.answer }))
+  return <>
+    <p className="practice-prompt" data-testid="conjugate-prompt"><span lang={ctx.lang}>{exercise.lemma}</span> <span aria-hidden="true">{'\u2192'}</span> <span lang="en">{exercise.name}</span></p>
+    <p className="small muted" lang="en">{exercise.gloss}</p>
+    <label className="engine-answer dr-free"><span className="visually-hidden">Your form</span>
+      <input ref={field} type="text" value={text} disabled={locked} lang={ctx.lang} autoComplete="off" autoCapitalize="none" autoCorrect="off" spellCheck={false} placeholder="Type the form" onChange={event => setText(event.target.value)}
+        onKeyDown={event => { if (event.key === 'Enter' && text.trim() && !locked) check() }} /></label>
+    {getPack().accentKeys && <AccentKeys value={text} onChange={setText} input={field} disabled={locked} />}
+    <AnswerButton result={result === undefined ? undefined : ok} busy={ctx.busy} ready={text.trim().length > 0} onCheck={check} onNext={() => onDone({ correct: ok })} />
+    {result && <div className={`notice answer-feedback engine-diff${ok ? ' success' : ''}`} role="status" data-testid="conjugate-result">
+      <p>{result === 'right' ? 'Correct.' : result === 'almost' ? <>{ctx.almost} <span lang={ctx.lang}>{exercise.answer}</span></> : 'Not quite.'}</p>
+      <p className="engine-answer-line parallel-answer"><span lang={ctx.lang}>{exercise.answer}</span> {ctx.hear(exercise.answer, 'Hear the answer')}</p>
+      <p className="small" data-testid="conjugate-rule">Rule: <span lang="en">{exercise.rule}</span></p>
+      {exercise.irregular && <p className="small" data-testid="conjugate-irregular"><span className="tag">irregular</span></p>}</div>}
   </>
 }

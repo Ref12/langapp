@@ -48,7 +48,7 @@ export function formWords(catalog: Catalog, refs: Iterable<string>, shown?: (rec
     const unit = catalog.units.get(ref)
     if (!unit || !isVocabulary(unit) || !unit.record.cl) continue
     const word = shown?.(unit.record)
-    out.push({ id: ref, lemma: unit.record.ch, reading: unit.record.pr, cls: unit.record.cl, ...(kindOfWord(unit.record) ? { kind: kindOfWord(unit.record) } : {}), gloss: glossOf(unit.record.ds),
+    out.push({ id: ref, lemma: unit.record.ch, reading: unit.record.pr, cls: unit.record.cl, ...(unit.record.ta ? { needs: unit.record.ta } : {}), ...(kindOfWord(unit.record) ? { kind: kindOfWord(unit.record) } : {}), gloss: glossOf(unit.record.ds),
       ...(word && (word.text !== unit.record.ch || word.reading !== unit.record.pr) ? { shown: { text: word.text, reading: word.reading } } : {}) })
   }
   return out

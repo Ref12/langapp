@@ -53,8 +53,8 @@ export function PageSettingsButton({ route, label, page, workspace, busy, run }:
             <select value={preferences.defaultSpeechRate ?? 1} disabled={busy}
               onChange={event => void run(() => savePreferences({ defaultSpeechRate: Number(event.target.value) as SpeechRate }))}>
               {RATES.map(rate => <option key={rate} value={rate}>{rate}x</option>)}</select></label>
-          <label className="toggle"><input type="checkbox" checked={preferences.pinyin} disabled={busy}
-            onChange={event => void run(() => savePreferences({ pinyin: event.target.checked }))} /> {`Show ${pack.wording.reading}`}</label>
+          {!pack.noReading && <label className="toggle"><input type="checkbox" checked={preferences.pinyin} disabled={busy}
+            onChange={event => void run(() => savePreferences({ pinyin: event.target.checked }))} /> {`Show ${pack.wording.reading}`}</label>}
           {pack.tones && <label className="toggle"><input type="checkbox" checked={preferences.toneColours === true} disabled={busy}
             onChange={event => void run(() => savePreferences({ toneColours: event.target.checked }))} /> Tone colours</label>}
           {onPractice && <label className="toggle"><input type="checkbox" role="switch" checked={preferences.promptAutoPlay === true} disabled={busy}

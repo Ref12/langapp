@@ -11,6 +11,7 @@ import { ReadingText } from '../display-context'
 import { PatternText } from '../PatternText'
 import { useHeadword, usePackFormsTable, useShowsReading } from '../display-settings'
 import { WordForms } from './WordForms'
+import { PresentTable } from './PresentTable'
 import { SaveActions } from '../collections/SaveToMenu'
 import type { AddedByIndex } from '../../core/study/addedby'
 import { AddedByLine } from './AddedByLine'
@@ -49,20 +50,22 @@ export function UnitCard({ catalog, unit, card, pinyin, now, examples = [], run,
   const shows = useShowsReading()
   const headword = useHeadword(unit.kind === 'vocabulary' ? unit.record : { ch: '', pr: '' })
   const title = unit.kind === 'vocabulary' ? headword.text : unit.record.pt
-  const own = unit.kind === 'grammar' ? [unit.record.ex] : []
+  const own = unit.kind === 'grammar' && unit.record.ex ? [unit.record.ex] : []
   const shown = [...own, ...examples.filter(example => !own.some(item => item.translation === example.translation))]
   const vocabulary = unit.kind === 'vocabulary'
-  const snippet = <PracticeSnippet source={{ text: vocabulary ? headword.text : renderExample(catalog, unit.record.ex).text, meaning: unit.record.ds, locale: getPack().speechLocale, title: `${unitKindLabel(unit)}: ${unit.record.ds}`, route }} knowledge={false} />
+  const snippet = <PracticeSnippet source={{ text: vocabulary ? headword.text : unit.record.ex ? renderExample(catalog, unit.record.ex).text : unit.record.pt, meaning: unit.record.ds, locale: getPack().speechLocale, title: `${unitKindLabel(unit)}: ${unit.record.ds}`, route }} knowledge={false} />
   return <UnitCardShell unitRef={unit.ref} compact={compact}
     eyebrow={<><span className="eyebrow">{unitKindLabel(unit)} / <BandName n={unit.band} /></span>{!hideStatus && <span className="tag">{cardStatus(card, now)}</span>}</>}
     title={<h3 {...(vocabulary ? press : {})} lang={vocabulary ? getPack().learningTag : undefined} className={vocabulary ? 'word-native' : 'study-pattern'}>{vocabulary ? <ToneText text={title} reading={headword.reading} /> : <PatternText text={title} />}</h3>}
     reading={pinyin && shows(vocabulary ? headword.reading : unit.record.pr, title) && <p className="small muted study-pinyin" data-assistant-exclude><ReadingText kana={vocabulary ? headword.reading : unit.record.pr} pattern={!vocabulary} parts={vocabulary ? headword.parts : undefined} /></p>}
     meaning={unit.record.ds}
     extra={<>
+      {vocabulary && unit.record.rn && <p className="small region-note" data-testid="region-note">{unit.record.rn}</p>}
+      {!vocabulary && unit.record.forms && unit.record.forms.length > 0 && <p className="small" data-testid="grammar-forms" lang="es">{unit.record.forms.join(' · ')}</p>}
       {phrases && vocabulary && <a className="small phrase-word-link" href={phrases.href}>{phrases.count === undefined ? 'Phrases' : `${phrases.count} ${phrases.count === 1 ? 'phrase' : 'phrases'}`}</a>}</>}
     actions={vocabulary && snippet}
     below={<>
-      {vocabulary && (!compact || forms) && <WordForms catalog={catalog} record={unit.record} reading={pinyin} />}
+      {vocabulary && (unit.record.vt ? <PresentTable lemma={unit.record.pr} forms={unit.record.vt} cl={unit.record.cl} gerund={unit.record.ge} /> : (!compact || forms) && <WordForms catalog={catalog} record={unit.record} reading={pinyin} />)}
       {entry && <AddedByLine entry={entry} index={addedIndex} />}
       {known && !hideStatus && <SkillCounts itemRef={unit.ref} />}
       {shown.slice(0, compact ? 1 : 3).map((example, index) => <ExampleLine key={index} route={route} catalog={catalog} example={example} pinyin={pinyin} actions={<PracticeSnippet source={{ text: renderExample(catalog, example).text, meaning: example.translation, locale: getPack().speechLocale, title: `${unitKindLabel(unit)}: ${unit.record.ds}`, route }} knowledge={false} />} />)}

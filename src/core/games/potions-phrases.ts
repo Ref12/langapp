@@ -26,7 +26,7 @@ function exampleWords(catalog: Catalog, example: Pick<AuthoredExample, 'segments
 export function knownPotionPhrases(catalog: Catalog, workspace: Workspace): PotionPhrase[] {
   const known = new Set(workspace.knowledge.filter(entry => entry.kind === 'vocabulary').map(entry => entry.ref))
   const examples = catalog.orderedGroups.flatMap(({ group }) => group.examples.map(example => ({ id: `${group.id}:${example.id}`, example })))
-  for (const unit of catalog.units.values()) if (unit.kind === 'grammar') examples.push({ id: unit.ref, example: { id: unit.ref, ...unit.record.ex } })
+  for (const unit of catalog.units.values()) if (unit.kind === 'grammar' && unit.record.ex) examples.push({ id: unit.ref, example: { id: unit.ref, ...unit.record.ex } })
   const phrases = new Map<string, PotionPhrase>()
   for (const { id, example } of examples) {
     if (example.segments.some(segment => segment.word && !known.has(unitRef('vocabulary', segment.word)))) continue

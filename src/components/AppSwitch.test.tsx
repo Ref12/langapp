@@ -7,9 +7,10 @@ import { setBuildChannelForTests, setBuildLanguageForTests } from '../core/stora
 afterEach(() => { cleanup(); setBuildChannelForTests(undefined); setBuildLanguageForTests(undefined) })
 
 describe('the Lab app switch', () => {
-  it('lists the published apps from the pack registry: Chinese, Japanese and Korean', () => {
-    expect(labApps().map(app => app.id)).toEqual(['zh', 'ja', 'ko'])
-    expect(labApps().map(app => app.glyph)).toEqual(['\u4E2D', '\u65E5', '\uD55C'])
+  it('lists the published apps from the pack registry: Chinese, Japanese, Korean and Spanish', () => {
+    expect(labApps().map(app => app.id)).toEqual(['zh', 'ja', 'ko', 'es'])
+    expect(labApps().map(app => app.glyph)).toEqual(['\u4E2D', '\u65E5', '\uD55C', 'ES'])
+    expect(labApps().find(app => app.id === 'es')?.name).toBe('Spanish')
   })
   it('in the Chinese Lab build marks Chinese and links Japanese at ./ja/ and Korean at ./ko/', () => {
     setBuildChannelForTests('lab'); setBuildLanguageForTests('zh')
@@ -19,6 +20,14 @@ describe('the Lab app switch', () => {
     expect(screen.getByRole('link', { name: 'Japanese' })).not.toHaveAttribute('aria-current')
     expect(screen.getByRole('link', { name: 'Japanese' })).toHaveAttribute('href', './ja/')
     expect(screen.getByRole('link', { name: 'Korean' })).toHaveAttribute('href', './ko/')
+    expect(screen.getByRole('link', { name: 'Spanish' })).toHaveAttribute('href', './es/')
+  })
+  it('in the Spanish Lab build marks Spanish and links Chinese at ../ and Japanese at ../ja/', () => {
+    setBuildChannelForTests('lab'); setBuildLanguageForTests('es')
+    render(<AppSwitch />)
+    expect(screen.getByRole('link', { name: 'Spanish' })).toHaveAttribute('aria-current', 'page')
+    expect(screen.getByRole('link', { name: 'Chinese' })).toHaveAttribute('href', '../')
+    expect(screen.getByRole('link', { name: 'Japanese' })).toHaveAttribute('href', '../ja/')
   })
   it('in the Japanese Lab build marks Japanese and links Chinese at ../', () => {
     setBuildChannelForTests('lab'); setBuildLanguageForTests('ja')

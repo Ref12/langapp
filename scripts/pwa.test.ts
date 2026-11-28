@@ -122,14 +122,14 @@ describe('PWA plugin, language builds', () => {
   it('passes every request under ja/, ko/, stable/ and the old lab/ straight to the network from the root worker, and still serves its own pages', async () => {
     const out = await emitFor('zh')
     const sw = worker(out['sw-lab.js'], 'https://x.test/')
-    for (const path of ['ja', 'ja/', 'ja/index.html', 'ja/assets/index-a.js', 'ja/sw-lab-ja.js', 'ja/manifest.webmanifest', 'ko/', 'ko/assets/x.css?v=1', 'ja?x=1',
+    for (const path of ['ja', 'ja/', 'ja/index.html', 'ja/assets/index-a.js', 'ja/sw-lab-ja.js', 'ja/manifest.webmanifest', 'ko/', 'ko/assets/x.css?v=1', 'es', 'es/', 'es/index.html', 'es/assets/index-a.js', 'es/sw-lab-es.js', 'ja?x=1',
       'stable', 'stable/', 'stable/sw.js', 'stable/assets/a.js', 'stable/?x=1#a', 'lab', 'lab/', 'lab/index.html', 'lab/ja/', 'lab/sw-lab.js', 'lab/ko/sw-lab-ko.js']) {
       sw.ask(path, 'navigate'); sw.ask(path)
     }
     expect(sw.answered).toEqual([])
     sw.ask('', 'navigate'); sw.ask('assets/index-a.js'); sw.ask('jazz.js'); sw.ask('kodak/a.js'); sw.ask('stables.js'); sw.ask('labs/a.js')
     expect(sw.answered).toEqual(['', 'assets/index-a.js', 'jazz.js', 'kodak/a.js', 'stables.js', 'labs/a.js'])
-    expect(out['sw-lab.js']).toContain('["ja","ko","stable","lab"]')
+    expect(out['sw-lab.js']).toContain('["ja","ko","es","stable","lab"]')
   })
 
   it('a language worker never answers for another app: its scope is its own folder, so the other folders are not its to serve', async () => {

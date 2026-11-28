@@ -152,7 +152,7 @@ export function wordFormsTable(language: FormsLanguage, lemma: string, cls: stri
 // ---- Form to meaning -------------------------------------------------------------------------------------------------------------
 
 /** A word that inflects, as the form questions need it: its id, written form and reading, class, a short meaning and (when the learner reads it in another form) how it is shown. */
-export interface FormWord { id: string; lemma: string; reading?: string; cls: string; /** Korean: verb or adjective, so a verb-only form is never built for an adjective; absent: any kind. */ kind?: string; gloss: string; /** The text and reading shown for the word in the options (the learner's display form); absent: the lemma and reading. */ shown?: { text: string; reading?: string } }
+export interface FormWord { /** Spanish: the labels of the grammar points that teach the word's forms (a form is asked only once all are taught). */ needs?: string[]; id: string; lemma: string; reading?: string; cls: string; /** Korean: verb or adjective, so a verb-only form is never built for an adjective; absent: any kind. */ kind?: string; gloss: string; /** The text and reading shown for the word in the options (the learner's display form); absent: the lemma and reading. */ shown?: { text: string; reading?: string } }
 export interface FormOption { /** The name without its ending: all a choice shows. */ name: string; /** The full label, with the ending: for the feedback. */ label: string; formId: string }
 export interface FormPickBuild { surface: string; reading?: string; entryId: string; cls: string; formId: string; options: FormOption[]; answer: number; lemma: string; lemmaReading?: string; gloss: string; rule: string; phrase?: { text: string; en: string } }
 

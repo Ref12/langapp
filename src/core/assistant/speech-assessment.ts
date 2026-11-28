@@ -7,7 +7,7 @@ import {
 } from './speech-contracts'
 
 /** The service's recognition language for each speech locale. */
-export const recognitionLanguage: Record<SpeechLocale, 'en-US' | 'zh-CN' | 'ja-JP' | 'ko-KR'> = { 'en-US': 'en-US', 'zh-Hans': 'zh-CN', 'ja-JP': 'ja-JP', 'ko-KR': 'ko-KR' }
+export const recognitionLanguage: Record<SpeechLocale, 'en-US' | 'zh-CN' | 'ja-JP' | 'ko-KR' | 'es-MX'> = { 'en-US': 'en-US', 'zh-Hans': 'zh-CN', 'ja-JP': 'ja-JP', 'ko-KR': 'ko-KR', 'es-MX': 'es-MX' }
 /**
  * Locales whose pronunciation is scored (accuracy, fluency, completeness, phonemes). Mandarin keeps exactly what it had.
  * Japanese and Korean are recognised in their own language, but Azure's phoneme-level scoring is not relied on for them here,

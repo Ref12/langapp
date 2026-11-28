@@ -11,7 +11,7 @@ import { buildDefines, languageFromEnv } from './scripts/build-channel'
 
 /** Which build this is: main is Lab; the Stable branch says 'stable' here. */
 const BUILD_CHANNEL = 'lab' as const
-/** Which language this build is for: LANGAPP_LANGUAGE (zh, ja, ko; default zh). */
+/** Which language this build is for: LANGAPP_LANGUAGE (zh, ja, ko, es; default zh). */
 const BUILD_LANGUAGE = languageFromEnv(BUILD_CHANNEL)
 
 function mountDevicePreview(server: Pick<ViteDevServer, 'config' | 'middlewares'>) {

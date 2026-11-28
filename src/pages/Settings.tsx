@@ -59,7 +59,7 @@ export function Settings({ workspace, busy: workspaceBusy, run }: PageProps) {
         const theme = event.target.value === 'light' ? 'light' : 'dark'
         void run(() => savePreferences({ theme }))
       }}><option value="dark">Dark</option><option value="light">Light</option></select></label>
-      <label className="toggle"><input type="checkbox" disabled={busy} checked={workspace.preferences.pinyin} onChange={event => void run(() => savePreferences({ pinyin: event.target.checked }))} /> {`${readingTitle(pack)} for unfamiliar words`}</label>
+      {!pack.noReading && <label className="toggle"><input type="checkbox" disabled={busy} checked={workspace.preferences.pinyin} onChange={event => void run(() => savePreferences({ pinyin: event.target.checked }))} /> {`${readingTitle(pack)} for unfamiliar words`}</label>}
       {pack.tones && <label className="toggle"><input type="checkbox" disabled={busy} checked={workspace.preferences.toneColours === true} onChange={event => void run(() => savePreferences({ toneColours: event.target.checked }))} /> Tone colours</label>}
       <label className="toggle"><input type="checkbox" disabled={busy || !hapticsSupported()} checked={workspace.preferences.haptics !== false} onChange={event => void run(() => savePreferences({ haptics: event.target.checked }))} /> Vibration feedback{!hapticsSupported() && ' (not available on this device)'}</label>
       {isAreaOn(pack, 'writing') && <WritingSpeechSelect workspace={workspace} busy={busy} run={run} />}
@@ -94,7 +94,7 @@ export function Settings({ workspace, busy: workspaceBusy, run }: PageProps) {
       {pinyinSetup === 'error' && <p className="connection-error" role="alert">Local pinyin settings could not be loaded. Check default.yaml and browser storage, or choose a format here.</p>}
       <p className="small muted">Vocabulary in lessons, meaning practice, reading, and the dictionary shows pinyin until it reaches Learned: unaided correct answers on three separate days across both recognition activities. Character-selection questions hide pinyin until the answer is revealed or checked. A miss or revealed answer brings pronunciation support back. Revealing an answer is still recorded as assistance.</p>
       </>}
-      {pack.readings !== 'pinyin' && <p className="small muted">{`Vocabulary in lessons shows its ${pack.wording.reading} until it reaches Learned: unaided correct answers on three separate days. A miss or revealed answer brings the ${pack.wording.reading} back.`}</p>}
+      {pack.readings !== 'pinyin' && !pack.noReading && <p className="small muted">{`Vocabulary in lessons shows its ${pack.wording.reading} until it reaches Learned: unaided correct answers on three separate days. A miss or revealed answer brings the ${pack.wording.reading} back.`}</p>}
     </section>
     {pack.tones && <ToneColourSettings workspace={workspace} busy={busy} run={run} />}
     <VoiceSettings workspace={workspace} busy={busy} run={run} />

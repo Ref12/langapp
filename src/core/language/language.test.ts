@@ -31,8 +31,8 @@ describe('language packs', () => {
     expect(jaPack.features.games).toBe(false)
   })
 
-  it('lists Chinese, Japanese and Korean as the published Lab apps', () => {
-    expect(labApps().map(app => app.id)).toEqual(['zh', 'ja', 'ko'])
+  it('lists Chinese, Japanese, Korean and Spanish as the published Lab apps', () => {
+    expect(labApps().map(app => app.id)).toEqual(['zh', 'ja', 'ko', 'es'])
     expect(koPack.published).toBe(true)
   })
 

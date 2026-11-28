@@ -136,6 +136,7 @@ const SPEECH_LANGUAGES: Record<SpeechLocale, { name: string; tag: string; warmup
   'zh-Hans': { name: 'Mandarin', tag: 'zh-CN', warmup: '准备好了。' },
   'ja-JP': { name: 'Japanese', tag: 'ja-JP', warmup: '準備ができました。' },
   'ko-KR': { name: 'Korean', tag: 'ko-KR', warmup: '준비되었습니다.' },
+  'es-MX': { name: 'Spanish', tag: 'es-MX', warmup: 'Listo para empezar.' },
 }
 export const speechLanguageName = (locale: SpeechLocale): string => SPEECH_LANGUAGES[locale].name
 
@@ -145,6 +146,7 @@ export function languageMatches(language: string, locale: SpeechLocale) {
   if (locale === 'en-US') return parsed.tag.language === 'en'
   if (locale === 'ja-JP') return parsed.tag.language === 'ja'
   if (locale === 'ko-KR') return parsed.tag.language === 'ko'
+  if (locale === 'es-MX') return parsed.tag.language === 'es'
   if (locale !== 'zh-Hans' || !['zh', 'cmn'].includes(parsed.tag.language)) return false
   // Mandarin is not script-exclusive; unqualified HK/MO Chinese may be Cantonese.
   return parsed.explicitMandarin || !parsed.tag.region || ['CN', 'SG', 'TW'].includes(parsed.tag.region)

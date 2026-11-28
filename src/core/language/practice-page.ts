@@ -36,3 +36,10 @@ export const koPage: PracticePage = {
   modelExercises: false,
   pageDescription: 'A local Korean learning workspace. Learn useful phrases and practice your words.',
 }
+
+/** Spanish: no particles; the sentence words come from the lessons. */
+export const esPage: PracticePage = {
+  functionWords: [],
+  modelExercises: false,
+  pageDescription: 'A local Spanish learning workspace. Learn the words and grammar of CEFR A1 and practice them.',
+}

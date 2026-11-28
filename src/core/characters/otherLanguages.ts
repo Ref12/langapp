@@ -7,7 +7,7 @@ import type { CharacterAsset } from './assets'
 import { makeStrokeGuide } from './geometry'
 import { languageAssetUrl, languageFolder, languageName, type WritingLanguage } from './language'
 
-type Other = Exclude<WritingLanguage, 'zh'>
+type Other = Exclude<WritingLanguage, 'zh' | 'es'>
 interface PageRecord { strokeCount: number; paths: string[]; review?: 'ai-reviewed' }
 
 const variants: Record<Other, string> = { ja: 'japanese-source', ko: 'original-monoline-pilot' }
@@ -57,6 +57,7 @@ function parsePage(input: unknown, language: Other, page: string, index: Map<str
 /** The characters this language has stroke data for (fetches only the small index). */
 export async function loadLanguageCharacters(language: WritingLanguage): Promise<string[]> {
   if (language === 'zh') throw new Error('Chinese characters come from the bundled index.')
+  if (language === 'es') return []
   return [...(await indexFor(language)).keys()]
 }
 

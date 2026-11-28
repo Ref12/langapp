@@ -79,7 +79,7 @@ function exampleBands(catalog: Catalog): Map<string, string> {
     try { const text = renderExample(catalog, example).text; if (!bands.has(text)) bands.set(text, band) } catch { /* an example that cannot be rendered is not offered */ }
   }
   for (const { band, group } of catalog.orderedGroups) for (const example of group.examples) note(example, band)
-  for (const unit of catalog.units.values()) if (unit.kind === 'grammar') note(unit.record.ex, unit.band)
+  for (const unit of catalog.units.values()) if (unit.kind === 'grammar' && unit.record.ex) note(unit.record.ex, unit.band)
   return bands
 }
 

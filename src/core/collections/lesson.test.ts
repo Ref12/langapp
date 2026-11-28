@@ -45,7 +45,7 @@ afterEach(() => vi.restoreAllMocks())
 async function grammarLine() {
   const catalog = await loadCatalog()
   for (const unit of catalog.units.values()) {
-    if (unit.kind !== 'grammar' || !('segments' in unit.record.ex)) continue
+    if (unit.kind !== 'grammar' || !unit.record.ex || !('segments' in unit.record.ex)) continue
     const text = renderExample(catalog, unit.record.ex).text
     const found = findCatalogUnits([text], catalog)
     if (found.some(item => item.kind === 'grammar') && found.filter(item => item.kind === 'vocabulary').length >= 2) return text

@@ -115,6 +115,7 @@ function parseChunk(input: unknown, page: string): Map<string, CharacterAsset> {
 /** Fetches only the requested Unicode page; failed requests can be retried. */
 export async function loadCharacterAsset(character: string, language: WritingLanguage = defaultWritingLanguage): Promise<CharacterAsset> {
   // Japanese and Korean have their own data, indexes and pages. A miss there is a miss: never answer with Chinese strokes.
+  if (language === 'es') throw new Error('Spanish has no writing guides.')
   if (language !== 'zh') return (await import('./otherLanguages')).loadOtherCharacterAsset(character, language)
   if (!summaries.has(character)) throw new Error(`No ${languageName.zh} writing guide is available for ${JSON.stringify(character)}.`)
   const page = pageFor(character)

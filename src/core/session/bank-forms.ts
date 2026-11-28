@@ -77,7 +77,8 @@ function spelledAccepted(context: FormContext, phrase: BankPhrase, accepted: rea
 /** Translate, in either direction. The phrase is the model answer; other bank phrases with its words and meaning count as alternatives. */
 export function buildTranslate(slot: Slot, form: 'translate-zh-en' | 'translate-en-zh', phrase: BankPhrase, context: FormContext, unknown?: Flagged): TextItem {
   const zhToEn = form === 'translate-zh-en'
-  const accepted = zhToEn ? acceptedEnglish(phrase, context.bank, context.extraAcceptedEnglish?.(phrase)) : acceptedAnswers(phrase, context.bank, context.extraAccepted?.(phrase))
+  // the course's own alternatives (Spanish alt_en; tú and usted where "you" does not decide) join the dataset's
+  const accepted = zhToEn ? acceptedEnglish(phrase, context.bank, [...(context.extraAcceptedEnglish?.(phrase) ?? []), ...(phrase.alt ?? [])]) : acceptedAnswers(phrase, context.bank, [...(context.extraAccepted?.(phrase) ?? []), ...(phrase.accepts ?? [])])
   const spelled = zhToEn ? undefined : spelledAccepted(context, phrase, accepted)
   // words the dataset marks optional, and the leading words the pack lets a sentence typed from English leave out (Korean 저는)
   const optional = [...(context.extraOptional?.(phrase) ?? []), ...(zhToEn || !spelled?.[0] ? [] : getPack().optionalWords?.(spelled[0]) ?? [])]

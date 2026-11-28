@@ -317,7 +317,7 @@ function ExercisePlayer({ catalog, session, attempt: persistedAttempt, workspace
     <div className="practice-question-content">
       <h2 ref={title} tabIndex={-1}>{exercise.type === 'choice' ? exercise.direction === 'zh-to-en' ? 'What does this mean?' : `Which ${getPack().wording.language} matches?` : exercise.type === 'match' ? 'Match the pairs: tap one, then its partner.' : 'Arrange the tiles to translate this.'}</h2>
       <div className="button-row practice-tools">
-        {!(exercise.type === 'match' && exercise.mode === 'zh-py') && <button type="button" className="button secondary snippet-button" aria-pressed={pinyin} onClick={() => setPinyin(!pinyin)}>{pinyin ? `Hide ${getPack().wording.reading}` : `Show ${getPack().wording.reading}`}</button>}
+        {!getPack().noReading && !(exercise.type === 'match' && exercise.mode === 'zh-py') && <button type="button" className="button secondary snippet-button" aria-pressed={pinyin} onClick={() => setPinyin(!pinyin)}>{pinyin ? `Hide ${getPack().wording.reading}` : `Show ${getPack().wording.reading}`}</button>}
         {(exercise.type === 'tiles' || (exercise.type === 'match' && exercise.mode !== 'py-en')) && <button type="button" className="button secondary snippet-button" aria-pressed={tileSpeech} disabled={busy}
           onClick={() => { if (tileSpeech) stopBrowserSpeech(); void run(() => savePreferences({ tileAutoSpeak: !tileSpeech })) }}>{tileSpeech ? 'Mute tiles' : 'Speak tiles'}</button>}
         {hasPrompt && <button type="button" className="button secondary snippet-button" aria-pressed={promptSpeech} disabled={busy}

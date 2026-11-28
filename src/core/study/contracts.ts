@@ -197,7 +197,7 @@ export function isSourceRef(ref: string): boolean {
 
 /** `sentence:<band>-<id>`, `ja:s:<band>-<id>`, `ko:s:<band>-<id>`: a shipped phrase of the bank, practised as an item of its own (core/phrases/sentence-ref.ts). */
 export function isSentenceRef(ref: string): boolean {
-  return /^(?:sentence:|(?:ja|ko):s:)/.test(ref)
+  return /^(?:sentence:|(?:ja|ko|es):s:)/.test(ref)
 }
 
 export function isPhraseRef(ref: string): boolean {

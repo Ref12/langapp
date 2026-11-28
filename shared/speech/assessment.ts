@@ -1,6 +1,6 @@
 import { alignAssessmentWords } from './alignment'
 
-export type SpeechLocale = 'en-US' | 'zh-CN' | 'ja-JP' | 'ko-KR'
+export type SpeechLocale = 'en-US' | 'zh-CN' | 'ja-JP' | 'ko-KR' | 'es-MX'
 export interface AssessmentWord {
   text: string
   accuracy?: number

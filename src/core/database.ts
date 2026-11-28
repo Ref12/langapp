@@ -181,7 +181,7 @@ export async function initializeWorkspace(): Promise<void> {
     if (!await db.preferences.get('workspace')) {
       await db.preferences.add({
         id: 'workspace', language: LANGUAGE, name: 'Your workspace',
-        theme: 'dark', pinyin: true, readingMode: 'weave', sidebarCollapsed: false,
+        theme: 'dark', pinyin: !getPack().noReading, readingMode: 'weave', sidebarCollapsed: false,
       })
     }
   })

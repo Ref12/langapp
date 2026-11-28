@@ -38,7 +38,7 @@ export function shippedPhrases(band: string): Promise<Record<string, BankPhrase[
         const entry: BankPhrase = {
           id: phrase.id, zh: phrase.zh, py: phrase.py, en: phrase.en, words: phrase.words.map(word => `vocabulary:${word}`),
           ...(phrase.grammar?.length ? { grammar: phrase.grammar.map(label => `grammar:${label}`) } : {}), source: phrase.source, ...(phrase.ref ? { ref: phrase.ref } : {}), checked: phrase.checked,
-          ...(phrase.lookahead !== undefined ? { lookahead: phrase.lookahead } : {}), ...(phrase.readyAt !== undefined ? { readyAt: phrase.readyAt } : {}), ...(phrase.tokens ? { tokens: phrase.tokens } : {}), ...(phrase.impliedSubject ? { impliedSubject: true } : {}),
+          ...(phrase.lookahead !== undefined ? { lookahead: phrase.lookahead } : {}), ...(phrase.readyAt !== undefined ? { readyAt: phrase.readyAt } : {}), ...(phrase.tokens ? { tokens: phrase.tokens } : {}), ...(phrase.alt?.length ? { alt: phrase.alt } : {}), ...(phrase.accepts?.length ? { accepts: phrase.accepts } : {}), ...(phrase.impliedSubject ? { impliedSubject: true } : {}),
         }
         for (const word of entry.words) (byWord[word] ??= []).push(entry)
       }
@@ -54,7 +54,7 @@ export function catalogBankPhrases(catalog: Catalog, ref: string): BankPhrase[] 
   const seen = new Set<string>()
   return catalogExamples(catalog, ref).filter(example => example.translation.trim() && syllableCount(example.text) <= MAX_PHRASE_SYLLABLES && !seen.has(example.text) && !!seen.add(example.text))
     .map((example, at) => ({ at, example })).sort((a, b) => syllableCount(a.example.text) - syllableCount(b.example.text) || a.at - b.at)
-    .map(({ example }) => ({ zh: example.text, py: example.pinyin, en: example.translation.trim(), words: [...new Set(example.words)], ...(example.grammar.length ? { grammar: example.grammar } : {}), source: 'catalog' as const, checked: true, tokens: example.tokens }))
+    .map(({ example }) => ({ zh: example.text, py: example.pinyin, en: example.translation.trim(), words: [...new Set(example.words)], ...(example.grammar.length ? { grammar: example.grammar } : {}), source: 'catalog' as const, checked: true, tokens: example.tokens, ...(example.alt?.length ? { alt: example.alt } : {}), ...(example.accepts?.length ? { accepts: example.accepts } : {}) }))
 }
 
 /** What a learner's own words are as forms: the vocabulary in `allowed`, with the function characters every sentence may use. */

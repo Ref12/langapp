@@ -19,7 +19,7 @@ export function authoredExamples(catalog: Catalog): MeasuredExample[] {
     byText.set(text, entry)
   }
   for (const { group } of catalog.orderedGroups) for (const example of group.examples) add(example)
-  for (const unit of catalog.units.values()) if (unit.kind === 'grammar') add(unit.record.ex)
+  for (const unit of catalog.units.values()) if (unit.kind === 'grammar' && unit.record.ex) add(unit.record.ex)
   return [...byText.values()]
 }
 
