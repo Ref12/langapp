@@ -1,0 +1,2812 @@
+{
+ "es.a1.m01.u01": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "¿Hola? is unnatural as a response; should be a greeting",
+    "fix_es": "—¡Buenas tardes! / ¡Buenas tardes!",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u02": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "EN: 'Good night' is incorrect for 'buenas noches' at greeting time",
+    "fix_en": "Good evening. See you later.",
+    "fix_alt_en": [
+     "Good afternoon. See you later."
+    ],
+    "fix_es": null,
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "¿Hasta luego? as question is unnatural; statement expected",
+    "fix_es": "¡Hola, Sofía! Buenos días. ¡Hasta luego! / ¡Hasta luego!",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "Missing comma; should be 'Buenas noches, adiós.' or separate sentences",
+    "fix_es": "Buenas noches. Adiós.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m01.u03": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Unnatural: 'Bien, y muy bien' contradicts logic; 'y' doesn't sensibly connect these.",
+    "fix_es": "Bien, muy bien. ¡Adiós!",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "Unnatural: mixing response 'Muy bien' with greeting 'y buenas tardes' illogically.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u04": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Regular used as response; should be adverb (regularmente) or adjective (estoy regular)",
+    "fix_es": "Estoy regular, gracias.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m01.u05": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "De nada doesn't respond to Perdón/Con permiso; illogical exchange",
+    "fix_es": "— Perdón. Con permiso. / — Claro, Pablo.",
+    "fix_en": "— Sorry. Excuse me. / — Of course, Pablo.",
+    "fix_alt_en": [
+     "— Pardon. Excuse me. / — Of course, Pablo."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m01.u06": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Exchange illogical: 'De nada' (You're welcome) doesn't answer an apology",
+    "fix_es": "—Perdón, lo siento. / —No, no. Está bien.",
+    "fix_en": "—Excuse me, I'm sorry. / —No, no. It's okay.",
+    "fix_alt_en": [
+     "—Pardon, I'm sorry. / —No, no. That's alright."
+    ],
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "Unnatural opening; 'También, gracias' doesn't work as standalone response",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 7,
+    "issue": "Awkward; needs context. If greeting María, should be '¿Qué tal, María?'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u07": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Grammatically incorrect; 'regular' is not an adjective that works here",
+    "fix_es": "¿Tú y yo somos amigos? / ¿Tú eres regular?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Nosotros somos Carmen y Pablo is illogical; two people cannot be two different people.",
+    "fix_es": "Sí, somos Carmen y Pablo.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Yo soy Diego. Nosotros somos Pablo y Ana is contradictory; Diego cannot be both Diego and two other people.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u09": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Spanish: 'Yo soy bien' is incorrect; should be 'Estoy bien'",
+    "fix_es": "Yo estoy bien, gracias. Adiós, hasta luego.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "Spanish: 'Yo bien' is incomplete; should be 'Estoy bien' or 'Yo estoy bien'",
+    "fix_es": "¿Cómo está usted? / Estoy bien, gracias. ¿Y usted?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m01.u10": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Gender mismatch: 'Encantado' (male) but speaker addressing 'señora' (female)",
+    "fix_es": "Buenos días, señora. Encantada. / Igualmente, señor.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m01.u11": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Unnatural English; 'and you?' needs subject pronoun",
+    "fix_es": null,
+    "fix_en": "What's your name? / My name is Laura, and you? → ...and you?/what about you?",
+    "fix_alt_en": [
+     "What's your name? / I'm Laura, what about you?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "Illogical: asking Laura 'what's your name?' when already named Laura",
+    "fix_es": "Laura, ¿cómo te llamas? → ¿Cómo te llamas?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m01.u12": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Responding 'Sí, mucho gusto' to a greeting is unnatural",
+    "fix_es": "Mucho gusto. Bienvenida.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "'Muchos saludos' is not a natural greeting/farewell phrase",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "'¿Y ustedes?' needs clarification; should ask 'gusto' or repeat 'mucho gusto'",
+    "fix_es": "Ustedes son Ana y Luis. Mucho gusto. ¿Y ustedes, mucho gusto?",
+    "fix_en": "You are Ana and Luis. Nice to meet you. And you all, nice to meet you?",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u01": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "English translation adds 'señor' not in Spanish or context",
+    "fix_en": "Where are you from? / I'm from Guadalajara.",
+    "fix_alt_en": [
+     "Where are you from? / I am from Guadalajara."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u02": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "¿Y ustedes? is not a complete sentence; needs verb",
+    "fix_es": "Los nombres son José y Diego. ¿Y ustedes, cómo se llaman?",
+    "fix_en": "The names are José and Diego. And you all, what are your names?",
+    "fix_alt_en": [
+     "The names are Jose and Diego. How about you all—what are your names?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "ALT 'The miss and the sir' is unnatural English",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "The young lady and the gentleman are from Mexico."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u03": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Person cannot be from two countries simultaneously; illogical response.",
+    "fix_es": "¿Es usted de Perú? / Sí, soy de Perú.",
+    "fix_en": "Are you from Peru? / Yes, I'm from Peru.",
+    "fix_alt_en": [
+     "Are you from Peru? / Yes, I am from Peru."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u04": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Señora addressing one person, but ustedes is plural",
+    "fix_es": "Señora, ¿usted es profesora?",
+    "fix_en": "Ma'am, are you a teacher?",
+    "fix_alt_en": [
+     "Ma'am, are you a professor?"
+    ]
+   }
+  ]
+ },
+ "es.a1.m02.u05": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Redundant tú; already indicated by verb conjugation",
+    "fix_es": "¿Cómo estás? / Bien, gracias. ¿Y tú?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u06": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Exchange logic error: 'americano' means from the US in Spanish, so both Q and A say the same thing",
+    "fix_es": null,
+    "fix_en": "Are you American (from the US)? / No, I'm Mexican.",
+    "fix_alt_en": [
+     "Are you from the US? / No, I'm Mexican."
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "'You all are from the US' is awkward; 'americano' already means from the US",
+    "fix_es": null,
+    "fix_en": "You all are American and they are Mexican.",
+    "fix_alt_en": [
+     "You're all American and they're Mexican.",
+     "You all are from the US and they are Mexican."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u07": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Article 'un' incorrect with feminine noun 'idioma'",
+    "fix_es": "El español es un idioma.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "'español mexicano' is not standard; 'español de México' or just 'español' is natural",
+    "fix_es": "Hablo inglés y también hablo español.",
+    "fix_en": "I speak English and I also speak Spanish.",
+    "fix_alt_en": [
+     "I speak English and also speak Spanish."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u08": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Negation not taught yet at A1 beginner level",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m02.u09": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "vive uses present tense not yet taught at A1.m02.u09",
+    "fix_es": "Sofía es argentina y está en Guadalajara.",
+    "fix_en": "Sofía is Argentine and is in Guadalajara.",
+    "fix_alt_en": [
+     "Sofia is Argentinian and is in Guadalajara."
+    ],
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "habla uses present tense not yet taught at A1.m02.u09",
+    "fix_es": "Carlos es cubano. Él es de España y de los Estados Unidos.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m02.u10": {
+  "flags": [],
+  "error": "Extra data: line 11 column 1 (char 223)"
+ },
+ "es.a1.m02.u11": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Primary translation should use 'language' not 'tongue'",
+    "fix_en": "The teacher's language is English.",
+    "fix_alt_en": [
+     "The female teacher's language is English."
+    ],
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "Missing punctuation: needs period or slash between sentences",
+    "fix_es": "¿Usted es italiano? / No, yo soy alemán.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m02.u12": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Using tú with Pedro but then asking his name (illogical)",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 10,
+    "issue": "Word order: 'eres tú' is awkward; should be 'eres' or 'tú eres'",
+    "fix_es": "Disculpa, ¿tú eres doña Elena? / Sí, soy yo.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u01": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Exchange context unclear; 'No, nosotros no' is awkward phrasing",
+    "fix_es": "Carlos y Ana, ¿ustedes son profesores? / No, nosotros somos estudiantes.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u02": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Unnatural: 'number' cannot be multiple numbers. Likely means 'phone number'.",
+    "fix_es": "El número de teléfono de Ana es el cuatro, el cinco, el seis, el siete y el ocho.",
+    "fix_en": "Ana's phone number is four, five, six, seven, and eight.",
+    "fix_alt_en": [
+     "Ana's telephone number is four, five, six, seven and eight."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u03": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Math error: 5 + 7 = 12 is incorrect (should be 12)",
+    "fix_es": "Cinco y siete son doce.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m03.u04": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Unnatural phrasing; native speakers say 'Carlos tiene ocho años'",
+    "fix_es": "Carlos tiene ocho años. Ana tiene seis años.",
+    "fix_en": "Carlos is eight years old. Ana is six years old.",
+    "fix_alt_en": [
+     "Carlos is eight. Ana is six."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u05": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "English translation incomplete; missing second clause",
+    "fix_en": "Is she seventeen? Yes, and he is sixteen.",
+    "fix_alt_en": [
+     "Is she seventeen years old? Yes, and he is sixteen years old."
+    ]
+   }
+  ]
+ },
+ "es.a1.m03.u06": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Gender agreement error: 'veintiuno' should be 'veintiuna' with feminine 'amigos'",
+    "fix_es": "Nosotros tenemos veintiuna amigas extranjeras.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Exchange structure incomplete: second speaker should respond but adds 'Y tú?' which breaks turn-taking",
+    "fix_es": "¿Cuántos años tienes? / Tengo diecinueve años.",
+    "fix_en": "How old are you? / I'm nineteen years old.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u07": {
+  "flags": []
+ },
+ "es.a1.m03.u08": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "ciento used instead of cien before noun",
+    "fix_es": "Señora, ¿tiene usted cien estudiantes?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u09": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "¿Cómo se escribe? doesn't fit context of spelling numbers in a sequence",
+    "fix_es": "¿Cómo se dice? ¿Uno, dos, tres?",
+    "fix_en": "How do you say it? One, two, three?",
+    "fix_alt_en": [
+     "What do you call it? One, two, three?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "'y son cuatro' is unnatural; should use 'es' for single result",
+    "fix_es": "Yo sumo dos y dos y es cuatro.",
+    "fix_en": "I add two and two and it is four.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "'y son dos' is unnatural; should use 'es' for single result",
+    "fix_es": "Nosotros restamos tres menos uno y es dos.",
+    "fix_en": "We subtract three minus one and it is two.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "'y son cinco' is unnatural; should use 'es' for single result",
+    "fix_es": "Sumo dos y tres, y es cinco.",
+    "fix_en": "I add two and three, and it is five.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u10": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "¿Es nada? is unnatural; nada used as predicate doesn't work this way",
+    "fix_es": "¿Es poco? or ¿No habla mucho?",
+    "fix_en": "Is it little? or You don't speak much.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "ALT translation 'you all have not much' is ungrammatical English",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "We have too much and you all don't have much."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u11": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Grammar: 'punto es bastante bien' should be 'bastante bueno' (adjective agreement)",
+    "fix_es": "El punto es bastante bueno.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "Grammar: 'bastante poco' incorrect; should be 'poca' (feminine agreement with 'mitad')",
+    "fix_es": "La mitad es bastante poca.",
+    "fix_en": "The half is quite small/little.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m03.u12": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Exchange doesn't make logical sense. Second speaker repeats a question instead of answering.",
+    "fix_es": "Nosotros hablamos de la cantidad total. / Es mucho.",
+    "fix_en": "We talk about the total amount. / It's a lot.",
+    "fix_alt_en": [
+     "We are talking about the total amount. / It's a lot."
+    ],
+    "drop": false
+   },
+   {
+    "i": 4,
+    "issue": "Second sentence is a question, not a response. Exchange is illogical.",
+    "fix_es": "¿Cuánto es todo? / El total y la cantidad es mucho.",
+    "fix_en": "How much is everything? / The total and the amount is a lot.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u01": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "English translation inconsistent with Spanish (su = your formal, not her/his)",
+    "fix_es": null,
+    "fix_en": "What is your teacher's name? / Your teacher is Mrs. Laura.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Spanish awkward; 'mi número es el cero' needs context (phone digit? ID?)",
+    "fix_es": "No, es mi número.",
+    "fix_en": "No, it's my number.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u02": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "English alt translation is too literal; 'have years' is unnatural",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "How old is your father? / My father is fifty years old."
+    ]
+   }
+  ]
+ },
+ "es.a1.m04.u03": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "English alt inconsistent: 'two children and one daughter' illogical",
+    "fix_en": null,
+    "fix_alt_en": [
+     "How many kids do you all have? / We have two sons and one daughter."
+    ],
+    "fix_es": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u04": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Spanish grammar error: 'es muy bien' incorrect; should be 'es muy buena' or similar",
+    "fix_es": "La gente de México es muy buena.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u05": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "niño not in known vocabulary for this unit",
+    "fix_es": "La niña tiene ocho años y el bebé tiene diez.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "ALT translation 'baby girl' changes meaning; should be 'baby and a girl'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "We have a baby and a little girl."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u06": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "ALT translation is identical to main translation",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 3,
+    "issue": "English uses awkward 'have eight years' phrasing; ALT 'is ten' doesn't match Spanish",
+    "fix_en": "Does your nephew have eight years? / No, he has ten years.",
+    "fix_alt_en": [
+     "Is your nephew eight years old? / No, he's ten."
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Main EN awkward; ALT is better fit for Spanish but main should improve",
+    "fix_en": "Our grandmother is seventy years old.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u07": {
+  "flags": []
+ },
+ "es.a1.m04.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Uses 'tenemos' (have), not taught yet in this unit",
+    "fix_es": "Nuestro abuelo es mayor y nuestra abuela es joven.",
+    "fix_en": "Our grandfather is older and our grandmother is young.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m04.u09": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "ALT EN: 'Her girlfriend' is incorrect; should be 'His girlfriend'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "My brother has a girlfriend. His girlfriend is from Puebla."
+    ]
+   },
+   {
+    "i": 3,
+    "issue": "Spanish: 'muy bien' is incorrect; should be 'muy buenos/buena'",
+    "fix_es": "Ana y Luis son novios. Son una pareja muy buena.",
+    "fix_en": null,
+    "fix_alt_en": null
+   },
+   {
+    "i": 8,
+    "issue": "ALT EN: 'bride' is incorrect; novia means girlfriend here, not bride",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "My sister is Pablo's girlfriend."
+    ]
+   },
+   {
+    "i": 9,
+    "issue": "ALT EN: 'groom' is incorrect; novio means boyfriend here, not groom",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Do you have a boyfriend, miss?"
+    ]
+   },
+   {
+    "i": 10,
+    "issue": "ALT EN: 'partners' is misleading; pareja here means couple, not business partners",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "We are a couple. / That's great!"
+    ]
+   }
+  ]
+ },
+ "es.a1.m04.u10": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Spanish unnatural; should be 'muy buena' not 'muy bien'",
+    "fix_es": "Mi suegra es una persona muy buena.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u01": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "vivimos not taught; use tenemos instead",
+    "fix_es": "Nosotros tenemos una casa grande y nueva en Monterrey.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u02": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "palabra 'grande' no enseñada en esta unidad",
+    "fix_es": "El señor tiene una puerta bonita en su casa.",
+    "fix_en": "The man has a pretty door in his house.",
+    "fix_alt_en": [
+     "The gentleman has a nice door in his house."
+    ],
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "exclamación con 'Qué' + adjetivo requiere inversión; estructura no es natural en A1",
+    "fix_es": "¡La puerta de tu casa es muy bonita!",
+    "fix_en": "The door of your house is very pretty!",
+    "fix_alt_en": [
+     "Your house door is very nice!"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u03": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Ana doesn't speak English because she is from Mexico is illogical",
+    "fix_en": "Ana doesn't speak English because she is from Mexico. (Note: logically odd but grammatically acceptable)",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "vivimos (live) not taught yet; only present tense of regular -ar,-er,-ir and estar+gerund",
+    "fix_es": "Somos de Oaxaca, pero estamos en México.",
+    "fix_en": "We're from Oaxaca, but we are in Mexico.",
+    "fix_alt_en": [
+     "We are from Oaxaca, but we are in Mexico."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u04": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "enojado typically requires estar, not ser for emotional states",
+    "fix_es": "Mi padre está muy enojado.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "Plural of feliz is felices, not feliz",
+    "fix_es": "Nosotros somos muy felices y ustedes son muy contentos.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u05": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "¡otro! doesn't make sense as an interjection here; unclear what 'Wait, another one!' means in context.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m05.u06": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Adjectives of emotion/state use estar, not ser",
+    "fix_es": "¡Hola! ¿Tú estás asustado? / No, no estoy asustado.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 2,
+    "issue": "Adjectives of emotion/state use estar, not ser",
+    "fix_es": "Nosotros estamos emocionados porque la familia es grande.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 3,
+    "issue": "Adjectives of emotion/state use estar, not ser",
+    "fix_es": "¿Usted está sorprendido? / Sí, estoy sorprendido.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u07": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Gender mismatch: 'colores' is masculine plural but 'blanco' should be 'blancos'",
+    "fix_es": "Los colores de mi casa son blancos y negros.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m05.u08": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Uses 'te gusta' (indirect object), not taught yet at A1",
+    "fix_es": "¿Cuál es tu color favorito, rosa o morado?",
+    "fix_en": "What is your favorite color, pink or purple?",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u01": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Second question awkwardly repeats subject; should use pronoun",
+    "fix_es": "¿Dónde están ustedes? ¿Están aquí?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u02": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Illogical: asks if teacher is in front, then asks if he's behind",
+    "fix_es": "Señor, el profesor está delante, ¿no está aquí?",
+    "fix_en": "Sir, the teacher is in front, isn't he here?",
+    "fix_alt_en": [
+     "Sir, the teacher is ahead, isn't he here?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u03": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Inconsistent use of cuarto vs habitación; suggests different meanings",
+    "fix_es": "No hay habitación aquí, pero hay dos habitaciones.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u04": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Uses 'vive' (preterite-like past); only present tense taught",
+    "fix_es": "Ese chico es mi vecino y vive en aquella casa roja.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m06.u05": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Illogical: a house cannot be between a room and kitchen.",
+    "fix_es": "La sala está entre la cocina y el dormitorio.",
+    "fix_en": "The living room is between the kitchen and the bedroom.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "Present tense 'hablamos' but should use gerund form 'estamos hablando'.",
+    "fix_es": "Estamos hablando sobre la familia.",
+    "fix_en": "We are talking about the family.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u06": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "\"junto de\" is incorrect; use \"junto a\" or \"al lado de\"",
+    "fix_es": "El comedor está aquí, junto a la cocina.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "\"junto de\" is incorrect; use \"junto a\" or \"al lado de\"",
+    "fix_es": "Sí, está enfrente, junto a la sala.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u07": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "escalera = staircase, not ladder (escalera de mano = ladder)",
+    "fix_es": null,
+    "fix_en": "Where is the staircase?",
+    "fix_alt_en": [
+     "Where is the staircase? / The staircase is in front of the wall."
+    ],
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "ALT EN: 'ladder' is wrong; escalera is staircase, not ladder",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Where is the staircase? / The staircase is in front of the door."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u08": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "ALT translation contradicts ES (says 'sofa' twice, ES says 'armchair' and 'sofa')",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "The armchair is near the window and the sofa is far from the door."
+    ]
+   }
+  ]
+ },
+ "es.a1.m06.u09": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "English: 'watch' and 'clock' are mixed; reloj primarily means 'clock' in this context",
+    "fix_es": null,
+    "fix_en": "Where is the clock? / The clock is in the living room.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "English: inconsistent translation of reloj (watch vs clock); should be consistent",
+    "fix_es": null,
+    "fix_en": "Do you have a clock? / Yes, I have a new clock.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m06.u10": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Spanish uses 'lámpara' but sentence shows 'lampara' (missing accent)",
+    "fix_es": "¿Dónde está la lámpara? / La lámpara está sobre el estante.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m07.u01": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Uses 'el martes' (habitual action); beginner level teaches day names in present, not temporal expressions",
+    "fix_es": "¿Ustedes hablan inglés hoy?",
+    "fix_en": "Do you all speak English today?",
+    "fix_alt_en": [
+     "Do you speak English today?"
+    ]
+   },
+   {
+    "i": 6,
+    "issue": "Questions if 'today' differs in Mexico; confusing/illogical premise for A1",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m07.u02": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "\"somos familia\" unnatural; should use \"estamos\"",
+    "fix_es": "El sábado y el domingo estamos en familia en casa.",
+    "fix_en": "On Saturday and Sunday we are together as a family at home.",
+    "fix_alt_en": [
+     "On Saturday and Sunday we're at home as a family."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m07.u03": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Ayer is past; needs past tense not taught yet",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 9,
+    "issue": "Ayer is past; needs past tense not taught yet",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m07.u04": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Unnatural English; should use standard time-telling format",
+    "fix_es": null,
+    "fix_en": "It's three forty.",
+    "fix_alt_en": [
+     "It is 3:40.",
+     "It's 3:40."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m07.u05": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Using tú 'estás' but context suggests formal register (señora implied)",
+    "fix_es": "¿Está bien? Ya es tarde.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "'no hablo' uses present tense with negation; at A1 may need clarification but grammatically acceptable. However, phrasing is awkward for A1.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m07.u06": {
+  "flags": []
+ },
+ "es.a1.m07.u07": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "English uses future 'we'll talk' but Spanish present tense only taught",
+    "fix_en": "We talk tomorrow, okay?",
+    "fix_alt_en": [
+     "We're talking tomorrow, right?"
+    ]
+   },
+   {
+    "i": 4,
+    "issue": "English uses future 'we'll talk' and 'I'll be' but only present tense taught",
+    "fix_en": "We talk later, and I am home soon.",
+    "fix_alt_en": [
+     "We talk later, and soon I'm home."
+    ]
+   }
+  ]
+ },
+ "es.a1.m07.u08": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Tense mismatch: 'anoche' requires past, but only present taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "Tense mismatch: 'anoche' requires past, but only present taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m07.u09": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Gender agreement: temperatura is feminine, needs 'es buena'",
+    "fix_es": "La temperatura es buena hoy.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Verb 'tienes' not taught yet; only present of ser/estar and ir a + infinitive allowed",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m07.u10": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Spanish uses definite articles before seasons; English should not",
+    "fix_es": null,
+    "fix_en": "Summer, winter, spring and autumn are nice.",
+    "fix_alt_en": [
+     "Summer, winter, spring and fall are pretty."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m07.u11": {
+  "flags": []
+ },
+ "es.a1.m07.u12": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "Monday cannot be rainy/sunny; weather adjectives apply to days incorrectly",
+    "fix_es": "¿El lunes llueve en México? No, es un día soleado.",
+    "fix_en": "Does it rain on Monday in Mexico? No, it's a sunny day.",
+    "fix_alt_en": [
+     "Does it rain on Mondays in Mexico? No, it is a sunny day."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u01": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Illogical sequence: bathing before getting up is unnatural",
+    "fix_es": "Sí, yo me levanto y luego me baño.",
+    "fix_en": "Yes, I get up and then I take a bath.",
+    "fix_alt_en": [
+     "Yes, I get up and then I bathe."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u02": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "luego is not taught; should use temporal expression from known vocab",
+    "fix_es": "Señora, ¿usted cena ahora?",
+    "fix_en": "Ma'am, are you having dinner now?",
+    "fix_alt_en": [
+     "Ma'am, do you have dinner now?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u03": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "todavía no with present tense is incorrect; use aún no",
+    "fix_es": "¿Usted ya desayuna? Yo aún no desayuno.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "reflexive verbs (levantarse) not yet taught at A1 Unit 3",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m08.u04": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Exchange doesn't make sense. 'I arrive today' is odd response to greeting.",
+    "fix_es": "Buenas tardes, señora. ¿Cómo está usted? / Muy bien, gracias. ¿Y usted?",
+    "fix_en": "Good afternoon, ma'am. How are you? / Very well, thank you. And you?",
+    "fix_alt_en": [
+     "Good afternoon, ma'am. How are you? / Very well, thanks. And yourself?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u05": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Antes + present tense is unnatural; should use past or rephrase for A1",
+    "fix_es": "Primero estudiamos y después trabajamos.",
+    "fix_en": "First we study and afterward we work.",
+    "fix_alt_en": [
+     "First we study and later we work."
+    ],
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "\"El sol es diario\" is not natural Spanish; use \"Hay sol cada día\"",
+    "fix_es": "Hay sol cada día aquí, pero no hay lluvia cada día.",
+    "fix_en": "There is sun every day here, but there is no rain every day.",
+    "fix_alt_en": [
+     "The sun appears every day here, but rain does not."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u06": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Past tense 'pasado' used with present tense verb 'trabajo'; needs present tense context or removal of 'pasado'",
+    "fix_es": "El mes pasado trabajaba mucho. OR Este mes yo trabajo mucho.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 6,
+    "issue": "'El saludo' (the greeting) with 'mensual' is odd; unclear/unnatural context",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m08.u07": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Present tense 'nace' incorrect for past birth. Should use 'nació'.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 4,
+    "issue": "Present tense 'nace' incorrect for past birth. Should use 'nació'.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 6,
+    "issue": "Present tense 'se casan' awkward; 'están casándose' or 'se están casando' better, but those require gerund not yet taught.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "Present tense 'nace' incorrect for past birth. Should use 'nació'.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 9,
+    "issue": "Missing question mark and intonation; reads as statement. Should be: '¿Tú te llamas Ana y tu hermana se llama Laura?'",
+    "fix_es": "¿Tú te llamas Ana y tu hermana se llama Laura?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m08.u08": {
+  "flags": []
+ },
+ "es.a1.m09.u01": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "¡Salud! means 'Cheers!' not 'Bless you!' (that's for sneezing)",
+    "fix_en": "Sir, cheers! Is your coffee good?",
+    "fix_alt_en": [
+     "Sir, cheers! Is your coffee fine?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u02": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "English 'have' is ambiguous; should be 'drink' to match Spanish",
+    "fix_es": null,
+    "fix_en": "We drink coffee and bread.",
+    "fix_alt_en": [
+     "We drink coffee and eat bread."
+    ],
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "English 'take' is unnatural; should be 'drink' for beverage context",
+    "fix_es": null,
+    "fix_en": "Do you drink coffee or juice? / I drink coffee, thank you.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u03": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "ALT 1: 'I'll have' is future, only present tense taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "No thanks, I have tea."
+    ]
+   },
+   {
+    "i": 4,
+    "issue": "ALT: 'I'll have' is future, only present tense taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Do you drink soda or juice? / I drink a soda, please."
+    ]
+   },
+   {
+    "i": 7,
+    "issue": "'tomar sal' is not idiomatic; should use 'poner' but not taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m09.u04": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Word order unnatural; 'sal' not taught yet",
+    "fix_es": "Mi mamá cocina pollo con azúcar.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u05": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "\"mañana\" (tomorrow) not taught yet; use present tense only",
+    "fix_es": "¿Ustedes comen res hoy? / No, hoy comemos pescado.",
+    "fix_en": "Do you all eat beef today? / No, today we eat fish.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "\"estar\" + location not standard; use \"está\" only if taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 10,
+    "issue": "Inconsistent articles: \"El maíz\" but \"el tomate\" (both need article)",
+    "fix_es": "El maíz es amarillo y el tomate es rojo.",
+    "fix_en": "The corn is yellow and the tomato is red.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u06": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Informal tú with formal 'usted' context unclear; verb conjugation correct but sentence needs context",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Chile means 'chili pepper,' not 'very bad'; 'malo' inappropriate descriptor for food",
+    "fix_es": "No me gusta el chile porque es muy picante.",
+    "fix_en": "I don't like chili pepper because it is very spicy.",
+    "fix_alt_en": [
+     "I don't like chili because it's very hot."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u07": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Eggs are typically not white; they're brown or white/cream on the outside",
+    "fix_es": "El huevo es marrón y el frijol es negro.",
+    "fix_en": "The egg is brown and the bean is black.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "Singular 'huevo' awkward; native speakers would use plural 'huevos'",
+    "fix_es": "Sí, nosotros comemos tortillas y frijoles. ¡Buen provecho! / Mucho gusto, señor. ¿Usted cocina arroz y huevos?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Incorrect verb conjugation: 'comes' should be 'comes' for tú, but used with usted context",
+    "fix_es": "¿Tú comes la naranja? / Sí, y yo como la manzana.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "English translation: 'lime' should be 'lemon' (limón = lemon, not lime)",
+    "fix_es": null,
+    "fix_en": "The lemon is a fruit. The grape is also a fruit.",
+    "fix_alt_en": [
+     "The lemon is a fruit. The grape is a fruit too."
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "English ALT translation incorrectly translates limón as 'lime' instead of 'lemon'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Do you eat lemon? / No, ma'am, I don't eat lemon."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m09.u09": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Second speaker uses 'me gusta' but doesn't directly answer the question asked",
+    "fix_es": "¿Tú comes plátano y fresa? / Sí, como plátano y fresa.",
+    "fix_en": "Do you eat banana and strawberry? / Yes, I eat banana and strawberry.",
+    "fix_alt_en": [
+     "Do you eat bananas and strawberries? / Yes, I eat bananas and strawberries."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u01": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Semantically odd: check/bill cannot be important or too much in this context",
+    "fix_es": null,
+    "fix_en": null,
+    "drop": true
+   },
+   {
+    "i": 5,
+    "issue": "Illogical: you don't order a check; you ask for it after eating",
+    "fix_es": null,
+    "fix_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "Illogical: 'para mí, la cuenta' doesn't make sense; you ask for the check, not order it for yourself",
+    "fix_es": null,
+    "fix_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m10.u02": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Verb 'tengo' (I have) not taught yet; only present estar/ser taught",
+    "fix_es": "La cuenta está aquí y la comida es muy buena, señora.",
+    "fix_en": "The bill is here and the food is very good, ma'am.",
+    "fix_alt_en": [
+     "The check is here and the food is very good, ma'am."
+    ],
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "Phrase 'comida de la mesa' is unnatural; food doesn't belong 'to the table'",
+    "fix_es": "El restaurante es muy bueno y la comida es muy buena.",
+    "fix_en": "The restaurant is very good and the food is very good.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u03": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "nosotros form not taught at A1 beginner level",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "tú and usted mixed inconsistently; context unclear",
+    "fix_es": "Yo quiero comer una tortilla y él quiere comer arroz.",
+    "fix_en": "I want to eat a tortilla and he wants to eat rice.",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "nosotros form not taught at A1 beginner level",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m10.u04": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "¿y tu cena? is not a complete sentence; needs a verb",
+    "fix_es": "Mi almuerzo es rico, ¿y el tuyo?",
+    "fix_en": "My lunch is tasty, and yours?",
+    "fix_alt_en": [
+     "My lunch is tasty, what about yours?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "Informal tú used without clear friend context; should use usted",
+    "fix_es": "¿Usted tiene la propina?",
+    "fix_en": "Do you have the tip?",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "\"The tip is from you\" is awkward; should be \"The tip is for you\" or \"yours\"",
+    "fix_es": null,
+    "fix_en": "The tip is for you, sir. / Thank you, miss.",
+    "fix_alt_en": [
+     "The tip is yours, sir. / Thank you, miss."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u05": {
+  "flags": []
+ },
+ "es.a1.m10.u06": {
+  "flags": []
+ },
+ "es.a1.m10.u07": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "¿Qué desea usted? uses subjunctive-adjacent phrasing; use ¿Qué quiere?",
+    "fix_es": "¿Qué quiere usted? / Una sopa y una ensalada, por favor.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "Sandwich cannot logically be a dessert (postre); nonsensical sentence.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 8,
+    "issue": "\"come back\" is not the right tense translation; should be \"return\".",
+    "fix_es": null,
+    "fix_en": "We return tomorrow, because on Monday there are tacos.",
+    "fix_alt_en": [
+     "We come back tomorrow, because on Monday there are tacos."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u08": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "English translation uses future tense (I'll), but Spanish is present",
+    "fix_es": null,
+    "fix_en": "I order the soup, please.",
+    "fix_alt_en": [
+     "I ask for the soup, please."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u09": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "English 'I'm not preparing' suggests ongoing action; should use simple present",
+    "fix_es": null,
+    "fix_en": "How nice! I'm not making the food today, I eat at a restaurant.",
+    "fix_alt_en": [
+     "Great! I don't make the food today, I eat in a restaurant."
+    ],
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "'Buen provecho' is not a natural response in this context (not eating now)",
+    "fix_es": null,
+    "fix_en": "Do you all prepare the soup today? / Yes, and we also prepare the dessert. Great!",
+    "fix_alt_en": [
+     "Are you all making the soup today? / Yes, and we also make the dessert. Great!"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m10.u10": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "Tense inconsistency: 'me acuesto' present, but context suggests future",
+    "fix_es": "¡Nos vemos mañana! Yo me voy a acostar tarde hoy.",
+    "fix_en": "See you tomorrow! I'm going to bed late today.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m11.u01": {
+  "flags": []
+ },
+ "es.a1.m11.u02": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "ALT 'I like the sport' is unnatural; 'the' shouldn't be there",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "I like sport. / Me too."
+    ]
+   },
+   {
+    "i": 5,
+    "issue": "ALT 'Yes, I like it' changes meaning; needs object 'el fútbol'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   },
+   {
+    "i": 7,
+    "issue": "ALT 'So do I' doesn't match Spanish 'Yo también' (which is 'Me too')",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "I like the movie. / Me too."
+    ]
+   }
+  ]
+ },
+ "es.a1.m11.u03": {
+  "flags": []
+ },
+ "es.a1.m11.u04": {
+  "flags": []
+ },
+ "es.a1.m11.u05": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Missing definite article before 'radio' in Spanish",
+    "fix_es": "Me gusta el baile y también la música de la radio.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m11.u06": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Should use 'al' (a + el) with jugar; natural phrasing needs 'al tenis'",
+    "fix_es": "¿Tú juegas al tenis?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "Should use 'al' (a + el) with jugar; natural phrasing needs 'al tenis'",
+    "fix_es": "¿Usted juega al tenis los sábados?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "Article 'el' unnecessary; 'nunca pierdo en el juego' is awkward phrasing",
+    "fix_es": "Yo nunca pierdo en el juego.",
+    "fix_en": "I never lose at the game.",
+    "fix_alt_en": [
+     "I never lose in games."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m11.u07": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Present tense with 'hoy' contradicts habitual action meaning",
+    "fix_es": "Nosotros ganamos el partido.",
+    "fix_en": "We win the game.",
+    "fix_alt_en": [
+     "We win the match."
+    ],
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "'ganamos' illogical in response about dancing at party",
+    "fix_es": "¿Ustedes bailan en la fiesta? / Sí, bailamos mucho.",
+    "fix_en": "Do you all dance at the party? / Yes, we dance a lot.",
+    "fix_alt_en": [
+     "Are you all dancing at the party? / Yes, we dance a lot."
+    ],
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "English alt uses continuous; only present simple taught",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "The baby touches the table."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m11.u08": {
+  "flags": []
+ },
+ "es.a1.m12.u01": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Second speaker's response doesn't sensibly answer the first.",
+    "fix_es": null,
+    "fix_en": "Ana is going to her grandmother's house. / That sounds nice!",
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 4,
+    "issue": "Formal context (Señora) but uses tú-form 'van'; should use usted form.",
+    "fix_es": "Señor/Señora, ¿usted va al restaurante?",
+    "fix_en": "Ma'am, are you going to the restaurant?",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m12.u02": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Uses 'vivimos' (present tense of vivir), not taught yet at A1.M12",
+    "fix_es": "El parque está cerca de mi casa. Nosotros estamos en una calle tranquila, cerca de un parque muy grande.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m12.u03": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "camión means bus/truck; context suggests bus for transportation",
+    "fix_es": "¿Tú tomas el metro o el autobús?",
+    "fix_en": "Do you take the subway or the bus?",
+    "fix_alt_en": null
+   },
+   {
+    "i": 4,
+    "issue": "camión (truck) illogical in question about location; should be autobús",
+    "fix_es": "Perdón, señora, ¿dónde está el autobús grande?",
+    "fix_en": "Excuse me, ma'am, where is the big bus?",
+    "fix_alt_en": null
+   },
+   {
+    "i": 6,
+    "issue": "camión (truck) unusual in comparison; should be autobús",
+    "fix_es": "El autobús es nuevo, pero el metro es viejo.",
+    "fix_en": "The bus is new, but the subway is old.",
+    "fix_alt_en": null
+   }
+  ]
+ },
+ "es.a1.m12.u04": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "trabaja uses present tense not yet taught in this unit",
+    "fix_es": "Mi amigo tiene un taxi y va al trabajo cada día.",
+    "fix_en": "My friend has a taxi and goes to work every day.",
+    "fix_alt_en": [
+     "My friend has a cab and goes to work every day."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m12.u05": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Nonsensical: plaza cannot be in front of a boat",
+    "fix_es": "¡La plaza está enfrente de la iglesia, en la esquina!",
+    "fix_en": "The plaza is in front of the church, on the corner!",
+    "fix_alt_en": [
+     "The square is in front of the church, on the corner!"
+    ],
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "Nonsensical: ship/boat cannot be on itself",
+    "fix_es": "El barco está en el río.",
+    "fix_en": "The boat is on the river.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m12.u06": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Translation 'across from' doesn't match Spanish 'delante del' (in front of)",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "The church is in front of the hotel."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m12.u07": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Ambiguous: correo means mail, not post office",
+    "fix_es": "La oficina de correos está cerca de la biblioteca.",
+    "fix_en": "The post office is near the library.",
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m12.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "ustedes + present tense means habitual action, not immediate future",
+    "fix_es": "Ustedes van a ir al aeropuerto mañana.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u01": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "entender not taught yet at A1.m13.u01",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m13.u02": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Using 'recta' (adjective) instead of 'todo recto' (phrase taught in unit)",
+    "fix_es": "La calle va todo recto, señora. ¿La biblioteca está delante?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u03": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Second speaker's response doesn't sensibly answer the question",
+    "fix_es": "Sí, es aquí.",
+    "fix_en": "Yes, it is here.",
+    "fix_alt_en": [
+     "Yes, it's here."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u04": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "ALT EN: 'over there' vs 'allí' - 'allí' means 'there', not 'over there'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Where's our luggage? / It's there, in front of the door."
+    ]
+   }
+  ]
+ },
+ "es.a1.m13.u05": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Present tense 'paso' means habitual action, but context suggests future intent",
+    "fix_es": "El lunes voy a pasar por tu casa.",
+    "fix_en": "On Monday I'm going to stop by your house.",
+    "fix_alt_en": [
+     "On Monday I'll stop by your house."
+    ],
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "'corre' is not taught; no past/present perfect allowed, need 'está corriendo' or similar",
+    "fix_es": "El profesor pasa la pelota y el estudiante está corriendo.",
+    "fix_en": "The teacher passes the ball and the student is running.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u06": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Spanish uses 'entrar en' not 'entrar a' for entering a place",
+    "fix_es": "Yo entro en la casa.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 2,
+    "issue": "Context unclear: tú form used but no friend context established",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "'bajar la ventana' (lower the window) is awkward; natural phrasing would be different",
+    "fix_es": "La señora entra a la cocina y abre la ventana.",
+    "fix_en": "The woman enters the kitchen and opens the window.",
+    "fix_alt_en": [
+     "The lady goes into the kitchen and opens the window."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u07": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "ALT 2 uses 'ir a' + infinitive, not taught yet in this unit",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "I'm traveling to Puebla today."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m13.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Present tense 'cruzamos' doesn't match 'are crossing' (gerund form)",
+    "fix_en": "We cross the street.",
+    "fix_alt_en": [
+     "We are crossing the street."
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "'todo recto' is not standard; should be 'derecho' or use different construction",
+    "fix_es": "No, yo voy derecho.",
+    "fix_en": "No, I go straight.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m14.u01": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Unnatural phrasing; 'muy bueno' odd for price. Use 'barato'.",
+    "fix_es": "El precio del café es muy barato.",
+    "fix_en": "The price of the coffee is very cheap.",
+    "fix_alt_en": [
+     "The coffee is very cheap."
+    ],
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "Overly repetitive and awkward; better to vary structure.",
+    "fix_es": "El vino cuesta 80 pesos y el jugo cuesta 40 pesos.",
+    "fix_en": "The wine costs 80 pesos and the juice costs 40 pesos.",
+    "fix_alt_en": [
+     "Wine is 80 pesos and juice is 40 pesos."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m14.u02": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Billete (banknote) doesn't have a price/cost; asking about price of money is unnatural",
+    "fix_es": "¿Cuánto vale este billete?",
+    "fix_en": "How much is this banknote worth?",
+    "fix_alt_en": [
+     "What is the value of this banknote?"
+    ]
+   },
+   {
+    "i": 8,
+    "issue": "Using 'son' (plural verb) with singular subject; dinero is uncountable",
+    "fix_es": "Un dólar y un centavo es dinero.",
+    "fix_en": "A dollar and a cent is money.",
+    "fix_alt_en": null
+   },
+   {
+    "i": 10,
+    "issue": "A single banknote cannot be expensive; adjective applies to price/value, not the object",
+    "fix_es": "Este billete vale mucho. / Este billete es de mucho valor.",
+    "fix_en": "This banknote is worth a lot. / This banknote is valuable.",
+    "fix_alt_en": null
+   }
+  ]
+ },
+ "es.a1.m14.u03": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "ALT 2: 'Would you like' is conditional, not present tense",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Do you want a card, sir?"
+    ]
+   }
+  ]
+ },
+ "es.a1.m14.u04": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "esta ropa is singular; should be estas ropas or just esta ropa",
+    "fix_es": "¿Te gusta esta ropa?",
+    "fix_en": "Do you like this clothing?",
+    "fix_alt_en": [
+     "Do you like these clothes?"
+    ]
+   },
+   {
+    "i": 4,
+    "issue": "este pantalón is singular; English says 'these pants' (plural)",
+    "fix_es": "Señora, ¡estos pantalones son muy bonitos!",
+    "fix_en": "Ma'am, these pants are very nice!",
+    "fix_alt_en": [
+     "Ma'am, these pants are very pretty!"
+    ]
+   },
+   {
+    "i": 8,
+    "issue": "este pantalón is singular; English says 'these pants' (plural)",
+    "fix_es": "Estos pantalones son muy caros, pero esos pantalones son baratos.",
+    "fix_en": "These pants are very expensive, but those pants are cheap.",
+    "fix_alt_en": [
+     "This pair of pants is very expensive, but that pair of pants is cheap."
+    ]
+   }
+  ]
+ },
+ "es.a1.m14.u05": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "calcetines vs calcetín: plural form inconsistent with unit vocab",
+    "fix_es": "Señora, ¿dónde están mis calcetines blancos? / Aquí están, señor.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m14.u06": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "Spanish uses 'short' (singular) but English says 'shorts' (plural)",
+    "fix_es": "Me gustan tus playeras y tus shorts.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m14.u07": {
+  "flags": []
+ },
+ "es.a1.m14.u08": {
+  "flags": []
+ },
+ "es.a1.m15.u01": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "¿A qué te dedicas? is too formal for the context; 'tú' suggests friend",
+    "fix_es": "¿A qué se dedica? / Soy estudiante. ¿Y usted?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Second speaker asks 'How do you say trabajo in Spanish?' but 'trabajo' is already Spanish",
+    "fix_es": "Más despacio, por favor. No entiendo. / Perdón. ¿Cómo se dice 'work' en español?",
+    "fix_en": "More slowly, please. I don't understand. / Sorry. How do you say 'work' in Spanish?",
+    "fix_alt_en": [
+     "Slower, please. I don't understand. / Excuse me. How do you say 'work' in Spanish?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m15.u02": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "Uses 'trabajas' (present tense of trabajar), not taught yet in this unit",
+    "fix_es": "¿Tú estás en una empresa grande? / No, estoy en una tienda pequeña.",
+    "fix_en": "Are you at a big company? / No, I'm at a small store.",
+    "fix_alt_en": [
+     "Are you in a big company? / No, I'm in a small shop."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m15.u03": {
+  "flags": []
+ },
+ "es.a1.m15.u04": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Subject-verb agreement: 'Tú y Pablo' requires 'estáis' (Spain) or 'están' in Latin American Spanish with ustedes. Use 'ustedes' or rephrase.",
+    "fix_es": "¿Ustedes y Pablo están en la misma clase?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m15.u05": {
+  "flags": []
+ },
+ "es.a1.m15.u06": {
+  "flags": []
+ },
+ "es.a1.m15.u07": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Unnatural Spanish: 'sobre' is less common than 'en' for this context",
+    "fix_es": "Mi cuaderno está en el escritorio.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 3,
+    "issue": "Response 'Gracias, maestro' doesn't logically answer the question about office location",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m15.u08": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Three separate sentences run together without proper conjunction.",
+    "fix_es": "¿Usted tiene una pluma? / Sí, tengo una pluma azul. ¿Es difícil la tarea?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m15.u09": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "ALT translation adds 'down' not in Spanish; not equivalent.",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "The man writes the phone number."
+    ]
+   }
+  ]
+ },
+ "es.a1.m16.u01": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "Response doesn't answer the question asked (¿Cómo estás?)",
+    "fix_es": "Hola, Ana. ¿Cómo estás? / Bien, tengo hambre y tengo sed.",
+    "fix_en": "Hi, Ana. How are you? / I'm fine, but I'm hungry and I'm thirsty.",
+    "fix_alt_en": [
+     "Hello, Ana. How are you? / Good, I'm hungry and I'm thirsty."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u02": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "Uses 'will wash' and 'I'll wash' (future); only present tense taught",
+    "fix_es": null,
+    "fix_en": "Sir, will you wash my hand for me, please? / Yes, I wash it now.",
+    "fix_alt_en": [
+     "Sir, can you wash my hand, please? / Yes, I wash it now."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u03": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Unnatural English; 'very well' doesn't work for body parts",
+    "fix_es": null,
+    "fix_en": "My arm is very good, thank you!",
+    "fix_alt_en": [
+     "My arm is just fine, thanks!",
+     "My arm is okay, thank you!"
+    ]
+   },
+   {
+    "i": 8,
+    "issue": "Present tense 'lava' is odd; should use 'está lavando' (not taught yet) or reframe",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m16.u04": {
+  "flags": [
+   {
+    "i": 6,
+    "issue": "Treinta y dos is 32, not typical tooth count",
+    "fix_es": "Tengo treinta y dos dientes.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 10,
+    "issue": "Number written as digit; should be spelled out",
+    "fix_es": "Tengo cinco dedos en la mano.",
+    "fix_en": "I have five fingers on my hand.",
+    "fix_alt_en": [
+     "I have five fingers in my hand."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u05": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "English uses 'doesn't eat' (past tense context); should be present tense",
+    "fix_es": null,
+    "fix_en": "Ana has something in her stomach and doesn't eat anything.",
+    "fix_alt_en": [
+     "Ana has something in her stomach and eats nothing."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u06": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "Incorrect use of 'tener un sueño' for a dream during sleep; use 'soñar' or rephrase with sueño as aspiration",
+    "fix_es": "Mi sueño es ser doctora esta noche. / Tengo un sueño bonito.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m16.u07": {
+  "flags": []
+ },
+ "es.a1.m16.u08": {
+  "flags": [
+   {
+    "i": 5,
+    "issue": "ALT EN 'I have a date today' is misleading; cita primarily means appointment in medical/professional context",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "ALT EN 'I have a date tomorrow' is misleading; cita primarily means appointment in medical/professional context",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 9,
+    "issue": "Spanish uses 'está resfriado' (estar) but English says 'has a cold'; inconsistent structure",
+    "fix_es": "El señor tiene un resfriado y tiene tos.",
+    "fix_en": "The gentleman has a cold and has a cough.",
+    "fix_alt_en": [
+     "The man has a cold and a cough."
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u09": {
+  "flags": [
+   {
+    "i": 8,
+    "issue": "ALT 2: 'medication' is awkward; 'medicine' is better but inconsistent with sentence 9",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Do you need medicine?"
+    ]
+   },
+   {
+    "i": 9,
+    "issue": "ALT 2: 'recipe' is incorrect; should be 'prescription'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "Yes, I need medicine. / The doctor has the prescription."
+    ]
+   }
+  ]
+ },
+ "es.a1.m16.u10": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "English grammar error: 'vegetables soup' should be 'vegetable soup'",
+    "fix_es": null,
+    "fix_en": "The vegetable soup is very healthy.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m16.u11": {
+  "flags": [
+   {
+    "i": 1,
+    "issue": "Missing auxiliary verb in Spanish question",
+    "fix_es": "¿Tú respiras bien?",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 5,
+    "issue": "Second question uses wrong verb; should be 'duele' not 'lastimas'",
+    "fix_es": "¿Te duele el brazo? ¿Te duele el pie?",
+    "fix_en": "Does your arm hurt? Does your foot hurt?",
+    "fix_alt_en": [
+     "Does your arm ache? Does your foot ache?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Formal context (usted/señor) but answer uses 'yo respiro' not 'usted respira'",
+    "fix_es": "—¿Cómo respira usted, señor? —Respiro regular y toso poco.",
+    "fix_en": "How are you breathing, sir? / I breathe so-so and I cough a little.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u01": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "Uses 'puedo' (present of poder), not taught yet in A1",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m17.u02": {
+  "flags": [
+   {
+    "i": 9,
+    "issue": "¡Nos vemos! uses future tense, not taught yet",
+    "fix_es": "¡Hasta luego!",
+    "fix_en": "See you later!",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u03": {
+  "flags": [
+   {
+    "i": 3,
+    "issue": "Uses 'tengo' (present tense of tener) which may not be taught yet in A1.m17.u03",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 4,
+    "issue": "ALT translation 'like a teacher' is incorrect for 'como maestro'",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 6,
+    "issue": "Exchange structure wrong: response should follow '/' but reads as continuation",
+    "fix_es": "¿Tú quieres café o té? / No quiero café ni té, gracias.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "Uses 'tengo' (present tense of tener) which may not be taught yet in A1.m17.u03",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u04": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "Will you show uses future; present tense only taught",
+    "fix_es": null,
+    "fix_en": "Do you show us the garden?",
+    "fix_alt_en": [
+     "Are you going to show us the garden?"
+    ],
+    "drop": false
+   },
+   {
+    "i": 7,
+    "issue": "Response doesn't answer question logically",
+    "fix_es": "No, mi amigo Pablo tampoco vive solo. / Sí, yo también vivo solo.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": true
+   }
+  ]
+ },
+ "es.a1.m17.u05": {
+  "flags": [
+   {
+    "i": 4,
+    "issue": "¿Cuál es tu número? is more natural than ¿Cuál es tu número de teléfono?",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "ALT translation 'Which is your name' is unnatural in English",
+    "fix_es": null,
+    "fix_en": null,
+    "fix_alt_en": [
+     "What is your name, ma'am?"
+    ],
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u06": {
+  "flags": [
+   {
+    "i": 10,
+    "issue": "¿Me das...? is not a command form; needs softening or should be imperative.",
+    "fix_es": "¿Me das un vaso de agua, por favor? is acceptable as polite request with present tense, but alternative: Dame un vaso de agua, por favor.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u07": {
+  "flags": [
+   {
+    "i": 7,
+    "issue": "Verb 'buscar' not in unit vocabulary; only 'encontrar' is new",
+    "fix_es": "Nosotros encontramos el libro, pero no encontramos el libro.",
+    "fix_en": null,
+    "fix_alt_en": null,
+    "drop": false
+   },
+   {
+    "i": 8,
+    "issue": "Exchange illogical: 'yo' asks but 'usted' responds with 'usted pone' not 'tú pones'",
+    "fix_es": "¿Dónde pongo las llaves? / Pones las llaves en la mesa.",
+    "fix_en": "Where do I put the keys? / You put the keys on the table.",
+    "fix_alt_en": null,
+    "drop": false
+   }
+  ]
+ },
+ "es.a1.m17.u08": {
+  "flags": [
+   {
+    "i": 2,
+    "issue": "Present tense used; 'would' implies conditional",
+    "fix_en": "Do you close the door, please?",
+    "fix_alt_en": [
+     "Can you close the door, please?"
+    ]
+   },
+   {
+    "i": 8,
+    "issue": "Present tense 'ayudo' cannot mean 'will help' (future)",
+    "fix_en": "I help him tomorrow, and you all help him too.",
+    "fix_alt_en": null
+   },
+   {
+    "i": 10,
+    "issue": "'Should I' implies command/subjunctive; use present indicative",
+    "fix_en": "Like this, ma'am? Do I close the window?",
+    "fix_alt_en": [
+     "This way, ma'am? I close the window?"
+    ]
+   }
+  ]
+ }
+}

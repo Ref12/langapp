@@ -1,257 +1,258 @@
-# A1 teaching sequence: units of about 5 items (words and grammar together), modules of 8-12 units.
-# Items are ids from levels/a1/vocabulary.yaml and levels/a1/grammar.yaml.
+# A1 teaching sequence: a standard beginner course order. Units of about 5 items (words, fixed phrases and grammar together),
+# modules of 8-12 units. Items are ids from levels/a1/vocabulary.yaml and levels/a1/grammar.yaml; grammar comes before the words that need it.
+# Built by review/2026-11-27-a1-sentences/build_sequence.py (head units placed by hand, the rest of each module chunked in frequency order).
 modules:
 - id: es.a1.m01
-  title: Greet and say goodbye
+  title: Greet and introduce yourself
   units:
   - id: es.a1.m01.u01
-    items: [es.no.adv, es.a1.alphabet-sounds, es.si.adv, es.tambien.adv, es.la.det, es.el.det]
+    items: [es.hola.intj, es.phrase.buenos-dias, es.phrase.buenas-tardes, es.phrase.buenas-noches, es.a1.punctuation]
   - id: es.a1.m01.u02
-    items: [es.a1.stress-accents, es.un.det, es.una.det, es.y.conj, es.lo.pron, es.a1.punctuation]
+    items: [es.adios.intj, es.phrase.hasta-luego, es.phrase.hasta-manana, es.phrase.nos-vemos, es.a1.greetings-farewells]
   - id: es.a1.m01.u03
-    items: [es.por.prep, es.gracias.intj, es.favor.noun, es.bienvenido.adj, es.a1.greetings-farewells, es.perdon.intj]
+    items: [es.phrase.como-estas, es.phrase.que-tal, es.bien.adv, es.phrase.muy-bien, es.y.conj]
   - id: es.a1.m01.u04
-    items: [es.permiso.noun, es.que.pron, es.como.adv, es.a1.subject-pronouns, es.quien.pron]
+    items: [es.mal.adv, es.regular.adj, es.muy.adv, es.phrase.mas-o-menos, es.gracias.intj]
   - id: es.a1.m01.u05
-    items: [es.donde.adv, es.me.pron, es.te.pron, es.a1.tu-usted, es.yo.pron]
+    items: [es.phrase.por-favor, es.favor.noun, es.phrase.de-nada, es.perdon.intj, es.phrase.con-permiso, es.permiso.noun]
   - id: es.a1.m01.u06
-    items: [es.tu.pron, es.el.pron, es.nosotros.pron, es.a1.ustedes, es.ella.pron]
+    items: [es.phrase.lo-siento, es.si.adv, es.no.adv, es.tambien.adv, es.a1.alphabet-sounds, es.a1.stress-accents]
   - id: es.a1.m01.u07
-    items: [es.usted.pron, es.ustedes.pron, es.mi.det, es.su.det, es.a1.ser-present]
+    items: [es.a1.ser-present, es.ser.verb, es.yo.pron, es.tu.pron, es.usted.pron]
   - id: es.a1.m01.u08
-    items: [es.tu.det, es.este.det, es.bien.adv, es.asi.adv, es.a1.question-words]
+    items: [es.a1.subject-pronouns, es.a1.tu-usted, es.el.pron, es.ella.pron, es.nosotros.pron]
   - id: es.a1.m01.u09
-    items: [es.mal.adv, es.regular.adj, es.muy.adv, es.mucho.det, es.gusto.noun]
+    items: [es.ustedes.pron, es.a1.ustedes, es.phrase.y-tu, es.phrase.y-usted, es.phrase.como-esta-usted]
   - id: es.a1.m01.u10
-    items: [es.placer.noun, es.encantado.adj, es.bueno.adj, es.dia.noun, es.hola.intj]
+    items: [es.bienvenido.adj, es.encantado.adj, es.phrase.igualmente, es.senhor.noun, es.senhora.noun]
   - id: es.a1.m01.u11
-    items: [es.noche.noun, es.hasta.prep, es.manhana.adv, es.luego.adv, es.tarde.adv]
+    items: [es.phrase.me-llamo, es.phrase.como-te-llamas, es.phrase.como-se-llama, es.me.pron, es.te.pron]
   - id: es.a1.m01.u12
-    items: [es.adios.intj, es.pronto.adv, es.saludo.noun, es.despedida.noun, es.ser.verb]
+    items: [es.phrase.mucho-gusto, es.gusto.noun, es.placer.noun, es.mucho.det, es.senhorita.noun, es.saludo.noun, es.despedida.noun]
 - id: es.a1.m02
-  title: Say where you are from
+  title: Say your name and origin
   units:
   - id: es.a1.m02.u01
-    items: [es.de.prep, es.a1.noun-gender, es.senhor.noun, es.senhora.noun, es.senhorita.noun]
+    items: [es.a1.question-words, es.donde.adv, es.de.prep, es.phrase.de-donde-eres, es.phrase.de-donde-es-usted]
   - id: es.a1.m02.u02
-    items: [es.don.noun, es.a1.noun-plural, es.donha.noun, es.amigo.noun, es.companhero.noun]
+    items: [es.a1.noun-gender, es.a1.definite-articles, es.el.det, es.la.det, es.nombre.noun]
   - id: es.a1.m02.u03
-    items: [es.profesor.noun, es.estudiante.noun, es.a1.definite-articles, es.nombre.noun, es.apellido.noun]
+    items: [es.a1.indefinite-articles, es.un.det, es.una.det, es.pais.noun, es.ciudad.noun]
   - id: es.a1.m02.u04
-    items: [es.ciudad.noun, es.pais.noun, es.a1.indefinite-articles, es.americano.adj, es.extranjero.adj]
+    items: [es.a1.noun-plural, es.amigo.noun, es.companhero.noun, es.profesor.noun, es.estudiante.noun]
   - id: es.a1.m02.u05
-    items: [es.japones.adj, es.estadounidense.adj, es.a1.present-ar, es.mexicano.adj, es.canadiense.adj]
+    items: [es.a1.negation, es.a1.yes-no-questions, es.como.adv, es.quien.pron, es.que.pron]
   - id: es.a1.m02.u06
-    items: [es.coreano.adj, es.argentino.adj, es.cubano.adj, es.a1.present-er-ir, es.brasilenho.adj]
+    items: [es.a1.adj-agreement, es.mexicano.adj, es.americano.adj, es.estadounidense.adj, es.canadiense.adj]
   - id: es.a1.m02.u07
-    items: [es.colombiano.adj, es.nacionalidad.noun, es.peruano.adj, es.venezolano.adj, es.chileno.adj]
+    items: [es.a1.present-ar, es.hablar.verb, es.ingles.adj, es.espanhol.adj, es.idioma.noun]
   - id: es.a1.m02.u08
-    items: [es.chino.adj, es.ingles.adj, es.frances.adj, es.aleman.adj, es.lengua.noun]
+    items: [es.a1.present-er-ir, es.vivir.verb, es.en.prep, es.frances.adj, es.portugues.adj]
   - id: es.a1.m02.u09
-    items: [es.italiano.adj, es.espanhol.adj, es.idioma.noun, es.portugues.adj, es.hablar.verb]
+    items: [es.apellido.noun, es.extranjero.adj, es.japones.adj, es.coreano.adj, es.argentino.adj, es.cubano.adj]
   - id: es.a1.m02.u10
-    items: [es.llamar.verb, es.vivir.verb, es.disculpar.verb, es.presentar.verb]
+    items: [es.brasilenho.adj, es.colombiano.adj, es.nacionalidad.noun, es.peruano.adj, es.venezolano.adj]
+  - id: es.a1.m02.u11
+    items: [es.chileno.adj, es.chino.adj, es.aleman.adj, es.lengua.noun, es.italiano.adj]
+  - id: es.a1.m02.u12
+    items: [es.don.noun, es.donha.noun, es.llamar.verb, es.presentar.verb, es.disculpar.verb]
 - id: es.a1.m03
   title: Count and say your age
   units:
   - id: es.a1.m03.u01
-    items: [es.numero.noun, es.uno.num, es.dos.num, es.a1.cardinal-0-100, es.tres.num]
+    items: [es.a1.cardinal-0-100, es.numero.noun, es.uno.num, es.dos.num, es.tres.num]
   - id: es.a1.m03.u02
-    items: [es.cinco.num, es.cuatro.num, es.seis.num, es.diez.num, es.siete.num]
+    items: [es.cuatro.num, es.cinco.num, es.seis.num, es.siete.num, es.ocho.num]
   - id: es.a1.m03.u03
-    items: [es.ocho.num, es.nueve.num, es.a1.tener-present, es.cero.num, es.todo.det]
+    items: [es.nueve.num, es.diez.num, es.cero.num, es.once.num, es.doce.num]
   - id: es.a1.m03.u04
-    items: [es.mas.adv, es.algo.pron, es.nada.pron, es.poco.adv, es.menos.adv]
+    items: [es.a1.tener-present, es.tener.verb, es.edad.noun, es.anho.noun, es.phrase.cuantos-anhos-tienes]
   - id: es.a1.m03.u05
-    items: [es.demasiado.adv, es.cuanto.adv, es.a1.negation, es.medio.adj, es.punto.noun]
+    items: [es.trece.num, es.catorce.num, es.quince.num, es.dieciseis.num, es.diecisiete.num]
   - id: es.a1.m03.u06
-    items: [es.bastante.adv, es.par.noun, es.mitad.noun, es.media.noun, es.cantidad.noun]
+    items: [es.dieciocho.num, es.diecinueve.num, es.veinte.num, es.veintiuno.num, es.treinta.num]
   - id: es.a1.m03.u07
-    items: [es.docena.noun, es.a1.yes-no-questions, es.millon.noun, es.mil.num, es.ciento.num]
+    items: [es.cuarenta.num, es.cincuenta.num, es.sesenta.num, es.setenta.num, es.ochenta.num]
   - id: es.a1.m03.u08
-    items: [es.cien.num, es.edad.noun, es.total.adj, es.veinte.num, es.doce.num]
+    items: [es.noventa.num, es.cien.num, es.ciento.num, es.mil.num, es.millon.noun]
   - id: es.a1.m03.u09
-    items: [es.quince.num, es.once.num, es.trece.num, es.catorce.num, es.dieciseis.num]
+    items: [es.mas.adv, es.menos.adv, es.sumar.verb, es.restar.verb, es.phrase.como-se-escribe]
   - id: es.a1.m03.u10
-    items: [es.dieciocho.num, es.diecisiete.num, es.diecinueve.num, es.treinta.num, es.cincuenta.num]
+    items: [es.algo.pron, es.nada.pron, es.poco.adv, es.demasiado.adv, es.medio.adj]
   - id: es.a1.m03.u11
-    items: [es.cuarenta.num, es.sesenta.num, es.ochenta.num, es.setenta.num, es.noventa.num]
+    items: [es.punto.noun, es.bastante.adv, es.par.noun, es.mitad.noun, es.media.noun]
   - id: es.a1.m03.u12
-    items: [es.veintiuno.num, es.tener.verb, es.restar.verb, es.sumar.verb]
+    items: [es.cantidad.noun, es.docena.noun, es.total.adj, es.todo.det, es.cuanto.adv]
 - id: es.a1.m04
   title: Talk about your family
   units:
   - id: es.a1.m04.u01
-    items: [es.nuestro.det, es.hombre.noun, es.gente.noun, es.persona.noun, es.vecino.noun]
+    items: [es.a1.possessives, es.mi.det, es.tu.det, es.su.det, es.nuestro.det]
   - id: es.a1.m04.u02
-    items: [es.chico.noun, es.ninho.noun, es.chica.noun, es.bebe.noun, es.ninha.noun]
+    items: [es.familia.noun, es.padre.noun, es.madre.noun, es.mama.noun, es.papa.noun]
   - id: es.a1.m04.u03
-    items: [es.adulto.noun, es.padre.noun, es.hijo.noun, es.madre.noun, es.a1.possessives]
+    items: [es.hermano.noun, es.hermana.noun, es.hijo.noun, es.hija.noun, es.abuelo.noun]
   - id: es.a1.m04.u04
-    items: [es.mama.noun, es.papa.noun, es.hermano.noun, es.familia.noun, es.tio.noun]
+    items: [es.hombre.noun, es.gente.noun, es.persona.noun, es.vecino.noun, es.chico.noun, es.ninho.noun]
   - id: es.a1.m04.u05
-    items: [es.hija.noun, es.hermana.noun, es.abuela.noun, es.abuelo.noun, es.tia.noun]
+    items: [es.chica.noun, es.bebe.noun, es.ninha.noun, es.adulto.noun, es.tio.noun]
   - id: es.a1.m04.u06
-    items: [es.primo.noun, es.sobrino.noun, es.gemelo.noun, es.nieto.noun, es.nieta.noun]
+    items: [es.abuela.noun, es.tia.noun, es.primo.noun, es.sobrino.noun, es.gemelo.noun]
   - id: es.a1.m04.u07
-    items: [es.mujer.noun, es.esposa.noun, es.marido.noun, es.esposo.noun, es.viejo.adj]
+    items: [es.nieto.noun, es.nieta.noun, es.mujer.noun, es.esposa.noun, es.marido.noun]
   - id: es.a1.m04.u08
-    items: [es.joven.adj, es.mayor.adj, es.menor.adj, es.novia.noun, es.novio.noun]
+    items: [es.esposo.noun, es.viejo.adj, es.joven.adj, es.mayor.adj, es.menor.adj]
   - id: es.a1.m04.u09
-    items: [es.pareja.noun, es.casado.adj, es.soltero.adj, es.cunhado.noun]
+    items: [es.novia.noun, es.novio.noun, es.pareja.noun, es.casado.adj, es.soltero.adj]
   - id: es.a1.m04.u10
-    items: [es.suegro.noun, es.suegra.noun, es.padrino.noun, es.madrina.noun]
+    items: [es.cunhado.noun, es.suegro.noun, es.suegra.noun, es.padrino.noun, es.madrina.noun]
 - id: es.a1.m05
   title: Describe people and things
   units:
   - id: es.a1.m05.u01
-    items: [es.otro.det, es.mismo.adj, es.a1.adj-agreement, es.nuevo.adj, es.malo.adj]
+    items: [es.a1.adj-position, es.casa.noun, es.grande.adj, es.pequenho.adj, es.nuevo.adj]
   - id: es.a1.m05.u02
-    items: [es.grande.adj, es.pequenho.adj, es.feliz.adj, es.a1.adj-position, es.miedo.noun]
+    items: [es.bueno.adj, es.malo.adj, es.bonito.adj, es.feo.adj, es.puerta.noun]
   - id: es.a1.m05.u03
-    items: [es.tranquilo.adj, es.preocupado.adj, es.triste.adj, es.nervioso.adj, es.asustado.adj]
+    items: [es.a1.connectors, es.pero.conj, es.o.conj, es.porque.conj, es.que.conj]
   - id: es.a1.m05.u04
-    items: [es.a1.quantifiers, es.contento.adj, es.enojado.adj, es.aburrido.adj, es.emocionado.adj]
+    items: [es.a1.quantifiers, es.feliz.adj, es.triste.adj, es.contento.adj, es.enojado.adj]
   - id: es.a1.m05.u05
-    items: [es.sorprendido.adj, es.a1.connectors, es.importante.adj, es.dificil.adj, es.facil.adj]
+    items: [es.otro.det, es.mismo.adj, es.miedo.noun, es.tranquilo.adj, es.preocupado.adj, es.nervioso.adj]
   - id: es.a1.m05.u06
-    items: [es.bonito.adj, es.feo.adj, es.negro.adj, es.blanco.adj]
+    items: [es.asustado.adj, es.aburrido.adj, es.emocionado.adj, es.sorprendido.adj, es.importante.adj, es.dificil.adj]
   - id: es.a1.m05.u07
-    items: [es.rojo.adj, es.color.noun, es.azul.adj, es.verde.adj]
+    items: [es.facil.adj, es.negro.adj, es.blanco.adj, es.rojo.adj, es.color.noun, es.azul.adj]
   - id: es.a1.m05.u08
-    items: [es.rosa.noun, es.amarillo.adj, es.gris.adj, es.morado.adj]
+    items: [es.verde.adj, es.rosa.noun, es.amarillo.adj, es.gris.adj, es.morado.adj]
 - id: es.a1.m06
   title: Say where things are
   units:
   - id: es.a1.m06.u01
-    items: [es.en.prep, es.sobre.prep, es.a1.estar-present, es.junto.adj, es.entre.prep]
+    items: [es.a1.estar-present, es.estar.verb, es.aqui.adv, es.alli.adv, es.phrase.donde-esta]
   - id: es.a1.m06.u02
-    items: [es.lado.noun, es.detras.adv, es.a1.hay, es.delante.adv, es.enfrente.adv]
+    items: [es.phrase.esta-cerca, es.cerca.adv, es.lejos.adv, es.delante.adv, es.detras.adv]
   - id: es.a1.m06.u03
-    items: [es.aqui.adv, es.alli.adv, es.a1.demonstratives, es.ese.det, es.aquel.det]
+    items: [es.a1.hay, es.phrase.hay, es.phrase.no-hay, es.habitacion.noun, es.cuarto.noun]
   - id: es.a1.m06.u04
-    items: [es.casa.noun, es.habitacion.noun, es.cuarto.noun, es.a1.ir-present, es.banho.noun]
+    items: [es.a1.demonstratives, es.este.det, es.ese.det, es.aquel.det, es.cocina.noun, es.sala.noun]
   - id: es.a1.m06.u05
-    items: [es.sala.noun, es.cocina.noun, es.comedor.noun, es.a1.ir-a-infinitive]
+    items: [es.a1.basic-prepositions, es.por.prep, es.sobre.prep, es.entre.prep, es.junto.adj, es.lado.noun]
   - id: es.a1.m06.u06
-    items: [es.recamara.noun, es.puerta.noun, es.ventana.noun, es.piso.noun, es.pared.noun]
+    items: [es.enfrente.adv, es.banho.noun, es.comedor.noun, es.recamara.noun, es.ventana.noun, es.piso.noun]
   - id: es.a1.m06.u07
-    items: [es.a1.contractions, es.escalera.noun, es.techo.noun, es.cerca.adv, es.lejos.adv]
+    items: [es.pared.noun, es.escalera.noun, es.techo.noun, es.cama.noun, es.silla.noun, es.escritorio.noun]
   - id: es.a1.m06.u08
-    items: [es.cama.noun, es.a1.basic-prepositions, es.silla.noun, es.escritorio.noun, es.sofa.noun]
+    items: [es.sofa.noun, es.sillon.noun, es.estante.noun, es.caja.noun, es.llave.noun, es.bolsa.noun]
   - id: es.a1.m06.u09
-    items: [es.sillon.noun, es.estante.noun, es.caja.noun, es.llave.noun, es.bolsa.noun]
+    items: [es.reloj.noun, es.television.noun, es.refrigerador.noun, es.estufa.noun, es.jardin.noun, es.patio.noun]
   - id: es.a1.m06.u10
-    items: [es.reloj.noun, es.television.noun, es.refrigerador.noun, es.estufa.noun, es.jardin.noun]
-  - id: es.a1.m06.u11
-    items: [es.patio.noun, es.garaje.noun, es.espejo.noun, es.alfombra.noun]
-  - id: es.a1.m06.u12
-    items: [es.cortina.noun, es.lampara.noun, es.estar.verb, es.ir.verb]
+    items: [es.garaje.noun, es.espejo.noun, es.alfombra.noun, es.cortina.noun, es.lampara.noun]
 - id: es.a1.m07
   title: Talk about days and weather
   units:
   - id: es.a1.m07.u01
-    items: [es.tiempo.noun, es.anho.noun, es.semana.noun, es.mes.noun, es.a1.dates-days, es.primero.adj]
+    items: [es.a1.dates-days, es.phrase.que-dia-es, es.hoy.adv, es.lunes.noun, es.martes.noun]
   - id: es.a1.m07.u02
-    items: [es.segundo.adj, es.tercero.adj, es.quinto.adj, es.sexto.adj, es.septimo.adj, es.octavo.adj]
+    items: [es.miercoles.noun, es.jueves.noun, es.viernes.noun, es.sabado.noun, es.domingo.noun]
   - id: es.a1.m07.u03
-    items: [es.decimo.adj, es.noveno.adj, es.a1.time-telling, es.hora.noun, es.minuto.noun, es.medianoche.noun]
+    items: [es.manhana.adv, es.ayer.adv, es.semana.noun, es.mes.noun, es.dia.noun]
   - id: es.a1.m07.u04
-    items: [es.mediodia.noun, es.hoy.adv, es.anoche.adv, es.ayer.adv, es.cielo.noun]
+    items: [es.a1.time-telling, es.phrase.que-hora-es, es.phrase.a-que-hora, es.hora.noun, es.minuto.noun]
   - id: es.a1.m07.u05
-    items: [es.sol.noun, es.a1.weather-hacer, es.viento.noun, es.grado.noun, es.tormenta.noun]
+    items: [es.mediodia.noun, es.medianoche.noun, es.tarde.adv, es.noche.noun]
   - id: es.a1.m07.u06
-    items: [es.lluvia.noun, es.nieve.noun, es.nube.noun, es.temperatura.noun, es.clima.noun]
+    items: [es.a1.weather-hacer, es.phrase.que-tiempo-hace, es.phrase.hace-calor, es.phrase.hace-frio, es.tiempo.noun]
   - id: es.a1.m07.u07
-    items: [es.cumpleanhos.noun, es.fecha.noun, es.a1.time-adverbs, es.calendario.noun, es.verano.noun]
+    items: [es.a1.time-adverbs, es.hasta.prep, es.luego.adv, es.pronto.adv, es.phrase.feliz-cumpleanhos]
   - id: es.a1.m07.u08
-    items: [es.invierno.noun, es.primavera.noun, es.otonho.noun, es.domingo.noun, es.viernes.noun]
+    items: [es.primero.adj, es.segundo.adj, es.tercero.adj, es.anoche.adv, es.cielo.noun, es.sol.noun, es.viento.noun, es.grado.noun]
   - id: es.a1.m07.u09
-    items: [es.sabado.noun, es.lunes.noun, es.jueves.noun, es.martes.noun, es.miercoles.noun]
+    items: [es.tormenta.noun, es.lluvia.noun, es.nieve.noun, es.nube.noun, es.temperatura.noun, es.clima.noun, es.cumpleanhos.noun]
   - id: es.a1.m07.u10
-    items: [es.julio.noun, es.mayo.noun, es.septiembre.noun, es.abril.noun, es.junio.noun]
+    items: [es.fecha.noun, es.calendario.noun, es.verano.noun, es.invierno.noun, es.primavera.noun, es.otonho.noun, es.julio.noun]
   - id: es.a1.m07.u11
-    items: [es.octubre.noun, es.agosto.noun, es.noviembre.noun, es.marzo.noun, es.diciembre.noun]
+    items: [es.mayo.noun, es.septiembre.noun, es.abril.noun, es.junio.noun, es.octubre.noun, es.agosto.noun, es.noviembre.noun]
   - id: es.a1.m07.u12
-    items: [es.enero.noun, es.febrero.noun, es.soleado.adj, es.nublado.adj, es.lluvioso.adj]
+    items: [es.marzo.noun, es.diciembre.noun, es.enero.noun, es.febrero.noun, es.soleado.adj, es.nublado.adj, es.lluvioso.adj]
 - id: es.a1.m08
   title: Describe your daily routine
   units:
   - id: es.a1.m08.u01
-    items: [es.se.pron, es.ya.adv, es.a1.reflexive-present, es.ahora.adv, es.antes.adv, es.despues.adv]
+    items: [es.a1.reflexive-present, es.se.pron, es.levantarse.verb, es.ducharse.verb, es.banharse.verb]
   - id: es.a1.m08.u02
-    items: [es.todavia.adv, es.temprano.adv, es.nunca.adv, es.a1.irregular-yo, es.siempre.adv]
+    items: [es.desayunar.verb, es.trabajar.verb, es.estudiar.verb, es.cenar.verb, es.descansar.verb]
   - id: es.a1.m08.u03
-    items: [es.cada.det, es.diario.adj, es.semanal.adj, es.mensual.adj, es.desde.prep]
+    items: [es.temprano.adv, es.siempre.adv, es.nunca.adv, es.todavia.adv, es.ya.adv]
   - id: es.a1.m08.u04
-    items: [es.durante.prep, es.ultimo.adj, es.pasado.adj, es.proximo.adj, es.trabajar.verb]
+    items: [es.a1.irregular-yo, es.salir.verb, es.conocer.verb, es.llegar.verb, es.terminar.verb]
   - id: es.a1.m08.u05
-    items: [es.salir.verb, es.conocer.verb, es.llegar.verb, es.terminar.verb, es.durar.verb]
+    items: [es.ahora.adv, es.antes.adv, es.despues.adv, es.cada.det, es.diario.adj, es.semanal.adj]
   - id: es.a1.m08.u06
-    items: [es.cenar.verb, es.estudiar.verb, es.descansar.verb, es.cocinar.verb, es.nacer.verb]
+    items: [es.mensual.adj, es.desde.prep, es.durante.prep, es.ultimo.adj, es.pasado.adj, es.proximo.adj]
   - id: es.a1.m08.u07
-    items: [es.desayunar.verb, es.llamarse.verb, es.casarse.verb, es.levantarse.verb, es.ducharse.verb]
+    items: [es.durar.verb, es.cocinar.verb, es.nacer.verb, es.llamarse.verb, es.casarse.verb]
   - id: es.a1.m08.u08
-    items: [es.banharse.verb, es.lavarse.verb, es.peinarse.verb, es.quedarse.verb, es.ponerse.verb]
+    items: [es.lavarse.verb, es.peinarse.verb, es.quedarse.verb, es.ponerse.verb, es.hacer.verb]
 - id: es.a1.m09
   title: Name foods and drinks
   units:
   - id: es.a1.m09.u01
-    items: [es.agua.noun, es.vino.noun, es.cafe.noun, es.cerveza.noun, es.te.noun, es.bebida.noun]
+    items: [es.agua.noun, es.cafe.noun, es.leche.noun, es.phrase.salud, es.phrase.buen-provecho]
   - id: es.a1.m09.u02
-    items: [es.leche.noun, es.jugo.noun, es.refresco.noun, es.sal.noun, es.azucar.noun, es.carne.noun]
+    items: [es.comer.verb, es.beber.verb, es.tomar.verb, es.pan.noun, es.jugo.noun]
   - id: es.a1.m09.u03
-    items: [es.pollo.noun, es.cerdo.noun, es.pescado.noun, es.jamon.noun, es.res.noun]
+    items: [es.vino.noun, es.cerveza.noun, es.te.noun, es.bebida.noun, es.refresco.noun, es.sal.noun]
   - id: es.a1.m09.u04
-    items: [es.papa.noun-2, es.tomate.noun, es.maiz.noun, es.cebolla.noun, es.verdura.noun]
+    items: [es.azucar.noun, es.carne.noun, es.pollo.noun, es.cerdo.noun, es.pescado.noun, es.jamon.noun]
   - id: es.a1.m09.u05
-    items: [es.zanahoria.noun, es.chile.noun, es.lechuga.noun, es.aguacate.noun, es.pan.noun]
+    items: [es.res.noun, es.papa.noun-2, es.tomate.noun, es.maiz.noun, es.cebolla.noun]
   - id: es.a1.m09.u06
-    items: [es.queso.noun, es.huevo.noun, es.arroz.noun, es.frijol.noun, es.tortilla.noun]
+    items: [es.verdura.noun, es.zanahoria.noun, es.chile.noun, es.lechuga.noun, es.aguacate.noun]
   - id: es.a1.m09.u07
-    items: [es.naranja.noun, es.manzana.noun, es.fruta.noun, es.limon.noun, es.uva.noun]
+    items: [es.queso.noun, es.huevo.noun, es.arroz.noun, es.frijol.noun, es.tortilla.noun]
   - id: es.a1.m09.u08
+    items: [es.naranja.noun, es.manzana.noun, es.fruta.noun, es.limon.noun, es.uva.noun]
+  - id: es.a1.m09.u09
     items: [es.platano.noun, es.fresa.noun, es.mango.noun, es.pinha.noun, es.sandia.noun]
 - id: es.a1.m10
   title: Order at a restaurant
   units:
   - id: es.a1.m10.u01
-    items: [es.cuenta.noun, es.a1.querer-poder-inf, es.restaurante.noun, es.menu.noun, es.propina.noun]
+    items: [es.a1.polite-requests, es.phrase.la-cuenta-por-favor, es.phrase.que-desea, es.phrase.para-mi, es.cuenta.noun]
   - id: es.a1.m10.u02
-    items: [es.mesero.noun, es.a1.polite-requests, es.comida.noun, es.cena.noun, es.almuerzo.noun]
+    items: [es.restaurante.noun, es.menu.noun, es.mesero.noun, es.mesa.noun, es.comida.noun]
   - id: es.a1.m10.u03
-    items: [es.desayuno.noun, es.a1.stem-e-ie, es.dulce.adj, es.rico.adj, es.caliente.adj]
+    items: [es.a1.stem-e-ie, es.a1.stem-o-ue, es.a1.stem-e-i, es.a1.querer-poder-inf, es.querer.verb, es.poder.verb]
   - id: es.a1.m10.u04
-    items: [es.fresco.adj, es.a1.stem-o-ue, es.delicioso.adj, es.salado.adj, es.mesa.noun]
+    items: [es.propina.noun, es.cena.noun, es.almuerzo.noun, es.desayuno.noun, es.dulce.adj, es.rico.adj]
   - id: es.a1.m10.u05
-    items: [es.cuchillo.noun, es.a1.stem-e-i, es.plato.noun, es.vaso.noun, es.taza.noun]
+    items: [es.caliente.adj, es.fresco.adj, es.delicioso.adj, es.salado.adj, es.cuchillo.noun, es.plato.noun]
   - id: es.a1.m10.u06
-    items: [es.cuchara.noun, es.tenedor.noun, es.servilleta.noun, es.pizza.noun, es.sopa.noun]
+    items: [es.vaso.noun, es.taza.noun, es.cuchara.noun, es.tenedor.noun, es.servilleta.noun, es.pizza.noun]
   - id: es.a1.m10.u07
-    items: [es.sandwich.noun, es.ensalada.noun, es.postre.noun, es.taco.noun, es.comer.verb]
+    items: [es.sopa.noun, es.sandwich.noun, es.ensalada.noun, es.postre.noun, es.taco.noun, es.volver.verb]
   - id: es.a1.m10.u08
-    items: [es.volver.verb, es.sentir.verb, es.tomar.verb, es.entender.verb, es.contar.verb]
+    items: [es.sentir.verb, es.entender.verb, es.contar.verb, es.pedir.verb, es.empezar.verb]
   - id: es.a1.m10.u09
-    items: [es.pedir.verb, es.empezar.verb, es.beber.verb, es.dormir.verb, es.preparar.verb]
+    items: [es.dormir.verb, es.preparar.verb, es.almorzar.verb, es.nevar.verb, es.llover.verb]
   - id: es.a1.m10.u10
-    items: [es.almorzar.verb, es.nevar.verb, es.llover.verb, es.despertarse.verb]
-  - id: es.a1.m10.u11
-    items: [es.vestirse.verb, es.acostarse.verb, es.sentarse.verb, es.divertirse.verb]
+    items: [es.despertarse.verb, es.vestirse.verb, es.acostarse.verb, es.sentarse.verb, es.divertirse.verb]
 - id: es.a1.m11
   title: Talk about likes and hobbies
   units:
   - id: es.a1.m11.u01
-    items: [es.equipo.noun, es.partido.noun, es.a1.gustar, es.futbol.noun, es.pelota.noun]
+    items: [es.a1.gustar, es.gustar.verb, es.phrase.me-gusta, es.phrase.no-me-gusta, es.phrase.me-encanta]
   - id: es.a1.m11.u02
-    items: [es.deporte.noun, es.beisbol.noun, es.a1.also-neither, es.tenis.noun]
+    items: [es.a1.also-neither, es.deporte.noun, es.futbol.noun, es.musica.noun, es.pelicula.noun]
   - id: es.a1.m11.u03
-    items: [es.juego.noun, es.fiesta.noun, es.foto.noun, es.a1.stem-u-ue, es.pelicula.noun]
+    items: [es.equipo.noun, es.partido.noun, es.pelota.noun, es.beisbol.noun, es.tenis.noun]
   - id: es.a1.m11.u04
-    items: [es.musica.noun, es.cancion.noun, es.baile.noun, es.radio.noun, es.concierto.noun]
+    items: [es.juego.noun, es.fiesta.noun, es.foto.noun, es.a1.stem-u-ue, es.cancion.noun]
   - id: es.a1.m11.u05
-    items: [es.piano.noun, es.guitarra.noun, es.pasatiempo.noun, es.nadar.verb]
+    items: [es.baile.noun, es.radio.noun, es.concierto.noun, es.piano.noun, es.guitarra.noun]
   - id: es.a1.m11.u06
-    items: [es.gustar.verb, es.escuchar.verb, es.perder.verb, es.jugar.verb]
+    items: [es.pasatiempo.noun, es.nadar.verb, es.escuchar.verb, es.perder.verb, es.jugar.verb]
   - id: es.a1.m11.u07
     items: [es.ganar.verb, es.tocar.verb, es.correr.verb, es.bailar.verb]
   - id: es.a1.m11.u08
@@ -260,30 +261,30 @@ modules:
   title: Name places in town
   units:
   - id: es.a1.m12.u01
-    items: [es.barco.noun, es.avion.noun, es.tren.noun, es.metro.noun]
+    items: [es.a1.ir-present, es.ir.verb, es.a1.contractions, es.a.prep, es.centro.noun]
   - id: es.a1.m12.u02
-    items: [es.camion.noun, es.taxi.noun, es.autobus.noun, es.carro.noun, es.bicicleta.noun]
+    items: [es.calle.noun, es.parque.noun, es.banco.noun, es.supermercado.noun, es.cine.noun]
   - id: es.a1.m12.u03
-    items: [es.moto.noun, es.pueblo.noun, es.calle.noun, es.centro.noun, es.parque.noun]
+    items: [es.barco.noun, es.avion.noun, es.tren.noun, es.metro.noun, es.camion.noun]
   - id: es.a1.m12.u04
-    items: [es.esquina.noun, es.barrio.noun, es.plaza.noun, es.avenida.noun, es.campo.noun]
+    items: [es.taxi.noun, es.autobus.noun, es.carro.noun, es.bicicleta.noun, es.moto.noun]
   - id: es.a1.m12.u05
-    items: [es.playa.noun, es.hotel.noun, es.edificio.noun, es.banco.noun, es.iglesia.noun]
+    items: [es.pueblo.noun, es.esquina.noun, es.barrio.noun, es.plaza.noun, es.avenida.noun]
   - id: es.a1.m12.u06
-    items: [es.cine.noun, es.correo.noun, es.teatro.noun, es.supermercado.noun]
+    items: [es.campo.noun, es.playa.noun, es.hotel.noun, es.edificio.noun, es.iglesia.noun]
   - id: es.a1.m12.u07
-    items: [es.biblioteca.noun, es.museo.noun, es.estadio.noun, es.estacion.noun]
+    items: [es.correo.noun, es.teatro.noun, es.biblioteca.noun, es.museo.noun, es.estadio.noun]
   - id: es.a1.m12.u08
-    items: [es.aeropuerto.noun, es.parada.noun, es.puente.noun, es.carretera.noun]
+    items: [es.estacion.noun, es.aeropuerto.noun, es.parada.noun, es.puente.noun, es.carretera.noun]
 - id: es.a1.m13
   title: Ask for directions
   units:
   - id: es.a1.m13.u01
-    items: [es.a.prep, es.oeste.noun, es.sur.noun, es.norte.noun]
+    items: [es.derecha.noun, es.izquierda.noun, es.phrase.a-la-derecha, es.phrase.a-la-izquierda, es.mapa.noun]
   - id: es.a1.m13.u02
-    items: [es.hacia.prep, es.derecha.noun, es.izquierda.noun, es.mapa.noun]
+    items: [es.recto.adj, es.phrase.todo-recto, es.norte.noun, es.sur.noun, es.oeste.noun]
   - id: es.a1.m13.u03
-    items: [es.recto.adj, es.viaje.noun, es.vuelo.noun, es.maleta.noun]
+    items: [es.hacia.prep, es.viaje.noun, es.vuelo.noun, es.maleta.noun]
   - id: es.a1.m13.u04
     items: [es.boleto.noun, es.pasaporte.noun, es.equipaje.noun, es.turista.noun]
   - id: es.a1.m13.u05
@@ -298,81 +299,83 @@ modules:
   title: Shop for clothes
   units:
   - id: es.a1.m14.u01
-    items: [es.dinero.noun, es.dolar.noun, es.precio.noun, es.peso.noun, es.centavo.noun]
+    items: [es.phrase.cuanto-cuesta, es.phrase.cuanto-es, es.dinero.noun, es.precio.noun, es.peso.noun]
   - id: es.a1.m14.u02
-    items: [es.moneda.noun, es.billete.noun, es.caro.adj, es.gratis.adj, es.barato.adj]
+    items: [es.dolar.noun, es.centavo.noun, es.moneda.noun, es.billete.noun, es.caro.adj]
   - id: es.a1.m14.u03
-    items: [es.cambio.noun, es.tarjeta.noun, es.efectivo.adj, es.ropa.noun, es.vestido.noun]
+    items: [es.gratis.adj, es.barato.adj, es.cambio.noun, es.tarjeta.noun, es.efectivo.adj]
   - id: es.a1.m14.u04
-    items: [es.zapato.noun, es.pantalon.noun, es.sombrero.noun, es.camisa.noun, es.abrigo.noun]
+    items: [es.ropa.noun, es.vestido.noun, es.zapato.noun, es.pantalon.noun, es.sombrero.noun]
   - id: es.a1.m14.u05
-    items: [es.camiseta.noun, es.calcetin.noun, es.falda.noun, es.bota.noun, es.gorra.noun]
+    items: [es.camisa.noun, es.abrigo.noun, es.camiseta.noun, es.calcetin.noun, es.falda.noun]
   - id: es.a1.m14.u06
-    items: [es.sueter.noun, es.playera.noun, es.short.noun, es.chamarra.noun]
+    items: [es.bota.noun, es.gorra.noun, es.sueter.noun, es.playera.noun, es.short.noun]
   - id: es.a1.m14.u07
-    items: [es.tienda.noun, es.mercado.noun, es.necesitar.verb, es.pagar.verb]
+    items: [es.chamarra.noun, es.tienda.noun, es.mercado.noun, es.necesitar.verb, es.pagar.verb]
   - id: es.a1.m14.u08
     items: [es.comprar.verb, es.vender.verb, es.costar.verb, es.gastar.verb]
 - id: es.a1.m15
   title: Talk about work and school
   units:
   - id: es.a1.m15.u01
-    items: [es.trabajo.noun, es.empresa.noun, es.policia.noun, es.abogado.noun, es.artista.noun, es.cantante.noun]
+    items: [es.phrase.no-entiendo, es.phrase.como-se-dice, es.phrase.que-significa, es.phrase.mas-despacio, es.phrase.a-que-te-dedicas]
   - id: es.a1.m15.u02
-    items: [es.ingeniero.noun, es.bombero.noun, es.cocinero.noun, es.profesion.noun, es.dentista.noun, es.jefe.noun]
+    items: [es.trabajo.noun, es.empresa.noun, es.policia.noun, es.abogado.noun, es.artista.noun, es.cantante.noun]
   - id: es.a1.m15.u03
-    items: [es.clase.noun, es.escuela.noun, es.universidad.noun, es.colegio.noun, es.telefono.noun]
+    items: [es.ingeniero.noun, es.bombero.noun, es.cocinero.noun, es.profesion.noun, es.dentista.noun]
   - id: es.a1.m15.u04
-    items: [es.mensaje.noun, es.camara.noun, es.computadora.noun, es.raton.noun, es.internet.noun]
+    items: [es.jefe.noun, es.clase.noun, es.escuela.noun, es.universidad.noun, es.colegio.noun]
   - id: es.a1.m15.u05
-    items: [es.celular.noun, es.pantalla.noun, es.teclado.noun, es.libro.noun, es.cuaderno.noun]
+    items: [es.telefono.noun, es.mensaje.noun, es.camara.noun, es.computadora.noun, es.raton.noun]
   - id: es.a1.m15.u06
-    items: [es.oficina.noun, es.maestro.noun, es.alumno.noun, es.examen.noun, es.tarea.noun]
+    items: [es.internet.noun, es.celular.noun, es.pantalla.noun, es.teclado.noun, es.libro.noun]
   - id: es.a1.m15.u07
-    items: [es.leccion.noun, es.pluma.noun, es.lapiz.noun, es.mochila.noun]
+    items: [es.cuaderno.noun, es.oficina.noun, es.maestro.noun, es.alumno.noun, es.examen.noun]
   - id: es.a1.m15.u08
+    items: [es.tarea.noun, es.leccion.noun, es.pluma.noun, es.lapiz.noun, es.mochila.noun]
+  - id: es.a1.m15.u09
     items: [es.usar.verb, es.leer.verb, es.escribir.verb, es.ensenhar.verb, es.aprender.verb]
 - id: es.a1.m16
   title: Describe your body and health
   units:
   - id: es.a1.m16.u01
-    items: [es.mano.noun, es.cabeza.noun, es.ojo.noun, es.corazon.noun, es.cara.noun]
+    items: [es.phrase.tengo-hambre, es.phrase.tengo-sed, es.phrase.tengo-frio, es.phrase.tengo-calor, es.hambre.noun]
   - id: es.a1.m16.u02
-    items: [es.cuerpo.noun, es.pie.noun, es.boca.noun, es.pelo.noun, es.brazo.noun]
+    items: [es.mano.noun, es.cabeza.noun, es.ojo.noun, es.corazon.noun, es.cara.noun, es.cuerpo.noun]
   - id: es.a1.m16.u03
-    items: [es.pierna.noun, es.espalda.noun, es.cerebro.noun, es.dedo.noun, es.cuello.noun]
+    items: [es.pie.noun, es.boca.noun, es.pelo.noun, es.brazo.noun, es.pierna.noun, es.espalda.noun]
   - id: es.a1.m16.u04
-    items: [es.nariz.noun, es.rodilla.noun, es.diente.noun, es.hombro.noun, es.labio.noun]
+    items: [es.cerebro.noun, es.dedo.noun, es.cuello.noun, es.nariz.noun, es.rodilla.noun, es.diente.noun]
   - id: es.a1.m16.u05
-    items: [es.estomago.noun, es.oreja.noun, es.garganta.noun, es.unha.noun, es.doctor.noun]
+    items: [es.hombro.noun, es.labio.noun, es.estomago.noun, es.oreja.noun, es.garganta.noun, es.unha.noun]
   - id: es.a1.m16.u06
-    items: [es.medico.noun, es.enfermero.noun, es.suenho.noun, es.hospital.noun, es.farmacia.noun]
+    items: [es.doctor.noun, es.medico.noun, es.enfermero.noun, es.suenho.noun, es.hospital.noun]
   - id: es.a1.m16.u07
-    items: [es.dolor.noun, es.enfermedad.noun, es.fiebre.noun, es.gripe.noun, es.resfriado.noun]
+    items: [es.farmacia.noun, es.dolor.noun, es.enfermedad.noun, es.fiebre.noun, es.gripe.noun]
   - id: es.a1.m16.u08
-    items: [es.tos.noun, es.cita.noun, es.medicina.noun, es.pastilla.noun, es.medicamento.noun]
+    items: [es.resfriado.noun, es.tos.noun, es.cita.noun, es.medicina.noun, es.pastilla.noun]
   - id: es.a1.m16.u09
-    items: [es.receta.noun, es.frio.adj, es.enfermo.adj, es.hambre.noun, es.cansado.adj]
+    items: [es.medicamento.noun, es.receta.noun, es.frio.adj, es.enfermo.adj, es.cansado.adj]
   - id: es.a1.m16.u10
     items: [es.calor.noun, es.sano.adj, es.sed.noun, es.salud.noun, es.cuidar.verb]
   - id: es.a1.m16.u11
-    items: [es.respirar.verb, es.doler.verb, es.lastimar.verb, es.toser.verb]
+    items: [es.respirar.verb, es.doler.verb, es.phrase.me-duele, es.lastimar.verb, es.toser.verb]
 - id: es.a1.m17
   title: Make plans and chat
   units:
   - id: es.a1.m17.u01
-    items: [es.que.conj, es.pero.conj, es.si.conj, es.a1.tener-que, es.como.adv-2, es.cuando.conj]
+    items: [es.a1.ir-a-infinitive, es.phrase.de-acuerdo, es.phrase.claro-que-si, es.phrase.por-supuesto, es.phrase.buena-suerte]
   - id: es.a1.m17.u02
-    items: [es.o.conj, es.porque.conj, es.ni.conj, es.con.prep, es.para.prep]
+    items: [es.phrase.buen-viaje, es.phrase.que-pasa, es.phrase.un-momento, es.a1.tener-que, es.a1.estar-gerund]
   - id: es.a1.m17.u03
-    items: [es.a1.estar-gerund, es.sin.prep, es.solo.adj, es.casi.adv, es.tampoco.adv]
+    items: [es.si.conj, es.como.adv-2, es.cuando.conj, es.ni.conj, es.con.prep, es.para.prep]
   - id: es.a1.m17.u04
-    items: [es.le.pron, es.nos.pron, es.les.pron, es.alguien.pron, es.nadie.pron]
+    items: [es.sin.prep, es.solo.adj, es.casi.adv, es.tampoco.adv, es.le.pron, es.nos.pron]
   - id: es.a1.m17.u05
-    items: [es.ninguno.det, es.cual.pron, es.cuando.adv, es.hacer.verb, es.haber.verb]
+    items: [es.les.pron, es.alguien.pron, es.nadie.pron, es.ninguno.det, es.cual.pron, es.cuando.adv]
   - id: es.a1.m17.u06
-    items: [es.poder.verb, es.decir.verb, es.saber.verb, es.querer.verb, es.ver.verb]
+    items: [es.haber.verb, es.decir.verb, es.saber.verb, es.ver.verb, es.dar.verb, es.venir.verb]
   - id: es.a1.m17.u07
-    items: [es.dar.verb, es.venir.verb, es.pensar.verb, es.mirar.verb, es.encontrar.verb]
+    items: [es.pensar.verb, es.mirar.verb, es.encontrar.verb, es.poner.verb, es.oir.verb]
   - id: es.a1.m17.u08
-    items: [es.poner.verb, es.oir.verb, es.ayudar.verb, es.abrir.verb, es.cerrar.verb]
+    items: [es.ayudar.verb, es.abrir.verb, es.cerrar.verb, es.lo.pron, es.asi.adv]

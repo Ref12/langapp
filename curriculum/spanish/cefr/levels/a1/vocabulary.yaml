@@ -289,12 +289,6 @@
 - {id: es.primero.adj, lemma: primero, pos: adj, gloss: first, basis: frequency}
 - {id: es.segundo.adj, lemma: segundo, pos: adj, gloss: second, basis: frequency}
 - {id: es.tercero.adj, lemma: tercero, pos: adj, gloss: third, basis: judgement}
-- {id: es.quinto.adj, lemma: quinto, pos: adj, gloss: fifth, basis: judgement}
-- {id: es.sexto.adj, lemma: sexto, pos: adj, gloss: sixth, basis: judgement}
-- {id: es.septimo.adj, lemma: séptimo, pos: adj, gloss: seventh, basis: judgement}
-- {id: es.octavo.adj, lemma: octavo, pos: adj, gloss: eighth, basis: judgement}
-- {id: es.decimo.adj, lemma: décimo, pos: adj, gloss: tenth, basis: judgement}
-- {id: es.noveno.adj, lemma: noveno, pos: adj, gloss: ninth, basis: judgement}
 - {id: es.hora.noun, lemma: hora, pos: noun, gender: f, gloss: hour, basis: frequency}
 - {id: es.minuto.noun, lemma: minuto, pos: noun, gender: m, gloss: minute, basis: frequency}
 - {id: es.medianoche.noun, lemma: medianoche, pos: noun, gender: f, gloss: midnight, basis: judgement}
@@ -741,3 +735,70 @@
 - {id: es.ayudar.verb, lemma: ayudar, pos: verb, gloss: to help, conj: ar, verb_class: [regular-ar], basis: frequency}
 - {id: es.abrir.verb, lemma: abrir, pos: verb, gloss: to open, conj: ir, verb_class: [irregular-participle], basis: frequency}
 - {id: es.cerrar.verb, lemma: cerrar, pos: verb, gloss: to close, conj: ar, verb_class: [stem-e-ie], basis: frequency}
+- {id: es.phrase.buenos-dias, lemma: 'buenos días', pos: phrase, gloss: 'good morning', basis: judgement}
+- {id: es.phrase.buenas-tardes, lemma: 'buenas tardes', pos: phrase, gloss: 'good afternoon', basis: judgement}
+- {id: es.phrase.buenas-noches, lemma: 'buenas noches', pos: phrase, gloss: 'good evening; good night', basis: judgement}
+- {id: es.phrase.hasta-luego, lemma: 'hasta luego', pos: phrase, gloss: 'see you later', basis: judgement}
+- {id: es.phrase.hasta-manana, lemma: 'hasta mañana', pos: phrase, gloss: 'see you tomorrow', basis: judgement}
+- {id: es.phrase.nos-vemos, lemma: 'nos vemos', pos: phrase, gloss: 'see you', basis: judgement}
+- {id: es.phrase.como-estas, lemma: '¿cómo estás?', pos: phrase, gloss: 'how are you? (informal)', basis: judgement}
+- {id: es.phrase.que-tal, lemma: '¿qué tal?', pos: phrase, gloss: 'how''s it going?', basis: judgement}
+- {id: es.phrase.muy-bien, lemma: 'muy bien', pos: phrase, gloss: 'very well, fine', basis: judgement}
+- {id: es.phrase.mas-o-menos, lemma: 'más o menos', pos: phrase, gloss: 'so-so; more or less', basis: judgement}
+- {id: es.phrase.por-favor, lemma: 'por favor', pos: phrase, gloss: 'please', basis: judgement}
+- {id: es.phrase.de-nada, lemma: 'de nada', pos: phrase, gloss: 'you''re welcome', basis: judgement}
+- {id: es.phrase.con-permiso, lemma: 'con permiso', pos: phrase, gloss: 'excuse me (passing by)', basis: judgement}
+- {id: es.phrase.lo-siento, lemma: 'lo siento', pos: phrase, gloss: 'I''m sorry', basis: judgement}
+- {id: es.phrase.y-tu, lemma: '¿y tú?', pos: phrase, gloss: 'and you? (informal)', basis: judgement}
+- {id: es.phrase.y-usted, lemma: '¿y usted?', pos: phrase, gloss: 'and you? (formal)', basis: judgement}
+- {id: es.phrase.como-esta-usted, lemma: '¿cómo está usted?', pos: phrase, gloss: 'how are you? (formal)', basis: judgement}
+- {id: es.phrase.igualmente, lemma: 'igualmente', pos: phrase, gloss: 'likewise', basis: judgement}
+- {id: es.phrase.me-llamo, lemma: 'me llamo', pos: phrase, gloss: 'my name is', basis: judgement}
+- {id: es.phrase.como-te-llamas, lemma: '¿cómo te llamas?', pos: phrase, gloss: 'what''s your name? (informal)', basis: judgement}
+- {id: es.phrase.como-se-llama, lemma: '¿cómo se llama?', pos: phrase, gloss: 'what is your name? (formal)', basis: judgement}
+- {id: es.phrase.mucho-gusto, lemma: 'mucho gusto', pos: phrase, gloss: 'nice to meet you', basis: judgement}
+- {id: es.phrase.de-donde-eres, lemma: '¿de dónde eres?', pos: phrase, gloss: 'where are you from? (informal)', basis: judgement}
+- {id: es.phrase.de-donde-es-usted, lemma: '¿de dónde es usted?', pos: phrase, gloss: 'where are you from? (formal)', basis: judgement}
+- {id: es.phrase.cuantos-anhos-tienes, lemma: '¿cuántos años tienes?', pos: phrase, gloss: 'how old are you?', basis: judgement}
+- {id: es.phrase.como-se-escribe, lemma: '¿cómo se escribe?', pos: phrase, gloss: 'how do you spell it?', basis: judgement}
+- {id: es.phrase.donde-esta, lemma: '¿dónde está?', pos: phrase, gloss: 'where is it?', basis: judgement}
+- {id: es.phrase.hay, lemma: 'hay', pos: phrase, gloss: 'there is; there are', basis: judgement}
+- {id: es.phrase.no-hay, lemma: 'no hay', pos: phrase, gloss: 'there is no; there are no', basis: judgement}
+- {id: es.phrase.esta-cerca, lemma: 'está cerca', pos: phrase, gloss: 'it is near', basis: judgement}
+- {id: es.phrase.que-dia-es, lemma: '¿qué día es hoy?', pos: phrase, gloss: 'what day is it today?', basis: judgement}
+- {id: es.phrase.que-hora-es, lemma: '¿qué hora es?', pos: phrase, gloss: 'what time is it?', basis: judgement}
+- {id: es.phrase.a-que-hora, lemma: '¿a qué hora?', pos: phrase, gloss: 'at what time?', basis: judgement}
+- {id: es.phrase.que-tiempo-hace, lemma: '¿qué tiempo hace?', pos: phrase, gloss: 'what''s the weather like?', basis: judgement}
+- {id: es.phrase.hace-calor, lemma: 'hace calor', pos: phrase, gloss: 'it is hot (weather)', basis: judgement}
+- {id: es.phrase.hace-frio, lemma: 'hace frío', pos: phrase, gloss: 'it is cold (weather)', basis: judgement}
+- {id: es.phrase.feliz-cumpleanhos, lemma: 'feliz cumpleaños', pos: phrase, gloss: 'happy birthday', basis: judgement}
+- {id: es.phrase.salud, lemma: '¡salud!', pos: phrase, gloss: 'cheers; bless you', basis: judgement}
+- {id: es.phrase.buen-provecho, lemma: 'buen provecho', pos: phrase, gloss: 'enjoy your meal', basis: judgement}
+- {id: es.phrase.la-cuenta-por-favor, lemma: 'la cuenta, por favor', pos: phrase, gloss: 'the check, please', basis: judgement}
+- {id: es.phrase.que-desea, lemma: '¿qué desea?', pos: phrase, gloss: 'what would you like? (formal)', basis: judgement}
+- {id: es.phrase.para-mi, lemma: 'para mí', pos: phrase, gloss: 'for me', basis: judgement}
+- {id: es.phrase.me-gusta, lemma: 'me gusta', pos: phrase, gloss: 'I like it', basis: judgement}
+- {id: es.phrase.no-me-gusta, lemma: 'no me gusta', pos: phrase, gloss: 'I don''t like it', basis: judgement}
+- {id: es.phrase.me-encanta, lemma: 'me encanta', pos: phrase, gloss: 'I love it', basis: judgement}
+- {id: es.phrase.a-la-derecha, lemma: 'a la derecha', pos: phrase, gloss: 'to the right', basis: judgement}
+- {id: es.phrase.a-la-izquierda, lemma: 'a la izquierda', pos: phrase, gloss: 'to the left', basis: judgement}
+- {id: es.phrase.todo-recto, lemma: 'todo recto', pos: phrase, gloss: 'straight ahead', basis: judgement}
+- {id: es.phrase.cuanto-cuesta, lemma: '¿cuánto cuesta?', pos: phrase, gloss: 'how much does it cost?', basis: judgement}
+- {id: es.phrase.cuanto-es, lemma: '¿cuánto es?', pos: phrase, gloss: 'how much is it?', basis: judgement}
+- {id: es.phrase.a-que-te-dedicas, lemma: '¿a qué te dedicas?', pos: phrase, gloss: 'what do you do for work?', basis: judgement}
+- {id: es.phrase.no-entiendo, lemma: 'no entiendo', pos: phrase, gloss: 'I don''t understand', basis: judgement}
+- {id: es.phrase.como-se-dice, lemma: '¿cómo se dice...?', pos: phrase, gloss: 'how do you say...?', basis: judgement}
+- {id: es.phrase.que-significa, lemma: '¿qué significa...?', pos: phrase, gloss: 'what does ... mean?', basis: judgement}
+- {id: es.phrase.mas-despacio, lemma: 'más despacio, por favor', pos: phrase, gloss: 'more slowly, please', basis: judgement}
+- {id: es.phrase.tengo-hambre, lemma: 'tengo hambre', pos: phrase, gloss: 'I''m hungry', basis: judgement}
+- {id: es.phrase.tengo-sed, lemma: 'tengo sed', pos: phrase, gloss: 'I''m thirsty', basis: judgement}
+- {id: es.phrase.tengo-frio, lemma: 'tengo frío', pos: phrase, gloss: 'I''m cold', basis: judgement}
+- {id: es.phrase.tengo-calor, lemma: 'tengo calor', pos: phrase, gloss: 'I''m hot', basis: judgement}
+- {id: es.phrase.me-duele, lemma: 'me duele', pos: phrase, gloss: 'it hurts (me)', basis: judgement}
+- {id: es.phrase.de-acuerdo, lemma: 'de acuerdo', pos: phrase, gloss: 'okay; agreed', basis: judgement}
+- {id: es.phrase.claro-que-si, lemma: 'claro que sí', pos: phrase, gloss: 'of course', basis: judgement}
+- {id: es.phrase.por-supuesto, lemma: 'por supuesto', pos: phrase, gloss: 'of course', basis: judgement}
+- {id: es.phrase.buena-suerte, lemma: 'buena suerte', pos: phrase, gloss: 'good luck', basis: judgement}
+- {id: es.phrase.buen-viaje, lemma: 'buen viaje', pos: phrase, gloss: 'have a good trip', basis: judgement}
+- {id: es.phrase.que-pasa, lemma: '¿qué pasa?', pos: phrase, gloss: 'what''s happening?', basis: judgement}
+- {id: es.phrase.un-momento, lemma: 'un momento', pos: phrase, gloss: 'just a moment', basis: judgement}

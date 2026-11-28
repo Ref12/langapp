@@ -1,0 +1,6250 @@
+{
+ "es.a1.m01.u01": {
+  "decisions": {
+   "5": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "—¡Buenas tardes! / ¡Buenas tardes!",
+    "en": "Good afternoon! / Good afternoon!",
+    "alt_en": [
+     "Good afternoon! / Good afternoon!"
+    ],
+    "why": "The second speaker’s “¿Hola?” is unnatural after replying to the greeting."
+   }
+  },
+  "asked": 0
+ },
+ "es.a1.m01.u02": {
+  "decisions": {
+   "9": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Buenas noches. Adiós.",
+    "en": null,
+    "alt_en": [
+     null
+    ],
+    "why": "A comma incorrectly joins two separate farewells; use a period."
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenas noches. Hasta luego.",
+    "en": "Good evening. See you later.",
+    "alt_en": [
+     "Good night. See you later."
+    ],
+    "why": "Alt 'Good afternoon' is wrong for noches; remove it.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Hola, Sofía! Buenos días. / ¡Hola! Buenos días.",
+    "en": "Hi, Sofía! Good morning. / Hi! Good morning.",
+    "alt_en": [
+     "Hello, Sofía! Good morning. / Hello! Good morning."
+    ],
+    "why": "Greeting then 'hasta luego' is incoherent; question unnatural.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m01.u03": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Bien, muy bien. ¡Adiós!",
+    "en": "Fine, very well. Bye!",
+    "alt_en": [
+     "Good, very good. Goodbye!"
+    ],
+    "why": "'Bien, y muy bien' is illogical; drop the 'y'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural enough; 'Fine, very well' is acceptable at A1.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Buenas noches is a valid greeting; the alt covers 'Good night'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Muy bien, ¿y tú?",
+    "en": "Very well, and you?",
+    "alt_en": [
+     "Fine, and you?"
+    ],
+    "why": "Mixing a reply with a greeting is odd; 'y tú' is the natural use.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Fine as is.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Fine as is.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 6
+ },
+ "es.a1.m01.u04": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Bien, gracias.",
+    "en": "Fine, thank you.",
+    "alt_en": [
+     "Good, thank you.",
+     "Fine, thanks."
+    ],
+    "why": "Remove unnatural 'Well, thanks' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Hola, Ana! ¿Qué tal? / Mal, muy mal. ¡Adiós!",
+    "en": "Hi, Ana! How's it going? / Bad, very bad. Bye!",
+    "alt_en": [
+     "Hello, Ana! How are things? / Bad, very bad. Goodbye!"
+    ],
+    "why": "Replace unnatural 'Badly, very badly' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenas noches. ¿Qué tal? / Más o menos, gracias. Nos vemos.",
+    "en": "Good evening. How's it going? / So-so, thank you. See you.",
+    "alt_en": [
+     "Good evening. How are things? / More or less, thanks. See you."
+    ],
+    "why": "Buenas noches is also a greeting; remove 'Good night' alt.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenas noches, Diego. ¿Qué tal? / Regular, gracias.",
+    "en": "Good evening, Diego. How's it going? / So-so, thank you.",
+    "alt_en": [
+     "Good evening, Diego. How are you? / So-so, thanks."
+    ],
+    "why": "Regular alone is natural; remove 'Good night' alt.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m01.u05": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural exchange; main English translation is fine.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Con permiso, Juan. / Sí, claro.",
+    "en": "Excuse me (passing by), Juan. / Yes, of course.",
+    "alt_en": [
+     "Excuse me, Juan. / Yes, of course."
+    ],
+    "why": "Second line should respond to the first; original was disjointed.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, ¿qué tal?",
+    "en": "Excuse me, how's it going?",
+    "alt_en": [
+     "Excuse me, how are you?",
+     "Sorry, how's it going?"
+    ],
+    "why": "Natural English; 'Pardon' is awkward.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "— Gracias. Con permiso. / — De nada, Pablo.",
+    "en": "— Thanks. Excuse me. / — You're welcome, Pablo.",
+    "alt_en": [
+     "— Thank you. Excuse me. / — You're welcome, Pablo."
+    ],
+    "why": "De nada must answer thanks; keeps original words.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m01.u06": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, también muy bien.",
+    "en": "Yes, very well too.",
+    "alt_en": [
+     "Yes, I'm very well too.",
+     "Yes, also very well."
+    ],
+    "why": "Spanish fine; make English more natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "—Perdón, lo siento. / —No, no. Está bien.",
+    "en": "—Excuse me, I'm sorry. / —No, no. It's okay.",
+    "alt_en": [
+     "—Pardon, I'm sorry. / —No, no. That's alright.",
+     "—Excuse me, I'm sorry. / —No, no. It's fine."
+    ],
+    "why": "De nada doesn't answer an apology; Está bien does.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Muy bien, gracias. Adiós.",
+    "en": "Very well, thanks. Goodbye.",
+    "alt_en": [
+     "Very well, thank you. Bye."
+    ],
+    "why": "Standalone También lacks a referent; use known words.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "María, también muy bien.",
+    "en": "María, very well too.",
+    "alt_en": [
+     "María, I'm very well too.",
+     "María, also very well."
+    ],
+    "why": "Works as a reply addressing María; English smoothed.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Short reply fine; también works as a response.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m01.u07": {
+  "decisions": {
+   "8": {
+    "by": "agreed",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": [
+     null
+    ],
+    "why": "“Somos regular” is ungrammatical, and ser does not naturally express “so-so” here."
+   }
+  },
+  "asked": 0
+ },
+ "es.a1.m01.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes son Carmen y Pablo? / Sí, nosotros somos Carmen y Pablo.",
+    "en": "Are you all Carmen and Pablo? / Yes, we are Carmen and Pablo.",
+    "alt_en": [
+     "Are you all Carmen and Pablo? / Yes, we're Carmen and Pablo."
+    ],
+    "why": "Nosotros is valid here; the unexplained apology is removed.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo soy Diego. Nosotros somos Diego y Ana.",
+    "en": "I am Diego. We are Diego and Ana.",
+    "alt_en": [
+     "I'm Diego. We are Diego and Ana."
+    ],
+    "why": "Speaker must be part of the 'we' group.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m01.u09": {
+  "decisions": {
+   "6": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Yo estoy bien, gracias. Adiós, hasta luego.",
+    "en": null,
+    "alt_en": null,
+    "why": "Use estar, not ser, to say that someone is well."
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Ellos son Ana y Luis. ¿Y ustedes?",
+    "en": "They are Ana and Luis. And you all?",
+    "alt_en": [
+     "They are Ana and Luis. And you?"
+    ],
+    "why": "Original was illogical; 'ellos' makes the contrast with 'ustedes' sensible.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cómo está usted? / Estoy bien, gracias. ¿Y usted?",
+    "en": "How are you? / I'm fine, thanks. And you?",
+    "alt_en": [
+     "How are you, sir? / I am well, thank you. And you?"
+    ],
+    "why": "'Yo bien' without a verb is ungrammatical at this level.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m01.u10": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m01.u11": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cómo te llamas? / Me llamo Laura, ¿y tú?",
+    "en": "What's your name? / My name is Laura, and you?",
+    "alt_en": [
+     "What's your name? / I'm Laura, and you?",
+     "What's your name? / My name is Laura, and what about you?"
+    ],
+    "why": "Missing opening question mark; English is acceptable.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Illogical: asking someone's name while already using it.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m01.u12": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m02.u01": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "—¿De dónde es usted? / —Soy de Guadalajara.",
+    "en": "—Where are you from? / —I'm from Guadalajara.",
+    "alt_en": [
+     "—Where are you from, sir/ma'am? / —I am from Guadalajara.",
+     "—Where are you from? / —I am from Guadalajara."
+    ],
+    "why": "'señor' is not in the Spanish; the English should not add it.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m02.u02": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'¿Y ustedes?' is natural elliptical Spanish; fine at A1.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La señorita y el señor son de México.",
+    "en": "The young lady and the gentleman are from Mexico.",
+    "alt_en": [
+     "The young woman and the man are from Mexico."
+    ],
+    "why": "Replace unnatural 'miss/sir' alternative translation.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u03": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿De dónde es usted? / Soy de Puebla. Puebla es una ciudad.",
+    "en": "Where are you from? / I'm from Puebla. Puebla is a city.",
+    "alt_en": [
+     "Where are you from? / I am from Puebla. Puebla is a city."
+    ],
+    "why": "Remove the 'sir' alt, which wrongly assumes the person's gender.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Es usted de Perú? / Sí, soy de Perú.",
+    "en": "Are you from Peru? / Yes, I'm from Peru.",
+    "alt_en": [
+     "Are you from Peru? / Yes, I am from Peru."
+    ],
+    "why": "Being from two countries is odd; simplify the answer.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u04": {
+  "decisions": {
+   "4": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Señora, ¿usted es profesora?",
+    "en": "Ma'am, are you a teacher?",
+    "alt_en": [
+     "Ma'am, are you a professor?"
+    ],
+    "why": "“Señora” addresses one woman, but “ustedes” asks a group."
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes son compañeros?",
+    "en": "Are you all classmates?",
+    "alt_en": [
+     "Are you classmates?"
+    ],
+    "why": "Remove misleading 'companions' alt; compañeros means classmates here.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Los estudiantes son compañeros y también amigos.",
+    "en": "The students are classmates and also friends.",
+    "alt_en": [
+     "The students are classmates and friends too."
+    ],
+    "why": "Remove misleading 'companions' alt.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros somos compañeros, ¿y ustedes?",
+    "en": "We are classmates, and you all?",
+    "alt_en": [
+     "We are classmates, and what about you all?"
+    ],
+    "why": "Remove misleading 'companions' alt.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m02.u05": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural; tú adds emphasis, and the sentence differs from #1 only slightly.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Quién es usted? / Soy el profesor de México.",
+    "en": "Who are you? / I am the teacher from Mexico.",
+    "alt_en": [
+     "Who are you? / I'm the teacher from Mexico.",
+     "Who are you, sir? / I'm the teacher from Mexico."
+    ],
+    "why": "'Sir' isn't in the Spanish; 'professor' is a less natural fit for profesor.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u06": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú eres americano? / No, soy mexicano.",
+    "en": "Are you American? / No, I'm Mexican.",
+    "alt_en": [
+     "Are you from the US? / No, I'm Mexican."
+    ],
+    "why": "In Mexico 'americano' means US; the exchange is redundant. Mexican is a clearer contrast.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct; the alternative translation is acceptable.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u07": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El español es un idioma.",
+    "en": "Spanish is a language.",
+    "alt_en": [],
+    "why": "idioma is masculine, so 'un' is correct; the alt 'one language' misleads.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'español mexicano' is natural and common; no error.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u08": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; simple 'no' negation is fine at A1.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m02.u09": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense is allowed; vive is correct and natural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Carlos es cubano. Él habla español e inglés.",
+    "en": "Carlos is Cuban. He speaks Spanish and English.",
+    "alt_en": [
+     "Carlos is Cuban. He speaks both Spanish and English."
+    ],
+    "why": "Must use 'e' before 'inglés' (i- sound).",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u10": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m02.u11": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La lengua de la profesora es el inglés.",
+    "en": "The teacher's language is English.",
+    "alt_en": [
+     "The female teacher's language is English.",
+     "The teacher's native language is English."
+    ],
+    "why": "Lengua here means language, not tongue.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted es italiano? / No, yo soy alemán.",
+    "en": "Are you Italian? / No, I'm German.",
+    "alt_en": [
+     "Are you Italian, sir? / No, I am German."
+    ],
+    "why": "Add slash to match the dialogue format of other items.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m02.u12": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenos días, don Carlos. ¿Cómo está usted?",
+    "en": "Good morning, Don Carlos. How are you?",
+    "alt_en": [
+     "Good morning, Don Carlos. How are you doing?"
+    ],
+    "why": "Don is kept in English; Mr. + first name is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenas tardes, doña María. ¿Cómo está usted?",
+    "en": "Good afternoon, Doña María. How are you?",
+    "alt_en": [
+     "Good afternoon, Doña María. How are you doing?"
+    ],
+    "why": "Doña is kept in English; Mrs. + first name is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Using tú with a first-name friend and asking his name is fine.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cómo se llama usted? / Me llamo Carlos. Mucho gusto.",
+    "en": "What's your name? / My name is Carlos. Nice to meet you.",
+    "alt_en": [
+     "What is your name, sir? / My name is Carlos. Pleased to meet you."
+    ],
+    "why": "Remove unnatural 'I'm called' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me llamo Ana. / ¡Hola, Ana! ¿Cómo estás?",
+    "en": "My name is Ana. / Hi, Ana! How are you?",
+    "alt_en": [
+     "My name is Ana. / Hello, Ana! How are you?"
+    ],
+    "why": "Remove unnatural 'I am called' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Disculpe, ¿es usted doña Elena? / Sí, soy yo.",
+    "en": "Excuse me, are you Doña Elena? / Yes, that's me.",
+    "alt_en": [
+     "Sorry, are you Doña Elena? / Yes, I am."
+    ],
+    "why": "Doña requires usted; disculpe is the formal form.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 6
+ },
+ "es.a1.m03.u01": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural and correct; 'No, nosotros no' is idiomatic Mexican Spanish.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Los números son dos y tres.",
+    "en": "The numbers are two and three.",
+    "alt_en": [
+     "The numbers are 2 and 3."
+    ],
+    "why": "One number cannot be both two and three; use plural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m03.u02": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes son seis? / Sí, somos seis.",
+    "en": "Are there six of you? / Yes, there are six of us.",
+    "alt_en": [
+     "Are you six? / Yes, we are six."
+    ],
+    "why": "Natural English for group size; Spanish is fine.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros somos cuatro estudiantes y ustedes son cinco estudiantes.",
+    "en": "We are four students and you are five students.",
+    "alt_en": [
+     "There are four of us students and five of you."
+    ],
+    "why": "Smoother English; Spanish correct.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El teléfono de Ana es el cuatro, el cinco, el seis, el siete y el ocho.",
+    "en": "Ana's phone number is four, five, six, seven, and eight.",
+    "alt_en": [
+     "Ana's telephone number is four, five, six, seven and eight."
+    ],
+    "why": "A phone number is the intended meaning; 'número' alone is unclear.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m03.u03": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿El número es diez? Sí, el número es diez.",
+    "en": "Is the number ten? Yes, the number is ten.",
+    "alt_en": [
+     "Is ten the number? Yes, ten is the number."
+    ],
+    "why": "Natural order for the question; the answer then matches it.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "5 + 7 = 12 is correct; reviewer B's objection is mistaken.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m03.u04": {
+  "decisions": {
+   "5": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Carlos tiene ocho años. Ana tiene seis años.",
+    "en": "Carlos is eight years old. Ana is six years old.",
+    "alt_en": [
+     "Carlos is eight. Ana is six.",
+     "Carlos is eight years old. Ana is six years old."
+    ],
+    "why": "The Spanish age phrasing is unnatural, and the English translations are awkward."
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos años tienes? / Tengo diez años. ¿Y tú?",
+    "en": "How old are you? / I'm ten years old. And you?",
+    "alt_en": [
+     "How old are you? / I am ten. And you?"
+    ],
+    "why": "Literal 'How many years do you have' alt is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m03.u05": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Luis, ¿tienes quince años? No, tengo diecisiete.",
+    "en": "Luis, are you fifteen? No, I'm seventeen.",
+    "alt_en": [
+     "Luis, are you fifteen years old? No, I'm seventeen."
+    ],
+    "why": "Literal 'do you have fifteen years' is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos dieciséis años y ustedes tienen diecisiete años.",
+    "en": "We are sixteen and you all are seventeen.",
+    "alt_en": [
+     "We are sixteen years old and you all are seventeen years old."
+    ],
+    "why": "Literal 'have years' alt is wrong English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ella tiene diecisiete años? Sí, y él tiene dieciséis años.",
+    "en": "Is she seventeen? Yes, and he is sixteen.",
+    "alt_en": [
+     "Is she seventeen years old? Yes, and he is sixteen years old."
+    ],
+    "why": "English omitted the second sentence.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted tiene dieciséis años? ¿Diecisiete?",
+    "en": "Are you sixteen years old? Seventeen?",
+    "alt_en": [
+     "Are you sixteen? Seventeen?"
+    ],
+    "why": "Literal 'do you have sixteen years' alt is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Hola! ¿Cuántos años tienes? / Tengo diecisiete.",
+    "en": "Hi! How old are you? / I am seventeen.",
+    "alt_en": [
+     "Hello! How old are you? / I'm seventeen."
+    ],
+    "why": "Literal 'how many years do you have' alt is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m03.u06": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos veintiún amigos extranjeros.",
+    "en": "We have twenty-one foreign friends.",
+    "alt_en": [
+     "We have twenty-one friends from other countries."
+    ],
+    "why": "Veintiuno apocopates to veintiún before masculine plural noun.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La amiga de Ana tiene diecinueve años y es mexicana.",
+    "en": "Ana's friend is nineteen years old and is Mexican.",
+    "alt_en": [
+     "Ana's friend is nineteen and is Mexican."
+    ],
+    "why": "Remove unnatural 'The friend of Ana' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El profesor José tiene treinta años y es de Puebla.",
+    "en": "Professor José is thirty years old and is from Puebla.",
+    "alt_en": [
+     "José, the teacher, is thirty years old and is from Puebla."
+    ],
+    "why": "Replace unnatural 'The teacher José' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos años tienes? / Tengo diecinueve años. ¿Y tú?",
+    "en": "How old are you? / I'm nineteen years old. And you?",
+    "alt_en": [
+     "How old are you? / I am nineteen years old. And you?"
+    ],
+    "why": "Dialogue is fine; remove unnatural 'I have nineteen years' alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m03.u07": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos años tienes? / Tengo cincuenta años.",
+    "en": "How old are you? / I'm fifty years old.",
+    "alt_en": [
+     "How old are you? / I am fifty."
+    ],
+    "why": "Literal 'have years' alternative is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros no tenemos cuarenta años, tenemos cincuenta.",
+    "en": "We are not forty years old, we are fifty.",
+    "alt_en": [
+     "We aren't forty years old; we're fifty."
+    ],
+    "why": "Literal alternative is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Mr. Carlos' is acceptable English; original fine.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, señorita, ¿usted tiene sesenta años?",
+    "en": "Excuse me, miss, are you sixty years old?",
+    "alt_en": [
+     "Pardon me, miss, are you sixty?"
+    ],
+    "why": "Remove literal 'do you have sixty years'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos cuarenta años y ustedes tienen cuarenta años también.",
+    "en": "We are forty years old and you all are forty years old too.",
+    "alt_en": [
+     "We are forty and you all are forty too."
+    ],
+    "why": "Remove literal 'have forty years' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Mr. Carlos' is acceptable English; original fine.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué edad tiene usted? / Tengo cincuenta años.",
+    "en": "How old are you? / I am fifty years old.",
+    "alt_en": [
+     "What is your age? / I'm fifty years old."
+    ],
+    "why": "Literal alternative is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 7
+ },
+ "es.a1.m03.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Ciento veinte is correct; cien is only used for exactly 100.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Mil estudiantes? ¡No! Son cien estudiantes.",
+    "en": "A thousand students? No! There are one hundred students.",
+    "alt_en": [
+     "One thousand students? No! It's one hundred students."
+    ],
+    "why": "'There are' is more natural English for the count.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos años tienes? Tengo noventa años.",
+    "en": "How old are you? I'm ninety years old.",
+    "alt_en": [
+     "How old are you? I'm ninety."
+    ],
+    "why": "The literal alternative translation is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m03.u09": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "¿Cómo se escribe? is the target phrase; spelling numbers fits.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Son cuatro' is standard in Spanish arithmetic.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros restamos tres menos uno y son dos.",
+    "en": "We subtract one from three and get two.",
+    "alt_en": [
+     "We do three minus one and get two.",
+     "We subtract three minus one, and it's two."
+    ],
+    "why": "Spanish is fine; English 'subtract three minus one' is awkward.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sumo dos y tres, y son cinco.",
+    "en": "I add two and three, and it's five.",
+    "alt_en": [
+     "I add two and three, and the total is five.",
+     "I add two and three and get five."
+    ],
+    "why": "Spanish is fine; English alternative 'add two plus three' is awkward.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m03.u10": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Habla inglés? Hablo poco inglés, señora.",
+    "en": "Do you speak English? I speak little English, ma'am.",
+    "alt_en": [
+     "Do you speak English? I don't speak much English, ma'am."
+    ],
+    "why": "Señora requires usted; question should use habla.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué tal, Ana? ¿Ustedes tienen algo de Perú? / Más o menos, tenemos poco.",
+    "en": "How's it going, Ana? Do you all have something from Peru? / So-so, we have a little.",
+    "alt_en": [
+     "What's up, Ana? Do you all have anything from Peru? / More or less, we have a little."
+    ],
+    "why": "Natural English: 'a little'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "¿Es nada? is ungrammatical and the context is unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Es demasiado? No, es poco.",
+    "en": "Is it too much? No, it's not much.",
+    "alt_en": [
+     "Is it too much? No, it's little."
+    ],
+    "why": "More natural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos demasiado y ustedes tienen poco.",
+    "en": "We have too much and you all don't have much.",
+    "alt_en": [
+     "We have too much and you all have little."
+    ],
+    "why": "Fix ungrammatical alt, natural English.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m03.u11": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El punto está bastante bien.",
+    "en": "The point is quite good.",
+    "alt_en": [
+     "The point is quite fine.",
+     "The point is pretty good."
+    ],
+    "why": "Estar with bien; ser bien is ungrammatical.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Es la mitad de un par?",
+    "en": "Is it half of a pair?",
+    "alt_en": [
+     "Is that half of a pair?"
+    ],
+    "why": "Alt 'she' was wrong; 'it' is correct.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La mitad es bastante poca.",
+    "en": "Half is quite little.",
+    "alt_en": [
+     "The half is quite small.",
+     "Half is rather small."
+    ],
+    "why": "Poca agrees with mitad as an adjective; bastante poco is awkward.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m03.u12": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros hablamos de la cantidad total. / Es mucho.",
+    "en": "We talk about the total amount. / It's a lot.",
+    "alt_en": [
+     "We are talking about the total amount. / It's a lot."
+    ],
+    "why": "Original reply was illogical; a statement answers properly.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Es demasiado' is correct as an adverbial predicate; natural in Mexico.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuánto es todo? ¿Cuál es el total?",
+    "en": "How much is everything? What is the total?",
+    "alt_en": [
+     "How much is all of it? What is the total?"
+    ],
+    "why": "Clearer, natural follow-up question; uses present tense only.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m04.u01": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cómo se llama su profesora? / Su profesora es la señora Laura.",
+    "en": "What is your (formal) teacher's name? / Your teacher is Mrs. Laura.",
+    "alt_en": [
+     "What is your teacher called? / Your teacher is Mrs. Laura.",
+     "What is her teacher's name? / Her teacher is Mrs. Laura."
+    ],
+    "why": "Original su is ambiguous; English should match the formal 'your' reading.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Es su número, señor? / No, mi número es el diez.",
+    "en": "Is it your number, sir? / No, my number is ten.",
+    "alt_en": [
+     "Is this your number, sir? / No, my number is ten."
+    ],
+    "why": "'El cero' is odd without context; a plain number is more natural.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m04.u02": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo tengo una familia.",
+    "en": "I have a family.",
+    "alt_en": [],
+    "why": "Alt 'one family' is misleading; remove it.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos años tiene su padre? / Mi padre tiene cincuenta años.",
+    "en": "How old is your father? / My father is fifty years old.",
+    "alt_en": [
+     "How old is your dad? / My father is fifty."
+    ],
+    "why": "Literal alt is unnatural English; replace it.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Well, thank you' is acceptable; original is fine.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m04.u03": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nuestro abuelo tiene noventa años.",
+    "en": "Our grandfather is ninety years old.",
+    "alt_en": [
+     "Our grandpa is ninety years old.",
+     "Our grandfather is ninety."
+    ],
+    "why": "Remove unnatural literal 'has ninety years' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos hijos tienen ustedes? / Tenemos dos hijos y una hija.",
+    "en": "How many children do you all have? / We have two sons and a daughter.",
+    "alt_en": [
+     "How many kids do you all have? / We have two sons and one daughter."
+    ],
+    "why": "Alt 'two children and one daughter' was illogical.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Quién es su abuelo? / Es el señor José, el padre de mi madre.",
+    "en": "Who is your grandfather? / He is Mr. José, my mother's father.",
+    "alt_en": [
+     "Who's your grandfather? / That's Mr. José, my mother's father.",
+     "Who is your grandfather? / He is José, my mother's father."
+    ],
+    "why": "Mr. with a first name is acceptable in translation of 'señor José'; add plain alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m04.u04": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted es de México? / Sí, soy de Guadalajara.",
+    "en": "Are you from Mexico? / Yes, I'm from Guadalajara.",
+    "alt_en": [
+     "Are you from Mexico? / Yes, I am from Guadalajara."
+    ],
+    "why": "Natural phrasing; 'una persona de México' is stilted.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La gente de México es muy buena. / ¡Qué bien!",
+    "en": "The people of Mexico are very nice. / How nice!",
+    "alt_en": [
+     "The people from Mexico are very nice. / That's great!",
+     "Mexican people are very good. / That's great!"
+    ],
+    "why": "'Es muy bien' is ungrammatical; use 'buena'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m04.u05": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; niño is a basic word, and B's fix is illogical.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos un bebé y una niña.",
+    "en": "We have a baby and a girl.",
+    "alt_en": [
+     "We have a baby and a little girl."
+    ],
+    "why": "Remove the 'baby girl' alt, which changes the meaning.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m04.u06": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi primo Carlos es estudiante.",
+    "en": "My cousin Carlos is a student.",
+    "alt_en": [
+     "My cousin Carlos is a pupil."
+    ],
+    "why": "Original alt was redundant; replace with distinct alternative.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Su sobrino tiene ocho años? / No, tiene diez años.",
+    "en": "Is your nephew eight years old? / No, he is ten years old.",
+    "alt_en": [
+     "Is your nephew eight? / No, he is ten."
+    ],
+    "why": "Natural English for age.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Tengo un sobrino gemelo.",
+    "en": "I have a twin nephew.",
+    "alt_en": [
+     "I have a nephew who is a twin."
+    ],
+    "why": "Remove unnatural 'one' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nuestra abuela tiene setenta años.",
+    "en": "Our grandmother is seventy years old.",
+    "alt_en": [
+     "Our grandma is seventy."
+    ],
+    "why": "English age uses 'is', not 'has'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m04.u07": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La mujer es mi esposa.",
+    "en": "The woman is my wife.",
+    "alt_en": [
+     "The woman is my wife."
+    ],
+    "why": "Alt 'That woman' adds a demonstrative not in the Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Quién es la mujer? / Es mi esposa, Ana.",
+    "en": "Who is the woman? / She is my wife, Ana.",
+    "alt_en": [
+     "Who is the woman? / She's my wife, Ana."
+    ],
+    "why": "Alt 'that woman' adds a demonstrative not in the Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m04.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi abuelo es mayor y mi abuela es joven.",
+    "en": "My grandfather is older and my grandmother is young.",
+    "alt_en": [
+     "My grandfather is elderly and my grandmother is young."
+    ],
+    "why": "Avoids untaught 'tenemos'; simpler, natural present-tense structure.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m04.u09": {
+  "decisions": {
+   "3": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Ana y Luis son novios. Son una pareja muy buena.",
+    "en": null,
+    "alt_en": null,
+    "why": "Use buena to agree with pareja."
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi hermano tiene novia. Su novia es de Puebla.",
+    "en": "My brother has a girlfriend. His girlfriend is from Puebla.",
+    "alt_en": [
+     "My brother has a girlfriend. His girlfriend is from Puebla."
+    ],
+    "why": "Alt said 'Her girlfriend'; wrong.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tu novio es mexicano? / Sí, y estamos casados.",
+    "en": "Is your boyfriend Mexican? / Yes, and we are married.",
+    "alt_en": [
+     "Is your boyfriend Mexican? / Yes, and we're married."
+    ],
+    "why": "Casado takes estar; also novio and married is odd but fine.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Doña Carmen, ¿su hija tiene novio?",
+    "en": "Doña Carmen, does your daughter have a boyfriend?",
+    "alt_en": [
+     "Mrs. Carmen, does your daughter have a boyfriend?"
+    ],
+    "why": "Ma'am Carmen is unnatural in English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi abuelo es viejo y mi abuela es mayor. Están casados.",
+    "en": "My grandfather is old and my grandmother is elderly. They are married.",
+    "alt_en": [
+     "My grandpa is old and my grandma is elderly. They are married."
+    ],
+    "why": "Estar with casado.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi hermana es la novia de Pablo.",
+    "en": "My sister is Pablo's girlfriend.",
+    "alt_en": [
+     "My sister is Pablo's girlfriend."
+    ],
+    "why": "Bride is wrong in this context.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted tiene novio, señorita?",
+    "en": "Do you have a boyfriend, miss?",
+    "alt_en": [
+     "Do you have a boyfriend, miss?"
+    ],
+    "why": "Groom is wrong here.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros somos una pareja. / ¡Qué bien!",
+    "en": "We are a couple. / How nice!",
+    "alt_en": [
+     "We're a couple. / That's great!"
+    ],
+    "why": "Partners is ambiguous.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 7
+ },
+ "es.a1.m04.u10": {
+  "decisions": {
+   "8": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Mi suegra es una persona muy buena.",
+    "en": null,
+    "alt_en": [
+     "My mother-in-law is a very good person."
+    ],
+    "why": "Use “buena,” not “bien”; the alternative “a very well person” is also incorrect."
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Quién es la madrina de tu hija? / Mi tía Laura es la madrina de mi hija.",
+    "en": "Who is your daughter's godmother? / My aunt Laura is my daughter's godmother.",
+    "alt_en": [
+     "Who is the godmother of your daughter? / My aunt Laura is the godmother of my daughter."
+    ],
+    "why": "Answer must match question about the daughter's godmother.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi madrina es la señora Ana. Ella es la madre de mi esposo.",
+    "en": "My godmother is Mrs. Ana. She is my husband's mother.",
+    "alt_en": [
+     "My godmother is Señora Ana. She is the mother of my husband.",
+     "My godmother is Ana. She is my husband's mother."
+    ],
+    "why": "Keep Spanish; the English 'Mrs. Ana' is odd, so offer Señora.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m05.u01": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros tenemos una casa grande y nueva en Monterrey.",
+    "en": "We have a big new house in Monterrey.",
+    "alt_en": [
+     "We have a large new house in Monterrey.",
+     "We have a big and new house in Monterrey."
+    ],
+    "why": "vivimos likely untaught; tenemos is used elsewhere in the unit.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m05.u02": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; 'grande' is basic and likely taught earlier.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'¡Qué bonita es la puerta...!' is correct and natural Mexican Spanish.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m05.u03": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Ana no habla inglés porque habla español.",
+    "en": "Ana doesn't speak English because she speaks Spanish.",
+    "alt_en": [
+     "Ana does not speak English because she speaks Spanish."
+    ],
+    "why": "Original reasoning is illogical; Mexico doesn't imply no English.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "vivimos is regular present; sentence is natural and correct.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m05.u04": {
+  "decisions": {
+   "3": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Mi padre está muy enojado.",
+    "en": null,
+    "alt_en": null,
+    "why": "Use estar for a temporary emotional state."
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú eres feliz, Pablo? / Sí, yo soy feliz.",
+    "en": "Are you happy, Pablo? / Yes, I'm happy.",
+    "alt_en": [
+     "Are you happy, Pablo? / Yes, I am happy."
+    ],
+    "why": "Ser with triste/contento is unnatural; ser feliz works.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted es feliz, señora? / Sí, gracias.",
+    "en": "Are you happy, ma'am? / Yes, thank you.",
+    "alt_en": [
+     "Are you happy, ma'am? / Yes, thanks."
+    ],
+    "why": "Ser contento is unnatural; ser feliz is natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes son felices?",
+    "en": "Are you all happy?",
+    "alt_en": [
+     "Are you happy?"
+    ],
+    "why": "Ser with triste/contento is unnatural; use feliz.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros somos muy felices y ustedes son muy felices.",
+    "en": "We are very happy and you all are very happy.",
+    "alt_en": [
+     "We are very happy and you are very happy."
+    ],
+    "why": "Ser contento is unnatural; felices is fine with ser.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m05.u05": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú tienes miedo? / No, no tengo miedo.",
+    "en": "Are you afraid? / No, I'm not afraid.",
+    "alt_en": [
+     "Are you scared? / No, I'm not scared."
+    ],
+    "why": "Literal 'have fear' is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo estoy preocupado, pero mi hermana es tranquila.",
+    "en": "I am worried, but my sister is calm.",
+    "alt_en": [
+     "I'm worried, but my sister is calm."
+    ],
+    "why": "Worried as a state takes estar.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi amigo está preocupado porque su esposa es nerviosa.",
+    "en": "My friend is worried because his wife is nervous.",
+    "alt_en": [
+     "My friend is worried because his wife is a nervous person."
+    ],
+    "why": "Worried as a state takes estar.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Odd interjection; unnatural and confusing for A1 learners.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m05.u06": {
+  "decisions": {
+   "1": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "¡Hola! ¿Tú estás asustado? / No, no estoy asustado.",
+    "en": null,
+    "alt_en": null,
+    "why": "Use estar, not ser, with asustado."
+   },
+   "2": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Nosotros estamos emocionados porque la familia es grande.",
+    "en": null,
+    "alt_en": [
+     "We are excited because the family is large."
+    ],
+    "why": "Use estar with emocionados; “moved” is not a correct translation here."
+   },
+   "3": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "¿Usted está sorprendido? / Sí, estoy sorprendido.",
+    "en": null,
+    "alt_en": null,
+    "why": "Use estar, not ser, with sorprendido."
+   }
+  },
+  "asked": 0
+ },
+ "es.a1.m05.u07": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'blanco y negro' is a fixed color pairing; it's natural and correct.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Question 'is the color easy?' is semantically odd, and 'friend' is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m05.u08": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural, correct; 'te gusta' is standard A1 and fine.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m06.u01": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural; reviewer B's fix is identical to the original.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m06.u02": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Ustedes viven lejos, pero nosotros vivimos cerca.",
+    "en": "You all live far away, but we live nearby.",
+    "alt_en": [
+     "You all live far away, but we live close by.",
+     "You all live far, but we live close."
+    ],
+    "why": "English 'live near' needs an object; 'nearby' is natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señor, el profesor está delante, ¿no está aquí?",
+    "en": "Sir, the teacher is in front, isn't he here?",
+    "alt_en": [
+     "Sir, the teacher is ahead, isn't he here?"
+    ],
+    "why": "Original question contradicts itself; reviewer B's fix is logical.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde está mi familia? Está cerca de aquí.",
+    "en": "Where is my family? They are near here.",
+    "alt_en": [
+     "Where's my family? They're close by.",
+     "Where's my family? They're nearby."
+    ],
+    "why": "English family as people takes 'they'.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m06.u03": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No hay habitación aquí, pero hay dos cuartos.",
+    "en": "There is no bedroom here, but there are two rooms.",
+    "alt_en": [
+     "There's no bedroom here, but there are two rooms.",
+     "There is no room here, but there are two rooms."
+    ],
+    "why": "English 'no room... two rooms' is contradictory; bedroom fixes it.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m06.u04": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'vive' is present tense; sentence is correct and natural.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m06.u05": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La sala está entre la cocina y el dormitorio.",
+    "en": "The living room is between the kitchen and the bedroom.",
+    "alt_en": [
+     "The living room is between the kitchen and the bedroom."
+    ],
+    "why": "A house can't be between its own rooms; fix logic.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present 'hablamos sobre' is correct and natural; gerund not required.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m06.u06": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde está el comedor? / El comedor está aquí, junto a la cocina.",
+    "en": "Where is the dining room? / The dining room is here, next to the kitchen.",
+    "alt_en": [
+     "Where's the dining room? / The dining room is here, beside the kitchen."
+    ],
+    "why": "Standard form is \"junto a\"; \"junto de\" is nonstandard.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿El baño está enfrente? / Sí, está enfrente, junto a la sala.",
+    "en": "Is the bathroom opposite? / Yes, it's opposite, next to the living room.",
+    "alt_en": [
+     "Is the bathroom across the way? / Yes, it's across the way, beside the living room."
+    ],
+    "why": "Standard form is \"junto a\"; \"junto de\" is nonstandard.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m06.u07": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La cama está en mi cuarto.",
+    "en": "The bed is in my room.",
+    "alt_en": [
+     "The bed is in my bedroom."
+    ],
+    "why": "Alt 'My bed' adds ownership not in Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El escritorio está delante de la ventana, y la silla está detrás.",
+    "en": "The desk is in front of the window, and the chair is behind it.",
+    "alt_en": [
+     "The desk is in front of the window and the chair is behind."
+    ],
+    "why": "English needs an object after 'behind'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde está la escalera? / La escalera está delante de la pared.",
+    "en": "Where are the stairs? / The stairs are in front of the wall.",
+    "alt_en": [
+     "Where is the staircase? / The staircase is in front of the wall."
+    ],
+    "why": "Indoors, escalera means stairs, not ladder.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde está la escalera? / La escalera está delante de la puerta.",
+    "en": "Where are the stairs? / The stairs are in front of the door.",
+    "alt_en": [
+     "Where is the staircase? / The staircase is in front of the door."
+    ],
+    "why": "Alt 'ladder' is wrong in a house context.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m06.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El sillón está delante de la ventana.",
+    "en": "The armchair is in front of the window.",
+    "alt_en": [
+     "The armchair is in front of the window."
+    ],
+    "why": "Alt 'facing' changes meaning; replaced with accurate alt.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El sillón está cerca de la ventana y el sofá está lejos de la puerta.",
+    "en": "The armchair is near the window and the sofa is far from the door.",
+    "alt_en": [
+     "The armchair is close to the window and the sofa is far from the door."
+    ],
+    "why": "Alt wrongly said sofa twice; corrected.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m06.u09": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Alt 'watch' is consistent; original EN 'clock' is fine in context.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El patio de mi casa es pequeño, pero el jardín es grande.",
+    "en": "The patio at my house is small, but the garden is big.",
+    "alt_en": [
+     "My house's patio is small, but the garden is big.",
+     "The patio of my house is small, but the garden is big."
+    ],
+    "why": "More natural English preposition.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted tiene un reloj? / Sí, tengo un reloj nuevo.",
+    "en": "Do you have a watch? / Yes, I have a new watch.",
+    "alt_en": [
+     "Do you have a clock? / Yes, I have a new clock."
+    ],
+    "why": "Keep watch primary; alt is consistent.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m06.u10": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Sentence already has the accent; the reviewer's fix is identical to the original.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El espejo está delante de la ventana.",
+    "en": "The mirror is in front of the window.",
+    "alt_en": [
+     "The mirror is in front of the window."
+    ],
+    "why": "Remove 'over there', which is not in the Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m07.u01": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué día es hoy?",
+    "en": "What day is it today?",
+    "alt_en": [
+     "What day is today?"
+    ],
+    "why": "Alt is acceptable; keeping it is harmless, but A's fix is redundant",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural; alternative acceptable.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes hablan inglés el martes?",
+    "en": "Do you all speak English on Tuesday?",
+    "alt_en": [
+     "Do you all speak English on Tuesdays?"
+    ],
+    "why": "Singular 'on Tuesday' matches Spanish better.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Illogical premise about Mexico; awkward for A1.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 6
+ },
+ "es.a1.m07.u02": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El sábado y el domingo estamos en casa. Es muy tranquilo.",
+    "en": "On Saturday and Sunday we are at home. It is very calm.",
+    "alt_en": [
+     "On Saturday and Sunday we're at home. It's very peaceful."
+    ],
+    "why": "\"Somos familia\" is unnatural; \"estamos en casa\" works, and \"es tranquilo\" can refer to the situation.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m07.u03": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La semana tiene siete días. El mes tiene treinta días.",
+    "en": "A week has seven days. A month has thirty days.",
+    "alt_en": [
+     "The week has seven days. The month has thirty days."
+    ],
+    "why": "Spanish uses tener for how many days a week or month has.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿La semana es difícil, señor? / La semana es muy difícil, profesor.",
+    "en": "Is the week difficult, sir? / The week is very difficult, professor.",
+    "alt_en": [
+     "Is the week hard, sir? / The week is very hard, professor."
+    ],
+    "why": "Original question and reply were incoherent; 'Ayer también' did not fit.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mañana es viernes. Hoy es jueves. Hoy es un buen día.",
+    "en": "Tomorrow is Friday. Today is Thursday. Today is a good day.",
+    "alt_en": [],
+    "why": "Ayer es is ungrammatical in the present; the fix keeps the present tense.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Hoy es domingo. / Sí, y es el día de la familia.",
+    "en": "Today is Sunday. / Yes, and it's family day.",
+    "alt_en": [
+     "Today is Sunday. / Yes, and it's the day of the family."
+    ],
+    "why": "Ayer es is ungrammatical in the present; replaced with hoy.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m07.u04": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, señor, ¿qué hora es? / Son las cuatro.",
+    "en": "Excuse me, sir, what time is it? / It's four o'clock.",
+    "alt_en": [
+     "Sorry, sir, what time is it? / It's four."
+    ],
+    "why": "No 'gracias' was said, so 'de nada' is illogical.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Son las tres y cuarenta.",
+    "en": "It's 3:40.",
+    "alt_en": [
+     "It is 3:40.",
+     "It's three forty."
+    ],
+    "why": "Natural Spanish omits 'minutos'; English was unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m07.u05": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "«Es el mediodía» is natural and correct in Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "«Es la medianoche» is natural and correct.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Informal tú is fine; no formal context is stated.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct, natural present tense; fine for A1.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Es mediodía aquí, pero es de noche en México.",
+    "en": "It's noon here, but it's night in Mexico.",
+    "alt_en": [
+     "It is midday here, but it is night in Mexico."
+    ],
+    "why": "«Es de noche» is the natural expression; «es noche» is odd.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m07.u06": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m07.u07": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Spanish present for near future is natural; English 'we'll talk' is the correct rendering.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Luego hablamos, y pronto estoy en casa.",
+    "en": "We'll talk later, and I'll be home soon.",
+    "alt_en": [
+     "We talk later, and soon I'm home.",
+     "We'll talk later, and soon I'll be home."
+    ],
+    "why": "Keep natural English; replace the unnatural 'am home soon' alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m07.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Anoche needs past tense; only present allowed, so unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi casa está en el tercer piso y la primera casa es de Ana.",
+    "en": "My home is on the third floor, and the first house is Ana's.",
+    "alt_en": [
+     "My house is on the third floor, and the first house is Ana's."
+    ],
+    "why": "Floor is not the house; use está en.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Anoche needs past tense; present hace is wrong here.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m07.u09": {
+  "decisions": {
+   "3": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "La temperatura es buena hoy.",
+    "en": null,
+    "alt_en": null,
+    "why": "Bueno must agree with the feminine noun temperatura."
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Feliz cumpleaños! ¿Cuántos años tienes?",
+    "en": "Happy birthday! How old are you?",
+    "alt_en": [],
+    "why": "Tener is present tense and fine; the literal alt English is unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m07.u10": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El verano es bonito. / El invierno también es bonito.",
+    "en": "Summer is nice. / Winter is nice too.",
+    "alt_en": [
+     "Summer is pretty. / Winter is pretty too."
+    ],
+    "why": "Remove unnatural 'the' before seasons in English alternatives.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El verano, el invierno, la primavera y el otoño son bonitos.",
+    "en": "Summer, winter, spring and autumn are nice.",
+    "alt_en": [
+     "Summer, winter, spring and fall are pretty."
+    ],
+    "why": "Remove unnatural 'the' before seasons in English alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m07.u11": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué día es hoy? Es el 15 de noviembre.",
+    "en": "What day is it today? It's November 15th.",
+    "alt_en": [
+     "What day is it today? It's the fifteenth of November."
+    ],
+    "why": "Alt English lacked 'it'; ungrammatical.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué día es hoy? / Hoy es el primero de septiembre.",
+    "en": "What day is it today? / Today is the first of September.",
+    "alt_en": [
+     "What is today's date? / Today is September first."
+    ],
+    "why": "English 'What day is today' is unnatural; 'it' needed.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "En agosto hace sol en Monterrey y hace calor.",
+    "en": "In August it's sunny in Monterrey and it's hot.",
+    "alt_en": [
+     "In August it is sunny in Monterrey and it is hot."
+    ],
+    "why": "Removed unnatural 'there's sun' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m07.u12": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señora, ¿qué día es hoy? Hoy es martes, 5 de marzo.",
+    "en": "Ma'am, what day is it today? Today is Tuesday, March 5th.",
+    "alt_en": [
+     "Ma'am, what day is it today? Today is Tuesday, the 5th of March."
+    ],
+    "why": "Original fine; only the unnatural alt translation needed fixing.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "En marzo está nublado y lluvioso.",
+    "en": "It's cloudy and rainy in March.",
+    "alt_en": [
+     "In March it is cloudy and rainy."
+    ],
+    "why": "Weather adjectives fit the weather, not the sky; use impersonal.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿El lunes está lluvioso en México? No, está soleado.",
+    "en": "Is it rainy in Mexico on Monday? No, it's sunny.",
+    "alt_en": [
+     "Is it rainy in Mexico on Monday? No, it is sunny."
+    ],
+    "why": "Weather adjectives use estar; avoids the odd 'day is rainy' ser phrasing.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m08.u01": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted se baña hoy?",
+    "en": "Are you taking a bath today?",
+    "alt_en": [
+     "Are you going to take a bath today?"
+    ],
+    "why": "Present-tense question about today; the alt 'Do you take a bath today?' is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, yo me levanto y luego me baño.",
+    "en": "Yes, I get up and then I take a bath.",
+    "alt_en": [
+     "Yes, I get up and then I bathe."
+    ],
+    "why": "Logical order: getting up comes before bathing.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m08.u02": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural and correct; luego is common A1 vocabulary and the sentence is fine.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde estudias tú? / Yo estudio aquí y mi casa está cerca.",
+    "en": "Where do you study? / I study here, and my house is nearby.",
+    "alt_en": [
+     "Where are you studying? / I study here; my house is close."
+    ],
+    "why": "Comma splice fixed with y; English made natural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m08.u03": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, señora, ¿usted todavía trabaja aquí?",
+    "en": "Excuse me, ma'am, do you still work here?",
+    "alt_en": [
+     "Sorry, ma'am, do you still work here?",
+     "Excuse me, ma'am, are you still working here?"
+    ],
+    "why": "Avoids informal command form with formal usted.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted ya desayuna? Yo todavía no desayuno.",
+    "en": "Do you already have breakfast? I don't have breakfast yet.",
+    "alt_en": [
+     "Are you having breakfast already? I'm not having breakfast yet."
+    ],
+    "why": "Todavía no is correct; translations must stay in present tense.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Reflexive verbs are not taught at this A1 stage.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m08.u04": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenas tardes, señora. ¿Cómo está usted? / Muy bien, gracias. ¿Y usted?",
+    "en": "Good afternoon, ma'am. How are you? / Very well, thank you. And you?",
+    "alt_en": [
+     "Good afternoon, ma'am. How are you? / Very well, thanks. And you?"
+    ],
+    "why": "Reply was disconnected; B's fix is natural and uses present tense.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m08.u05": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted trabaja ahora? / No, ahora descanso.",
+    "en": "Are you working now? / No, I'm resting now.",
+    "alt_en": [
+     "Do you work now? / No, now I rest.",
+     "Are you working now? / No, I am resting now."
+    ],
+    "why": "Natural English uses present continuous for right now.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Antes estudiamos y después trabajamos.",
+    "en": "First we study and then we work.",
+    "alt_en": [
+     "First we study and afterward we work.",
+     "We study first and work afterward."
+    ],
+    "why": "Spanish is fine; English 'before' was unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Después, ustedes están en casa.",
+    "en": "Afterward, you all are at home.",
+    "alt_en": [
+     "Later, you all are at home.",
+     "Afterward, you are all at home."
+    ],
+    "why": "Remove the ungrammatical standalone 'After' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Aquí hay sol cada día, pero no hay lluvia cada día.",
+    "en": "It's sunny here every day, but it doesn't rain every day.",
+    "alt_en": [
+     "There is sun here every day, but not rain every day."
+    ],
+    "why": "Original 'el sol es diario' is unnatural; present only.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m08.u06": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Este mes trabajo mucho.",
+    "en": "This month I work a lot.",
+    "alt_en": [
+     "This month I'm working a lot."
+    ],
+    "why": "Past marker with present verb is ungrammatical; the fix uses present only.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "A monthly greeting is semantically odd and unnatural.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m08.u07": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present 'nace' for past birth is unnatural; no past tense allowed.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde nace el bebé? / Nace en Puebla. La familia está feliz.",
+    "en": "Where is the baby born? / The baby is born in Puebla. The family is happy.",
+    "alt_en": [
+     "Where is the baby going to be born? / The baby is born in Puebla. The family is happy."
+    ],
+    "why": "Present nace works for a current birth; fix English.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Se casan' is natural present for getting married.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present 'nace' for past birth is unnatural; no past tense allowed.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Sentence already has question marks; fine as written.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m08.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué hace usted hoy?",
+    "en": "What are you doing today?",
+    "alt_en": [
+     "What do you do today?",
+     "What are you doing today, ma'am?"
+    ],
+    "why": "Remove gendered 'sir'; keep natural formal question.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m09.u01": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señor, ¡salud! ¿Su café está bien?",
+    "en": "Sir, cheers! Is your coffee good?",
+    "alt_en": [
+     "Sir, cheers! Is your coffee fine?",
+     "Sir, cheers! Is your coffee okay?"
+    ],
+    "why": "¡Salud! is ambiguous, but 'Bless you' clashes with the toast context.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m09.u02": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'We have coffee and bread' is natural; alt covers literal reading.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted toma café o jugo? / Yo tomo café, gracias.",
+    "en": "Do you want coffee or juice? / I'll have coffee, thank you.",
+    "alt_en": [
+     "Do you drink coffee or juice? / I drink coffee, thank you.",
+     "Do you have coffee or juice? / I have coffee, thank you."
+    ],
+    "why": "'Take coffee' is unnatural; 'drink' or 'have' is better.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m09.u03": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No, gracias. Yo tomo té.",
+    "en": "No, thank you. I drink tea.",
+    "alt_en": [
+     "No thanks, I drink tea.",
+     "No, thanks. I have tea."
+    ],
+    "why": "Remove future 'I'll have' from alternatives.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú bebes refresco o jugo? / Yo bebo refresco, por favor.",
+    "en": "Do you drink soda or juice? / I drink soda, please.",
+    "alt_en": [
+     "Do you drink soda or juice? / I have soda, please."
+    ],
+    "why": "Natural 'soda'; avoid future in alternatives.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Tomar sal' is unnatural; 'usar' fix is odd for breakfast.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La bebida es muy importante aquí.",
+    "en": "Drink is very important here.",
+    "alt_en": [
+     "The drink is very important here.",
+     "Beverages are very important here."
+    ],
+    "why": "Make English generic; Spanish stays valid.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El té y el refresco son bebidas.",
+    "en": "Tea and soda are drinks.",
+    "alt_en": [
+     "Tea and soda are beverages.",
+     "Tea and soft drinks are drinks."
+    ],
+    "why": "Use natural 'soda' instead of singular 'soft drink'.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m09.u04": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El pescado está muy bueno hoy.",
+    "en": "The fish is very good today.",
+    "alt_en": [
+     "The fish is really good today."
+    ],
+    "why": "Estar for taste today is more natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi mamá cocina pollo con azúcar.",
+    "en": "My mom cooks chicken with sugar.",
+    "alt_en": [
+     "My mother cooks chicken with sugar."
+    ],
+    "why": "Use con; sal is not taught yet.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El pescado está muy bueno y el pollo también.",
+    "en": "The fish is very good and the chicken too.",
+    "alt_en": [
+     "The fish is really good and the chicken as well."
+    ],
+    "why": "Bueno describes taste; 'bien' is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m09.u05": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Mañana is simple, and the verbs are present tense; fine.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Estar for location is standard and correct; sentence natural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Hay tomate hoy? / No, no hay tomate, pero hay cebolla.",
+    "en": "Are there tomatoes today? / No, there are no tomatoes, but there are onions.",
+    "alt_en": [
+     "Is there tomato today? / No, there is no tomato, but there is onion."
+    ],
+    "why": "Natural English uses plural count nouns.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El maíz es amarillo y el tomate es rojo.",
+    "en": "The corn is yellow and the tomato is red.",
+    "alt_en": [
+     "Corn is yellow and the tomato is red."
+    ],
+    "why": "English article made consistent; Spanish already correct.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m09.u06": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": null,
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, me gustan la zanahoria y la lechuga. / ¿Y usted?",
+    "en": "Yes, I like carrots and lettuce. / And you?",
+    "alt_en": [
+     "Yes, I like the carrot and the lettuce. / And you?"
+    ],
+    "why": "Plural subject needs gustan; remove unsupported 'sir'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros comemos verduras cada día y ustedes también, ¿no?",
+    "en": "We eat vegetables every day and you all do too, right?",
+    "alt_en": [
+     "We eat greens every day, and you all do too, right?"
+    ],
+    "why": "Alternative translation lacked a verb.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No me gusta el chile porque es muy picante.",
+    "en": "I don't like chili pepper because it is very spicy.",
+    "alt_en": [
+     "I don't like chili because it's very hot."
+    ],
+    "why": "'Malo' is odd for chile; picante is natural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": null,
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m09.u07": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Egg white and bean black are fine; white eggs are common.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, cocino arroz y frijoles. Hay tortillas y queso también.",
+    "en": "Yes, I cook rice and beans. There are tortillas and cheese too.",
+    "alt_en": [
+     "Yes, I cook rice and beans. There are tortillas and cheese as well."
+    ],
+    "why": "Alt had singular agreement with plural tortillas.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mucho gusto, señor. ¿Usted cocina arroz y huevos?",
+    "en": "Nice to meet you, sir. Do you cook rice and eggs?",
+    "alt_en": [
+     "Pleased to meet you, sir. Do you cook rice and eggs?"
+    ],
+    "why": "Plural huevos is more natural in Spanish and English.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m09.u08": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta la fruta.",
+    "en": "I like fruit.",
+    "alt_en": [
+     "I like the fruit.",
+     "I enjoy fruit."
+    ],
+    "why": "Removed unnatural 'pleasing to me' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú comes la naranja? / Sí, y yo como la manzana.",
+    "en": "Do you eat the orange? / Yes, and I eat the apple.",
+    "alt_en": [
+     "Are you eating the orange? / Yes, and I am eating the apple."
+    ],
+    "why": "Original 'tú comes la manzana' is illogical; answerer should use yo.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "In Mexico limón is lime; translation acceptable, lemon alt included.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Lime is the Mexican meaning; alt is fine.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m09.u09": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú comes plátano? / Sí, como plátano cada día.",
+    "en": "Do you eat bananas? / Yes, I eat bananas every day.",
+    "alt_en": [
+     "Do you eat banana? / Yes, I eat banana every day.",
+     "Do you eat bananas? / Yes, I eat a banana every day."
+    ],
+    "why": "Natural English uses plural bananas.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El mango es amarillo y la fresa es roja.",
+    "en": "The mango is yellow and the strawberry is red.",
+    "alt_en": [
+     "Mangoes are yellow and strawberries are red."
+    ],
+    "why": "Match Spanish articles; natural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú comes plátano? / Sí, como plátano y también piña.",
+    "en": "Do you eat bananas? / Yes, I eat bananas and pineapple too.",
+    "alt_en": [
+     "Do you eat bananas? / Yes, I eat bananas and also pineapple."
+    ],
+    "why": "Natural English uses plural bananas.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú comes plátano y fresa? / Sí, me gusta la fruta.",
+    "en": "Do you eat bananas and strawberries? / Yes, I like fruit.",
+    "alt_en": [
+     "Do you eat banana and strawberry? / Yes, I like fruit."
+    ],
+    "why": "Spanish fine; English needs plurals.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Te gusta la sandía? / Sí, y también el plátano.",
+    "en": "Do you like watermelon? / Yes, and bananas too.",
+    "alt_en": [
+     "Do you like watermelon? / Yes, and also bananas."
+    ],
+    "why": "Natural English uses plural bananas.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m10.u01": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Hola, señor. ¿Qué desea?",
+    "en": "Hello, sir. What would you like?",
+    "alt_en": [
+     "Hi, sir. What would you like?"
+    ],
+    "why": "'What do you want' too blunt for polite register.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "Semantically odd; 'importante' and 'demasiado' unnatural for a check.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "Ordering check with coffee is illogical; unnatural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Qué desea usted? / Para mí, una tortilla, por favor.",
+    "en": "What would you like? / For me, a tortilla, please.",
+    "alt_en": [
+     "What would you like? / For me, one tortilla, please."
+    ],
+    "why": "'What do you want' too blunt for polite register.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "'Para mí, la cuenta' is illogical; asking for check isn't 'for me'.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m10.u02": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La cuenta está aquí y la comida es muy buena, señora.",
+    "en": "The bill is here and the food is very good, ma'am.",
+    "alt_en": [
+     "The check is here and the food is very good, ma'am."
+    ],
+    "why": "Avoids untaught 'tengo'; natural and simple.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El restaurante es muy bueno y la comida es muy buena.",
+    "en": "The restaurant is very good and the food is very good.",
+    "alt_en": [
+     "The restaurant is very good and the food is very good too."
+    ],
+    "why": "'Comida de la mesa' unnatural; simplify.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m10.u03": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; nosotros forms are fine in this unit.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct; tú is used consistently, no mixing with usted.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; nosotros is acceptable at A1.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m10.u04": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi almuerzo es rico, ¿y tu cena?",
+    "en": "My lunch is tasty, and your dinner?",
+    "alt_en": [
+     "My lunch is tasty, and how is your dinner?"
+    ],
+    "why": "Elliptical question is fine in speech; 'rich' mistranslates rico.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Buenos días, ¿dónde está el desayuno?",
+    "en": "Good morning, where is breakfast?",
+    "alt_en": [
+     "Good morning, where is the breakfast?"
+    ],
+    "why": "English drops the article for meals.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Tú is acceptable and natural; no formality context required.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El desayuno es muy rico.",
+    "en": "Breakfast is very tasty.",
+    "alt_en": [
+     "Breakfast is delicious.",
+     "The breakfast is very tasty."
+    ],
+    "why": "'Rich' is misleading for rico.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Muchas gracias! La cena es muy rica. / ¡De nada!",
+    "en": "Thank you very much! Dinner is very tasty. / You're welcome!",
+    "alt_en": [
+     "Thanks a lot! Dinner is delicious. / You're welcome!"
+    ],
+    "why": "Remove unnatural 'very delicious'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La propina es para usted, señor. / Gracias, señorita.",
+    "en": "The tip is for you, sir. / Thank you, miss.",
+    "alt_en": [
+     "The tip is yours, sir. / Thank you, miss."
+    ],
+    "why": "'es de usted' is odd; 'para usted' is natural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El desayuno es dulce y rico.",
+    "en": "Breakfast is sweet and tasty.",
+    "alt_en": [
+     "The breakfast is sweet and tasty."
+    ],
+    "why": "'Rich' mistranslates rico.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 7
+ },
+ "es.a1.m10.u05": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿El pescado está fresco?",
+    "en": "Is the fish fresh?",
+    "alt_en": [],
+    "why": "'Cool' is wrong for fish; remove bad alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El pescado está fresco y delicioso.",
+    "en": "The fish is fresh and delicious.",
+    "alt_en": [],
+    "why": "'Cool' is wrong for fish; remove bad alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m10.u06": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m10.u07": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡El sándwich está muy rico! ¿Y usted? / También está rico, gracias.",
+    "en": "The sandwich is very tasty! And you? / It's also tasty, thanks.",
+    "alt_en": [
+     "The sandwich is really good! And you? / It's good too, thanks."
+    ],
+    "why": "Original reply did not answer the question about the sandwich.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "¿Qué desea usted? is natural and correct; not subjunctive.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "A sandwich being 'my dessert' is illogical for a beginner.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros volvemos mañana, porque el lunes hay tacos.",
+    "en": "We come back tomorrow, because on Monday there are tacos.",
+    "alt_en": [
+     "We return tomorrow, because on Monday there are tacos.",
+     "We are coming back tomorrow, because on Monday there are tacos."
+    ],
+    "why": "Spanish is fine; 'come back' is natural, keep both options.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m10.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo pido la sopa, por favor.",
+    "en": "I'll have the soup, please.",
+    "alt_en": [
+     "I'll order the soup, please.",
+     "I order the soup, please.",
+     "I ask for the soup, please."
+    ],
+    "why": "Natural English for ordering; Spanish unchanged; \"I'll\" is just a natural rendering.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m10.u09": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Qué bien! Yo no preparo la comida hoy, como en un restaurante.",
+    "en": "How nice! I'm not making the food today, I'm eating at a restaurant.",
+    "alt_en": [
+     "Great! I'm not making food today, I'm eating at a restaurant.",
+     "Great! I don't make the food today, I eat at a restaurant."
+    ],
+    "why": "Natural English for today's plan; Spanish is fine as is.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes preparan la sopa hoy? / Sí, y también preparamos el postre. ¡Qué rico!",
+    "en": "Are you all making the soup today? / Yes, and we're also making dessert. How yummy!",
+    "alt_en": [
+     "Do you all prepare the soup today? / Yes, and we also prepare the dessert. How delicious!"
+    ],
+    "why": "Buen provecho is odd before eating; natural English added.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m10.u10": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Nos vemos mañana! Yo me acuesto tarde hoy.",
+    "en": "See you tomorrow! I'm going to bed late today.",
+    "alt_en": [
+     "See you tomorrow! I'm going to bed late tonight.",
+     "See you tomorrow! I go to bed late today."
+    ],
+    "why": "Spanish is fine; the English alternatives needed adjusting. No new tense.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo me despierto temprano los lunes.",
+    "en": "I wake up early on Mondays.",
+    "alt_en": [
+     "I wake up early every Monday."
+    ],
+    "why": "Alternative 'on Monday' didn't match habitual 'los lunes'.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m11.u01": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta el café.",
+    "en": "I like coffee.",
+    "alt_en": [
+     "I like the coffee."
+    ],
+    "why": "Literal 'pleasing to me' is unnatural; replaced with natural alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No me gusta el café, pero me gusta el té.",
+    "en": "I don't like coffee, but I like tea.",
+    "alt_en": [
+     "I do not like coffee, but I like tea."
+    ],
+    "why": "Literal 'pleasing' alternative is unnatural; replaced with natural variant.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m11.u02": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta el deporte. / Yo también.",
+    "en": "I like sports. / Me too.",
+    "alt_en": [
+     "I like sport. / Me too."
+    ],
+    "why": "Remove misleading alt 'I like the sport'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Yes, I like it' is a valid natural translation.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta la película. / Yo también.",
+    "en": "I like the movie. / Me too.",
+    "alt_en": [
+     "I like the film. / Me too.",
+     "I like the movie. / So do I."
+    ],
+    "why": "'So do I' is valid; added 'film' variant.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m11.u03": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta el béisbol.",
+    "en": "I like baseball.",
+    "alt_en": [
+     "I love baseball."
+    ],
+    "why": "Literal alt unnatural; 'love' overstates but natural—better a natural alt.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Te gusta el tenis?",
+    "en": "Do you like tennis?",
+    "alt_en": [
+     "Do you enjoy tennis?"
+    ],
+    "why": "Literal 'pleasing' alt is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La pelota es roja.",
+    "en": "The ball is red.",
+    "alt_en": [],
+    "why": "'Red colored' alt is unnatural and redundant.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m11.u04": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "\"Juego de fútbol\" is understandable and natural enough; it also teaches the unit word juego.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La fiesta es el sábado. Hay música y canciones.",
+    "en": "The party is on Saturday. There is music and there are songs.",
+    "alt_en": [
+     "The party is Saturday. There's music and there are songs."
+    ],
+    "why": "English agreement: \"are\" is needed with plural songs.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m11.u05": {
+  "decisions": {
+   "6": {
+    "by": "agreed",
+    "decision": "fix",
+    "es": "Me gusta el baile y también la música de la radio.",
+    "en": "I like dancing and also the music on the radio.",
+    "alt_en": null,
+    "why": "“Música de radio” is unnatural here; the English translation is also awkward."
+   },
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Me gusta el baile!",
+    "en": "I like dancing!",
+    "alt_en": [
+     "I like dance!",
+     "I love dancing!"
+    ],
+    "why": "\"I like dance!\" is unnatural; \"Dancing pleases me\" is stilted.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m11.u06": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú juegas tenis?",
+    "en": "Do you play tennis?",
+    "alt_en": [],
+    "why": "Remove the misleading 'Are you playing' alternative; the Spanish is fine in Mexico.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted juega tenis los sábados?",
+    "en": "Do you play tennis on Saturdays?",
+    "alt_en": [],
+    "why": "Drop 'el' before tenis and remove the unnatural 'sir/madam' alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo nunca pierdo en el juego.",
+    "en": "I never lose in the game.",
+    "alt_en": [
+     "I never lose at the game."
+    ],
+    "why": "The English should match the Spanish more naturally; the Spanish is acceptable.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m11.u07": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Nosotros ganamos el partido hoy.",
+    "en": "We are winning the game today.",
+    "alt_en": [
+     "We win the game today.",
+     "We are winning the match today."
+    ],
+    "why": "Present simple with 'hoy' is awkward in English; progressive is natural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes bailan en la fiesta? / Sí, bailamos mucho.",
+    "en": "Do you all dance at the party? / Yes, we dance a lot.",
+    "alt_en": [
+     "Are you all dancing at the party? / Yes, we dance a lot."
+    ],
+    "why": "'Ganamos' does not answer a question about dancing.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct; the progressive alt is an acceptable translation.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m11.u08": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m12.u01": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'¡Qué bien!' is a natural reaction to the first line.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señora, ¿usted va al restaurante?",
+    "en": "Ma'am, are you going to the restaurant?",
+    "alt_en": [
+     "Ma'am, do you go to the restaurant?"
+    ],
+    "why": "Singular 'Señora' fits singular 'usted', not plural 'ustedes'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Spanish and English are correct; the alternatives already cover the variants.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m12.u02": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense 'vivimos' is correct, natural, and allowed; reviewer B's objection is unfounded.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m12.u03": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú tomas el metro o el camión?",
+    "en": "Do you take the subway or the bus?",
+    "alt_en": [
+     "Do you take the metro or the bus?"
+    ],
+    "why": "Camión in Mexico means bus; truck is wrong here.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, señora, ¿dónde está el camión grande?",
+    "en": "Excuse me, ma'am, where is the big bus?",
+    "alt_en": [
+     "Excuse me, ma'am, where is the large bus?"
+    ],
+    "why": "Keep taught word camión; Mexican meaning is bus.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El camión es nuevo, pero el metro es viejo.",
+    "en": "The bus is new, but the subway is old.",
+    "alt_en": [
+     "The bus is new, but the metro is old."
+    ],
+    "why": "Camión means bus in Mexico; bus vs subway fits.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El tren está en la ciudad.",
+    "en": "The train is in the city.",
+    "alt_en": [],
+    "why": "Remove incorrect 'downtown' alternative; ciudad means city.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m12.u04": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense is allowed; 'trabaja' is natural and correct.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m12.u05": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Vives en el barrio de Ana?",
+    "en": "Do you live in Ana's neighborhood?",
+    "alt_en": [
+     "Do you live in Ana's area?"
+    ],
+    "why": "Replace the unnatural 'neighborhood of Ana' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡La plaza está enfrente de la iglesia, en la esquina! ¿Ustedes van al pueblo hoy?",
+    "en": "The plaza is in front of the church, on the corner! Are you all going to the town today?",
+    "alt_en": [
+     "The square is in front of the church, on the corner! Are you all going to the village today?"
+    ],
+    "why": "Plaza in front of a boat is nonsensical; use church.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "drop",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Nonsensical, and boat is not a unit vocabulary word.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m12.u06": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La iglesia está delante del hotel.",
+    "en": "The church is in front of the hotel.",
+    "alt_en": [
+     "The church is in front of the hotel building."
+    ],
+    "why": "'Across from' is not equivalent to 'delante de'; remove it.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m12.u07": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Voy al estadio y también voy al museo.",
+    "en": "I'm going to the stadium, and I'm also going to the museum.",
+    "alt_en": [
+     "I go to the stadium, and I also go to the museum."
+    ],
+    "why": "Comma splice; add conjunction y for natural flow.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El correo está cerca de la biblioteca.",
+    "en": "The post office is near the library.",
+    "alt_en": [
+     "The post office is close to the library."
+    ],
+    "why": "Correo as building means post office; remove misleading 'mail' alt.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m12.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present 'van' + mañana is natural in Mexican Spanish; reviewer B's claim is wrong.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m13.u01": {
+  "decisions": {
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural, correct Spanish and English; entender is common and fine at A1.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m13.u02": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'La calle es recta' is natural and uses the new adjective recto.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m13.u03": {
+  "decisions": {
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, señor. ¿El vuelo a Monterrey es aquí? / Sí, es aquí.",
+    "en": "Excuse me, sir. Is the flight to Monterrey here? / Yes, it's here.",
+    "alt_en": [
+     "Pardon me, sir. Is the flight to Monterrey here? / Yes, it is here."
+    ],
+    "why": "Full answer 'es aquí' is natural; keeps present tense and vocabulary.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuánto es el viaje hacia la playa?",
+    "en": "How much is the trip toward the beach?",
+    "alt_en": [
+     "How much is the trip to the beach?",
+     "How much does the trip toward the beach cost?"
+    ],
+    "why": "Original is grammatical; hacia is the target word, so keep it.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m13.u04": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Allí' can be 'over there'; the translation and alternative are both fine.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m13.u05": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El lunes paso por tu casa.",
+    "en": "On Monday I'll stop by your house.",
+    "alt_en": [
+     "On Monday I'm stopping by your house.",
+     "On Monday I come by your house."
+    ],
+    "why": "Present for near future is natural; English should say stop by.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; 'corre' is simple present, which is allowed.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m13.u06": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m13.u07": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Los turistas suben al edificio.",
+    "en": "The tourists go up into the building.",
+    "alt_en": [
+     "The tourists are going up into the building.",
+     "The tourists go up to the building."
+    ],
+    "why": "Avoids implying exterior climbing; keeps natural reading.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú visitas a tu abuela hoy?",
+    "en": "Are you visiting your grandmother today?",
+    "alt_en": [
+     "Do you visit your grandmother today?"
+    ],
+    "why": "Natural English for a plan today.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo viajo a Puebla hoy.",
+    "en": "I'm traveling to Puebla today.",
+    "alt_en": [
+     "I travel to Puebla today.",
+     "I am traveling to Puebla today."
+    ],
+    "why": "Natural English; remove ir a + infinitive alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m13.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense fine; alt 'are crossing' is a valid translation.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Doblas a la izquierda? No, yo sigo derecho.",
+    "en": "Do you turn left? No, I go straight.",
+    "alt_en": [
+     "Do you turn to the left? No, I keep going straight."
+    ],
+    "why": "'Doblo todo recto' is unnatural; 'sigo derecho' is natural in Mexico.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El carro gira a la derecha.",
+    "en": "The car turns right.",
+    "alt_en": [
+     "The car turns to the right."
+    ],
+    "why": "'Spins' is a misleading alternative translation.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m14.u01": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El precio del café es muy bueno.",
+    "en": "The price of the coffee is very good.",
+    "alt_en": [
+     "The coffee's price is very good.",
+     "The coffee is very well priced."
+    ],
+    "why": "\"Precio bueno\" is natural in Mexican Spanish; \"muy barato\" fits less well with \"precio\".",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuánto es el total? / Son 200 pesos.",
+    "en": "How much is the total? / It's 200 pesos.",
+    "alt_en": [
+     "What's the total? / It's 200 pesos."
+    ],
+    "why": "Plural \"son\" is needed with 200 pesos.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and useful for practicing \"precio\" in the unit.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m14.u02": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "Asking the price of a banknote is unnatural; money isn't sold.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "2": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Un dólar es cien centavos' is natural and correct; 'son' is also possible.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El dólar está caro hoy.",
+    "en": "The dollar is expensive today.",
+    "alt_en": [
+     "The dollar is pricey today."
+    ],
+    "why": "Estar for a changing price is natural in Mexico.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "Odd sentence; agreement debatable and semantically unnatural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "drop",
+    "es": "",
+    "en": "",
+    "alt_en": [],
+    "why": "A banknote being expensive is unnatural; misleading for learners.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m14.u03": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted quiere una tarjeta?",
+    "en": "Do you want a card?",
+    "alt_en": [
+     "Do you want a card, sir?",
+     "Do you want a card, ma'am?"
+    ],
+    "why": "Remove 'Would you like' alt; keep present-tense English alternatives.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m14.u04": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m14.u05": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me gusta tu camisa roja.",
+    "en": "I like your red shirt.",
+    "alt_en": [
+     "I like your red shirt a lot."
+    ],
+    "why": "Literal alt is unnatural; replace with a natural one.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señora, ¿dónde están mis calcetines blancos? / Aquí están, señor.",
+    "en": "Ma'am, where are my white socks? / Here they are, sir.",
+    "alt_en": [
+     "Madam, where are my white socks? / Here they are, sir."
+    ],
+    "why": "Dialogue speakers differ: a man asks a woman, she replies señor.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "¿Cuánto es...? is natural in Mexico for prices.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'es cincuenta pesos' is natural; cuesta not required.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m14.u06": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m14.u07": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m14.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted vende ropa?",
+    "en": "Do you sell clothes?",
+    "alt_en": [
+     "Are you selling clothes?"
+    ],
+    "why": "Usted is singular; remove the plural 'Do you all' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m15.u01": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Informal tú with 'estudiante' context is natural; the sentence is correct.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Más despacio, por favor. No entiendo. / Perdón. ¿Cómo se dice 'work' en español?",
+    "en": "More slowly, please. I don't understand. / Sorry. How do you say 'work' in Spanish?",
+    "alt_en": [
+     "Slower, please. I don't understand. / Excuse me. How do you say 'work' in Spanish?"
+    ],
+    "why": "Asking how to say a Spanish word in Spanish is illogical.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Perdón, más despacio, por favor.",
+    "en": "Sorry, more slowly, please.",
+    "alt_en": [
+     "Excuse me, more slowly, please.",
+     "Excuse me, slower, please."
+    ],
+    "why": "Remove unnatural 'Pardon' alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No entiendo. ¿Cómo se dice 'fútbol' en inglés?",
+    "en": "I don't understand. How do you say 'fútbol' in English?",
+    "alt_en": [
+     "I do not understand. How do you say 'fútbol' in English?"
+    ],
+    "why": "'Fútbol' is already Spanish; asking for English makes sense.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m15.u02": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde están ustedes? / Estamos en la empresa del abogado.",
+    "en": "Where are you all? / We are at the lawyer's company.",
+    "alt_en": [
+     "Where are you all? / We are at the lawyer's office."
+    ],
+    "why": "Alt 'business' is unnatural; replace with natural alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense of trabajar is fine; only present tense required.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m15.u03": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi padre es dentista y mi madre es cocinera.",
+    "en": "My father is a dentist and my mother is a cook.",
+    "alt_en": [
+     "My dad is a dentist and my mom is a cook."
+    ],
+    "why": "Original is stilted; simpler natural sentence, but profession word is practiced elsewhere.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m15.u04": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi jefe es el señor Gómez.",
+    "en": "My boss is Mr. Gómez.",
+    "alt_en": [
+     "My boss is Mr. Gómez."
+    ],
+    "why": "Alt left 'señor' untranslated; replace with Mr.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Pablo y tú están en la misma clase?",
+    "en": "Are you and Pablo in the same class?",
+    "alt_en": [
+     "Are you and Pablo in the same class?"
+    ],
+    "why": "Tú y Pablo with están is odd; Pablo y tú is more natural; still ok.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m15.u05": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m15.u06": {
+  "decisions": {},
+  "asked": 0
+ },
+ "es.a1.m15.u07": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Sobre el escritorio' is natural and correct.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Thanking the teacher after directions is a natural reply.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde está su cuaderno? / Aquí está, señora.",
+    "en": "Where is your notebook? / Here it is, ma'am.",
+    "alt_en": [
+     "Where's your notebook? / Here it is, ma'am."
+    ],
+    "why": "Formal 'señora' calls for 'su'.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m15.u08": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted tiene una pluma? / Sí, tengo una pluma azul. ¿La tarea es difícil?",
+    "en": "Do you have a pen? / Yes, I have a blue pen. Is the homework hard?",
+    "alt_en": [
+     "Do you have a pen? / Yes, I have a blue pen. Is the homework difficult?"
+    ],
+    "why": "Third sentence is unrelated to the dialogue; it reads as an awkward addition.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Esta es su pluma, profesora? / Sí, muchas gracias.",
+    "en": "Is this your pen, professor? / Yes, thank you very much.",
+    "alt_en": [
+     "Is this your pen, teacher? / Yes, thanks a lot.",
+     "Is this your pen, Professor? / Yes, thanks a lot."
+    ],
+    "why": "'Profesora' as address is better rendered 'professor'; 'teacher' is stilted.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m15.u09": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El señor escribe el número de teléfono.",
+    "en": "The man writes the phone number.",
+    "alt_en": [
+     "The gentleman writes the phone number.",
+     "The man writes down the phone number."
+    ],
+    "why": "'Gentleman' sounds stiff; 'writes down' is natural for escribir here.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m16.u01": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "No tengo hambre, pero tengo sed. / ¿Quieres agua?",
+    "en": "I'm not hungry, but I'm thirsty. / Do you want water?",
+    "alt_en": [
+     "I am not hungry, but I am thirsty. / Do you want water?"
+    ],
+    "why": "Literal 'have hunger' alt is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Tengo mucha hambre!",
+    "en": "I'm very hungry!",
+    "alt_en": [
+     "I'm really hungry!",
+     "I am very hungry!"
+    ],
+    "why": "Literal 'a lot of hunger' alt is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural enough; answering with state is acceptable for A1.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señora, ¿tiene usted hambre? / No, gracias, pero tengo sed.",
+    "en": "Ma'am, are you hungry? / No, thank you, but I'm thirsty.",
+    "alt_en": [
+     "Ma'am, are you hungry? / No, thanks, but I'm thirsty."
+    ],
+    "why": "Literal 'have hunger' alt is unnatural.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m16.u02": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Tengo los ojos negros.",
+    "en": "I have dark eyes.",
+    "alt_en": [
+     "I have black eyes"
+    ],
+    "why": "'Black eyes' in English suggests bruises; 'dark eyes' is natural.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural enough; 'mi corazón está contento' is acceptable.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Su cara está roja.",
+    "en": "Your face is red.",
+    "alt_en": [
+     "Your face is red, ma'am.",
+     "Your face is red, sir."
+    ],
+    "why": "'Su cara' is simpler and more natural than 'la cara de usted'.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Señor, ¿me lava usted la mano, por favor? / Sí, se la lavo ahora.",
+    "en": "Sir, can you wash my hand, please? / Yes, I wash it now.",
+    "alt_en": [
+     "Sir, do you wash my hand, please? / Yes, I wash it for you now."
+    ],
+    "why": "Avoid English future in translation; keep present.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m16.u03": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¡Mi brazo está muy bien, gracias!",
+    "en": "My arm is fine, thank you!",
+    "alt_en": [
+     "My arm is just fine, thanks!",
+     "My arm is doing great, thanks!"
+    ],
+    "why": "Spanish is fine; English 'very well' is unnatural.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes tienen la espalda y los brazos bien? / Sí, estamos muy bien.",
+    "en": "Are your backs and arms okay? / Yes, we're doing very well.",
+    "alt_en": [
+     "Are your backs and arms fine? / Yes, we're very well."
+    ],
+    "why": "English question was unnatural; Spanish is acceptable.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present 'lava' is fine as habitual or general present.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m16.u04": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Me lavo la cara y el cuello cada mañana. / Yo también.",
+    "en": "I wash my face and my neck every morning. / Me too.",
+    "alt_en": [
+     "I wash my face and neck every morning. / Me too."
+    ],
+    "why": "Natural Spanish uses reflexive lavarse with definite articles for body parts.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos dientes tiene, señora? / Tengo treinta y dos dientes.",
+    "en": "How many teeth do you have, ma'am? / I have thirty-two teeth.",
+    "alt_en": [],
+    "why": "Señora calls for usted; 32 is a normal adult tooth count.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuántos dedos tienes en la mano? / Tengo cinco dedos en la mano.",
+    "en": "How many fingers do you have on your hand? / I have five fingers on my hand.",
+    "alt_en": [
+     "How many fingers do you have in your hand? / I have five fingers in my hand."
+    ],
+    "why": "Spell out the number for consistency with other sentences.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m16.u05": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m16.u06": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi sueño es ser doctora.",
+    "en": "My dream is to be a doctor.",
+    "alt_en": [
+     "My dream is to become a doctor."
+    ],
+    "why": "Drop the unnatural gerund alternative; keep a natural infinitive one.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Tengo un sueño bonito.",
+    "en": "I have a nice dream.",
+    "alt_en": [
+     "I have a beautiful dream."
+    ],
+    "why": "Remove 'esta noche'; ambiguity between sleeping dream and aspiration.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m16.u07": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La señora tiene gripe y no está bien.",
+    "en": "The lady has the flu and she is not well.",
+    "alt_en": [
+     "The woman has the flu and she isn't well.",
+     "The lady has the flu and she is not well."
+    ],
+    "why": "Alt without 'the' is unnatural in American English; British 'flu' is rare.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Mi hermana tiene gripe y yo también tengo gripe.",
+    "en": "My sister has the flu and I also have the flu.",
+    "alt_en": [
+     "My sister has the flu and I have the flu too."
+    ],
+    "why": "Remove unnatural 'flu' without article alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tienes dolor de cabeza? / No, pero tengo gripe.",
+    "en": "Do you have a headache? / No, but I have the flu.",
+    "alt_en": [
+     "Do you have a headache? / No, but I have the flu."
+    ],
+    "why": "Remove unnatural article-less alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m16.u08": {
+  "decisions": {
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Tengo una cita hoy.",
+    "en": "I have an appointment today.",
+    "alt_en": [
+     "I have an appointment today."
+    ],
+    "why": "Remove misleading 'date' alt; cita here is an appointment.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted tiene una cita mañana? / Sí, tengo una cita.",
+    "en": "Do you have an appointment tomorrow? / Yes, I have an appointment.",
+    "alt_en": [],
+    "why": "Remove misleading 'date' alternative.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El señor tiene un resfriado y tiene tos.",
+    "en": "The gentleman has a cold and has a cough.",
+    "alt_en": [
+     "The man has a cold and a cough."
+    ],
+    "why": "Matches taught structure tener resfriado; estar resfriado is less beginner-friendly.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m16.u09": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted necesita un medicamento?",
+    "en": "Do you need a medication?",
+    "alt_en": [
+     "Do you need a medicine?",
+     "Do you need some medicine?"
+    ],
+    "why": "Removed incorrect plural 'you all'; usted is singular.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, necesito un medicamento. / El médico tiene la receta.",
+    "en": "Yes, I need a medication. / The doctor has the prescription.",
+    "alt_en": [
+     "Yes, I need medicine. / The doctor has the prescription."
+    ],
+    "why": "'Recipe' is wrong for receta here; use prescription.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m16.u10": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Ana tiene sed. ¿Tienes sed, Luis?",
+    "en": "Ana is thirsty. Are you thirsty, Luis?",
+    "alt_en": [
+     "Ana is thirsty. Are you thirsty, Luis?"
+    ],
+    "why": "Literal 'has thirst' alt is unnatural English; replace it.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "La sopa de verdura es muy sana.",
+    "en": "The vegetable soup is very healthy.",
+    "alt_en": [
+     "The veggie soup is very healthy."
+    ],
+    "why": "Spanish is fine; the English alt had a 'vegetables soup' error.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m16.u11": {
+  "decisions": {
+   "1": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "—¿Tú respiras bien? —Sí, respiro bien, gracias.",
+    "en": "Are you breathing well? / Yes, I breathe well, thanks.",
+    "alt_en": [
+     "Do you breathe well? / Yes, I breathe well, thank you."
+    ],
+    "why": "Wrong verb form: respirar should be respiras.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "5": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Te duele el brazo? ¿Te lastimas el pie?",
+    "en": "Does your arm hurt? Are you hurting your foot?",
+    "alt_en": [
+     "Does your arm ache? Did you injure your foot?"
+    ],
+    "why": "Lastimarse is reflexive, so 'Do you hurt your foot' is unnatural.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Natural: 'regular' means so-so in Mexico; answer correctly uses yo.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m17.u01": {
+  "decisions": {
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Ustedes van a nadar? / Claro que sí.",
+    "en": "Are you all going to swim? / Of course.",
+    "alt_en": [
+     "Are you all going to swim? / Of course we are.",
+     "Are you going to swim? / Of course."
+    ],
+    "why": "Removes unnatural 'Of course yes' from the alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Present tense; puedo is simple, common, and the sentence is natural.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 2
+ },
+ "es.a1.m17.u02": {
+  "decisions": {
+   "9": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Nos vemos' is present tense, a natural Mexican farewell; no issue.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m17.u03": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; tengo is basic A1 vocabulary.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú trabajas como maestro?",
+    "en": "Do you work as a teacher?",
+    "alt_en": [],
+    "why": "'Like a teacher' misrepresents 'como maestro'; remove the alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Tú quieres café o té? / No quiero café ni té, gracias.",
+    "en": "Do you want coffee or tea? / I don't want coffee or tea, thank you.",
+    "alt_en": [
+     "Do you want coffee or tea? / I want neither coffee nor tea, thank you."
+    ],
+    "why": "Add the dialogue slash; fix the unnatural 'nor'.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; tengo is fine at A1.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El pan es para la cena.",
+    "en": "The bread is for dinner.",
+    "alt_en": [],
+    "why": "'The dinner' alternative is unnatural; remove it.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 5
+ },
+ "es.a1.m17.u04": {
+  "decisions": {
+   "3": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "judge gave no answer",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m17.u05": {
+  "decisions": {
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuál es tu número de teléfono?",
+    "en": "What is your phone number?",
+    "alt_en": [
+     "Which is your phone number?"
+    ],
+    "why": "Natural English uses 'What'; 'Which' is awkward as the main translation.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "6": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿A ustedes les gusta la música?",
+    "en": "Do you all like music?",
+    "alt_en": [
+     "Do you all like the music?"
+    ],
+    "why": "Generic 'la música' is best translated as 'music'; 'the music' stays as an alternative.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Cuál es su nombre, señora?",
+    "en": "What is your name, ma'am?",
+    "alt_en": [
+     "What's your name, ma'am?"
+    ],
+    "why": "Remove unnatural 'Which' alternative.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  "asked": 3
+ },
+ "es.a1.m17.u06": {
+  "decisions": {
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "¿Me das...? is a natural, polite present-tense request in Mexican Spanish.",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 1
+ },
+ "es.a1.m17.u07": {
+  "decisions": {
+   "7": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Buscar is basic and natural; B's fix is illogical.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Dónde pongo las llaves? / Pones las llaves en la mesa.",
+    "en": "Where do I put the keys? / You put the keys on the table.",
+    "alt_en": [
+     "Where should I put the keys? / You put the keys on the table."
+    ],
+    "why": "Asker 'yo' addresses informal tú; usted mismatched in a dialogue.",
+    "flagged_by": [
+     "b"
+    ]
+   },
+   "9": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo pienso que el clima está bien hoy.",
+    "en": "I think that the weather is good today.",
+    "alt_en": [
+     "I think the weather is nice today.",
+     "I think that today the weather is good."
+    ],
+    "why": "Mexican Spanish uses estar for today's weather, not ser.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "Correct and natural; alternatives already fine.",
+    "flagged_by": [
+     "a"
+    ]
+   }
+  },
+  "asked": 4
+ },
+ "es.a1.m17.u08": {
+  "decisions": {
+   "2": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "¿Usted cierra la puerta, por favor?",
+    "en": "Can you close the door, please?",
+    "alt_en": [
+     "Could you close the door, please?",
+     "Will you close the door, please?"
+    ],
+    "why": "Present-tense request is fine; English 'would' was a mismatch.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "3": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Sí, señora, la cierro ahora.",
+    "en": "Yes, ma'am, I'm closing it now.",
+    "alt_en": [
+     "Yes, ma'am, I'll close it now."
+    ],
+    "why": "Alt 'I close it now' is unnatural English.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "4": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "El profesor abre el libro y lo lee.",
+    "en": "The teacher opens the book and reads it.",
+    "alt_en": [
+     "The teacher opens the book and he reads it."
+    ],
+    "why": "'Aloud' is not in the Spanish.",
+    "flagged_by": [
+     "a"
+    ]
+   },
+   "8": {
+    "by": "judge",
+    "decision": "fix",
+    "es": "Yo lo ayudo mañana, y ustedes lo ayudan también.",
+    "en": "I'll help him tomorrow, and you all help him too.",
+    "alt_en": [
+     "I'm helping him tomorrow, and you all are helping him too."
+    ],
+    "why": "Present for future is natural; English needs 'll or -ing.",
+    "flagged_by": [
+     "a",
+     "b"
+    ]
+   },
+   "10": {
+    "by": "judge",
+    "decision": "keep",
+    "es": null,
+    "en": null,
+    "alt_en": null,
+    "why": "'Should I' is a natural rendering of ¿Cierro...?",
+    "flagged_by": [
+     "b"
+    ]
+   }
+  },
+  "asked": 5
+ }
+}

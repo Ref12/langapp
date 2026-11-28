@@ -41,7 +41,76 @@ def load_all(root: Path) -> dict:
     data["verbs"] = load_yaml(root / "verbs.yaml") or []
     data["tenses"] = load_yaml(root / "tenses.yaml") or {}
     data["sequence"] = load_yaml(root / "teaching" / "a1" / "sequence.yaml") or {}
+    sentences = root / "teaching" / "a1" / "sentences.yaml"
+    data["sentences"] = (load_yaml(sentences) or []) if sentences.exists() else []
     return data
+
+
+# Verb endings of tenses A1 does not teach (past, imperfect, future, conditional). A token with one of them
+# is reported unless it is a lemma in the inventory or a name.
+UNTAUGHT_TENSE = re.compile(r"(aron|ieron|aban|abas|aba|ábamos|íamos|ían|ías|aré|arás|ará|aremos|arán|eré|erás|erá|erán|iré|irás|irá|irán|aría|arías|ería|erías|iría|irías|ó|ió|é)$")
+TENSE_NAMES = {"maría", "sofía", "lucía", "andrés", "josé", "ramón", "café", "sofá", "bebé", "papá", "mamá", "té", "qué", "usted", "ustedes"}
+SENTENCE_TOKEN = re.compile(r"[a-záéíóúüñ]+", re.IGNORECASE)
+
+
+def check_sentences(data: dict, placed: dict[str, tuple], unit_pos: dict[str, int], known_ids: set[str]) -> list[str]:
+    errors: list[str] = []
+    rows = data.get("sentences") or []
+    if not rows:
+        return errors
+    lemma_tokens: set[str] = set()
+    for row in data["vocab"]["a1"]:
+        lemma_tokens.update(t.lower() for t in SENTENCE_TOKEN.findall(str(row.get("lemma", ""))))
+    ids: set[str] = set()
+    texts: set[str] = set()
+    per_unit: dict[str, int] = {}
+    for row in rows:
+        sid = row.get("id")
+        if not sid or not re.fullmatch(r"es\.a1\.s\d{4,}", str(sid)):
+            errors.append(f"sentence {sid}: id must look like es.a1.s0001")
+        if sid in ids:
+            errors.append(f"sentence {sid}: duplicate id")
+        ids.add(sid)
+        unit = row.get("unit")
+        if unit not in unit_pos:
+            errors.append(f"sentence {sid}: unknown unit {unit}")
+            continue
+        per_unit[unit] = per_unit.get(unit, 0) + 1
+        es, en = str(row.get("es") or ""), str(row.get("en") or "")
+        if not es.strip() or not en.strip():
+            errors.append(f"sentence {sid}: es and en are required")
+        key = re.sub(r"\W+", " ", es.lower()).strip()
+        if key in texts:
+            errors.append(f"sentence {sid}: duplicate Spanish text")
+        texts.add(key)
+        if not isinstance(row.get("alt_en", []), list):
+            errors.append(f"sentence {sid}: alt_en must be a list")
+        if ("?" in es) != ("¿" in es) or ("!" in es) != ("¡" in es):
+            errors.append(f"sentence {sid}: question or exclamation marks are not paired (¿ ¡)")
+        if not row.get("words"):
+            errors.append(f"sentence {sid}: no words")
+        for item in list(row.get("words") or []) + list(row.get("grammar") or []):
+            if item not in known_ids:
+                errors.append(f"sentence {sid}: unknown id {item}")
+            elif item not in placed:
+                errors.append(f"sentence {sid}: {item} is not in the A1 sequence")
+            elif placed[item][0] > unit_pos[unit] + 1:
+                errors.append(f"sentence {sid}: {item} is taught after {unit} ({placed[item][2]})")
+        if VOSOTROS.search(es):
+            errors.append(f"sentence {sid}: vosotros form")
+        for token in SENTENCE_TOKEN.findall(es):
+            low = token.lower()
+            if low in lemma_tokens or low in TENSE_NAMES or token[0].isupper():
+                continue
+            if UNTAUGHT_TENSE.search(low) and len(low) > 3:
+                errors.append(f"sentence {sid}: '{token}' looks like a tense A1 does not teach yet")
+    for unit, n in per_unit.items():
+        if n > 14:
+            errors.append(f"unit {unit}: {n} sentences, expected at most about 10")
+    for unit in unit_pos:
+        if unit not in per_unit:
+            errors.append(f"unit {unit}: no sentences")
+    return errors
 
 
 def check_data(data: dict) -> list[str]:
@@ -68,6 +137,10 @@ def check_data(data: dict) -> list[str]:
                 errors.append(f"{rid}: gloss longer than {MAX_GLOSS} characters ({len(gloss)})")
             if row.get("basis") not in {"pcic", "frequency", "judgement"}:
                 errors.append(f"{rid}: bad basis {row.get('basis')!r}")
+            if level == "a1" and row.get("pos") == "phrase" and not str(rid).startswith("es.phrase."):
+                errors.append(f"{rid}: phrase id must be es.phrase.<slug>")
+            if row.get("pos") != "phrase" and str(rid).startswith("es.phrase."):
+                errors.append(f"{rid}: es.phrase.* ids are for pos: phrase")
             if row.get("pos") == "noun" and not row.get("gender"):
                 errors.append(f"{rid}: noun without gender")
             if VOSOTROS.search(str(row.get("lemma", ""))) and row.get("taught") is not False:
@@ -114,6 +187,9 @@ def check_data(data: dict) -> list[str]:
     for row in data["verbs"]:
         if seen.get(row.get("id")) != row.get("level"):
             errors.append(f"verb {row.get('lemma')}: level mismatch with vocabulary")
+    phrases = [r for r in data["vocab"]["a1"] if r.get("pos") == "phrase"]
+    if not 40 <= len(phrases) <= 80:
+        errors.append(f"a1: {len(phrases)} fixed phrases, expected 40-80")
     # tenses
     tenses = data["tenses"]
     for person in tenses.get("persons", []):
@@ -154,6 +230,8 @@ def check_data(data: dict) -> list[str]:
                 placed[item] = (len(unit_ids), pi, unit.get("id"))
             if not unit.get("items"):
                 errors.append(f"unit {unit.get('id')}: empty")
+            elif not 4 <= len(unit["items"]) <= 8:
+                errors.append(f"unit {unit.get('id')}: {len(unit['items'])} items, expected about 5 (4-8)")
     if len(set(unit_ids)) != len(unit_ids):
         errors.append("unit ids are not unique")
     expected = [f"{m.get('id')}.u{i + 1:02d}" for m in modules for i in range(len(m.get('units') or []))]
@@ -177,6 +255,9 @@ def check_data(data: dict) -> list[str]:
                 errors.append(f"verb {row['lemma']}: gate {gate} or verb not in the sequence")
             elif at[:2] >= where[:2]:
                 errors.append(f"verb {row['lemma']} comes before its grammar {gate}")
+    if data.get("sentences"):
+        unit_pos = {uid: k for k, uid in enumerate(unit_ids)}
+        errors.extend(check_sentences(data, placed, unit_pos, set(seen)))
     return errors
 
 

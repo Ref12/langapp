@@ -92,6 +92,36 @@ class SpanishCefrInventoryTests(unittest.TestCase):
         modules[0]["units"][0]["items"].insert(0, verb["id"])
         self.assertTrue(any("before its grammar" in line for line in check_data(data)), last_items[:1])
 
+    def sentence_data(self, **fields):
+        data = self.mutated()
+        row = {"id": "es.a1.s0001", "unit": "es.a1.m01.u01", "es": "¡Hola! Buenos días.", "en": "Hi! Good morning.",
+               "alt_en": [], "words": ["es.hola.intj", "es.phrase.buenos-dias"], "grammar": ["es.a1.punctuation"]}
+        row.update(fields)
+        data["sentences"] = [row]
+        return [line for line in check_data(data) if line.startswith("sentence")]
+
+    def test_good_sentence_passes(self):
+        self.assertEqual(self.sentence_data(), [])
+
+    def test_sentence_with_unknown_or_late_id_is_reported(self):
+        self.assertTrue(any("unknown id" in line for line in self.sentence_data(words=["es.nada-de-esto.noun"])))
+        self.assertTrue(any("is taught after" in line for line in self.sentence_data(words=["es.hola.intj", "es.hablar.verb"])))
+        self.assertTrue(any("is taught after" in line for line in self.sentence_data(grammar=["es.a1.ser-present"])))
+
+    def test_sentence_with_untaught_tense_is_reported(self):
+        lines = self.sentence_data(es="¡Hola! Ayer hablé.")
+        self.assertTrue(any("hablé" in line and "tense" in line for line in lines), lines)
+
+    def test_sentence_punctuation_and_duplicates_are_reported(self):
+        self.assertTrue(any("not paired" in line for line in self.sentence_data(es="¡Hola! Buenos días?")))
+        data = self.mutated()
+        row = {"id": "es.a1.s0001", "unit": "es.a1.m01.u01", "es": "¡Hola!", "en": "Hi!", "words": ["es.hola.intj"], "grammar": []}
+        data["sentences"] = [row, dict(row, id="es.a1.s0002")]
+        self.assertTrue(any("duplicate Spanish" in line for line in check_data(data)))
+
+    def test_sentence_vosotros_is_reported(self):
+        self.assertTrue(any("vosotros" in line for line in self.sentence_data(es="¡Hola! Vosotros habláis.")))
+
 
 if __name__ == "__main__":
     unittest.main()
